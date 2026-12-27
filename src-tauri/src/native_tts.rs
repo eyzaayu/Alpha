@@ -2073,8 +2073,9 @@ const ENGLISH_WORDS: &[&str] = &[
 ];
 
 /// The `extra` JSON naming the language Supertonic should read `text` in. Alpha
-/// speaks Indonesian; a sentence that is clearly English keeps the English
-/// reading, because each one sounds wrong in the other's accent.
+/// speaks English; a sentence that is clearly Indonesian, such as a translation
+/// it was asked for, keeps the Indonesian reading, because each one sounds wrong
+/// in the other's accent.
 fn supertonic_lang(text: &str) -> &'static CStr {
     let (mut indonesian, mut english) = (0usize, 0usize);
     for word in text.split(|c: char| !c.is_alphabetic()) {
@@ -2088,10 +2089,10 @@ fn supertonic_lang(text: &str) -> &'static CStr {
             english += 1;
         }
     }
-    if english > indonesian {
-        c"{\"lang\":\"en\"}"
-    } else {
+    if indonesian > english {
         c"{\"lang\":\"id\"}"
+    } else {
+        c"{\"lang\":\"en\"}"
     }
 }
 

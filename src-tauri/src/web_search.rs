@@ -741,7 +741,7 @@ fn tavily_error_detail(body: &str) -> String {
 const TAVILY_KEYLESS_HEADER: (&str, &str) = ("X-Tavily-Access-Mode", "keyless");
 
 /// What the user hears when the free, keyless limit is used up.
-const TAVILY_KEYLESS_LIMIT: &str = "Batas pencarian internet gratis lagi habis. Coba lagi nanti.";
+const TAVILY_KEYLESS_LIMIT: &str = "The free web search limit is used up for now. Try again later.";
 
 /// The statuses Tavily uses for a used-up limit: 429 (too many requests), and
 /// 432/433 (plan or spending limit).
