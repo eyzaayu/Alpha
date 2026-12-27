@@ -3038,6 +3038,7 @@
         "description": "Look things up online for current, factual answers.",
         "offHint": "Off: answers come from the model alone, which may be out of date.",
         "keyFor": "{{provider}} API key",
+        "noKeyNeeded": "Works right away, no account or key needed.",
         "getKey": "Get a free key at {{site}}.",
         "hints": {
           "tinyfish": "Free, no card",

@@ -3633,9 +3633,9 @@ fn default_assistant_font_size() -> String {
 }
 
 fn default_assistant_web_search_provider() -> String {
-    // Serper is the default snippet backend: fast (~1–2 s) Google SERP results,
-    // a generous free tier, and cheap at scale. Requires a (free) API key.
-    "serper".to_string()
+    // Alpha's default is Tavily: it is the only backend that searches without an
+    // account or key (see `search_tavily`), so the switch alone is enough.
+    "tavily".to_string()
 }
 
 fn default_assistant_web_search_max_results() -> u32 {
@@ -3881,7 +3881,7 @@ fn ensure_assistant_defaults(settings: &mut AppSettings) -> bool {
     // Web search: validate provider and backfill API-key slots for keyed
     // providers so the settings UI always has entries to bind to. Legacy values
     // (e.g. the removed "firecrawl"/"duckduckgo") fail this match and migrate to
-    // the default (Serper).
+    // the default (Tavily).
     if !matches!(
         settings.assistant_web_search_provider.as_str(),
         "serper" | "brave" | "tavily" | "exa" | "serpapi" | "tinyfish"

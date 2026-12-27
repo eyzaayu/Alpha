@@ -29,7 +29,8 @@
 //! **Brave** (independent index), **Tavily** (LLM-oriented search returning
 //! relevant passages per result), **Exa** (neural/semantic search), **SerpAPI**
 //! (Google SERP), and **TinyFish** (own index, agent-oriented, free tier with
-//! no card). Any unknown or legacy provider value routes to Serper.
+//! no card). Any unknown or legacy provider value routes to Serper. Alpha's
+//! default is Tavily, the one that also works with no key at all.
 //!
 //! The Quick / Standard / Deep dial (`AssistantSearchDepth`) reaches three
 //! places: the provider request (Tavily `fast`/`basic`/`advanced`, Exa's search
@@ -736,9 +737,25 @@ fn tavily_error_detail(body: &str) -> String {
         .unwrap_or_else(|| truncate_chars(body, 200))
 }
 
+/// The header that asks Tavily for keyless access.
+const TAVILY_KEYLESS_HEADER: (&str, &str) = ("X-Tavily-Access-Mode", "keyless");
+
+/// What the user hears when the free, keyless limit is used up.
+const TAVILY_KEYLESS_LIMIT: &str = "Batas pencarian internet gratis lagi habis. Coba lagi nanti.";
+
+/// The statuses Tavily uses for a used-up limit: 429 (too many requests), and
+/// 432/433 (plan or spending limit).
+fn is_tavily_limit(status: u16) -> bool {
+    matches!(status, 429 | 432 | 433)
+}
+
 /// Tavily Search (`POST /search`) — an LLM-oriented search API returning
 /// relevant passages per result (`content`, up to `chunks_per_source` chunks).
-/// Auth is a Bearer token. The depth tier picks `fast` / `basic` / `advanced`
+/// Auth is a Bearer token, or, with no key saved, Tavily's documented keyless
+/// mode (free, no account, rate limited:
+/// <https://docs.tavily.com/documentation/keyless>), which is what lets search
+/// work in Alpha without signing up for anything. The depth tier picks `fast` /
+/// `basic` / `advanced`
 /// and the timeout; freshness maps to `time_range`; a news turn sets
 /// `topic: "news"`.
 async fn search_tavily(
@@ -749,11 +766,8 @@ async fn search_tavily(
     include_news: bool,
     depth: AssistantSearchDepth,
 ) -> Result<Vec<Candidate>, String> {
-    if api_key.trim().is_empty() {
-        return Err(
-            "Tavily API key is not set. Add it in Settings → Assistant → Web Search.".to_string(),
-        );
-    }
+    let api_key = api_key.trim();
+    let keyless = api_key.is_empty();
 
     let client = http_client(tier_params(depth).timeout)?;
     let time_range = tavily_time_range_from_tbs(tbs);
@@ -761,21 +775,27 @@ async fn search_tavily(
         let body = tavily_request_body(query, max_results, time_range, include_news, depth);
         let client = client.clone();
         async move {
-            let resp = client
-                .post("https://api.tavily.com/search")
-                .bearer_auth(api_key.trim())
-                .json(&body)
-                .send()
-                .await
-                .map_err(|e| {
-                    if e.is_timeout() {
-                        format!("Tavily did not answer in time ({})", e)
-                    } else {
-                        format!("Tavily request failed: {}", e)
-                    }
-                })?;
+            let post = client.post("https://api.tavily.com/search");
+            let post = if keyless {
+                post.header(TAVILY_KEYLESS_HEADER.0, TAVILY_KEYLESS_HEADER.1)
+            } else {
+                post.bearer_auth(api_key)
+            };
+            let resp = post.json(&body).send().await.map_err(|e| {
+                if e.is_timeout() {
+                    format!("Tavily did not answer in time ({})", e)
+                } else {
+                    format!("Tavily request failed: {}", e)
+                }
+            })?;
             let status = resp.status();
             if !status.is_success() {
+                // Without a key the usual reason is the free limit, and Tavily
+                // answers with sign-up instructions written for an AI to act
+                // on. Say what happened instead of handing those to the model.
+                if keyless && is_tavily_limit(status.as_u16()) {
+                    return Err(TAVILY_KEYLESS_LIMIT.to_string());
+                }
                 let text = resp.text().await.unwrap_or_default();
                 return Err(format!(
                     "Tavily search failed ({}): {}",
@@ -1881,6 +1901,16 @@ mod tests {
         assert!(deep.snippet.chars().count() > quick.snippet.chars().count());
         // No synthesized "Answer" pseudo-source.
         assert!(candidates.iter().all(|c| c.title != "Answer"));
+    }
+
+    #[test]
+    fn tavily_limits_are_told_apart_from_other_errors() {
+        for status in [429, 432, 433] {
+            assert!(is_tavily_limit(status));
+        }
+        for status in [400, 401, 403, 500] {
+            assert!(!is_tavily_limit(status));
+        }
     }
 
     #[test]

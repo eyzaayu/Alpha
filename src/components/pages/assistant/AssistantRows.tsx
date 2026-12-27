@@ -113,10 +113,10 @@ export const VisionRows: React.FC = () => {
 /* ───────────────────────────── web search ───────────────────────────── */
 
 const SEARCH_PROVIDERS = [
+  "tavily",
   "tinyfish",
   "serper",
   "brave",
-  "tavily",
   "exa",
   "serpapi",
 ] as const;
@@ -131,6 +131,9 @@ const KEY_SITES: Record<string, string> = {
   tinyfish: "tinyfish.ai",
 };
 
+/** Tavily also searches with no key at all, up to a free limit. */
+const worksWithoutKey = (id: string) => id === "tavily";
+
 /**
  * Which search company, by its logo, and its key. Shown once search is on.
  *
@@ -143,14 +146,16 @@ const WebSearchSetup: React.FC = () => {
   const { t } = useTranslation();
   const { settings } = useSettings();
   const run = useSettingCommand();
-  const provider = settings?.assistant_web_search_provider ?? "serper";
+  const provider = settings?.assistant_web_search_provider ?? "tavily";
   const keys = settings?.web_search_api_keys ?? {};
   const storedKey = keys[provider] ?? "";
   const [draft, setDraft] = useState(storedKey);
   const [testing, setTesting] = useState(false);
   // Decided once, on mount: open only if there is something to do. Picking a
   // different provider while open must not snap it shut under the cursor.
-  const [expanded, setExpanded] = useState(() => !storedKey.trim());
+  const [expanded, setExpanded] = useState(
+    () => !storedKey.trim() && !worksWithoutKey(provider),
+  );
 
   useEffect(() => setDraft(storedKey), [storedKey, provider]);
 
@@ -194,6 +199,8 @@ const WebSearchSetup: React.FC = () => {
       <Check className="h-3.5 w-3.5" aria-hidden="true" />
       {t("assistantPage.cards.keySaved")}
     </span>
+  ) : worksWithoutKey(provider) ? (
+    t("assistantPage.cards.webSearch.noKeyNeeded")
   ) : (
     t("assistantPage.cards.webSearch.getKey", {
       site: KEY_SITES[provider] ?? "",
@@ -262,7 +269,7 @@ const WebSearchSetup: React.FC = () => {
           variant="secondary"
           size="sm"
           onClick={() => void test()}
-          disabled={testing || !draft.trim()}
+          disabled={testing || (!draft.trim() && !worksWithoutKey(provider))}
           className="h-auto"
         >
           {testing && (

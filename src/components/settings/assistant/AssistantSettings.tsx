@@ -1090,7 +1090,7 @@ export const AssistantSettings: React.FC<AssistantSettingsProps> = ({
   };
 
   // --- Web search ---------------------------------------------------------
-  const webSearchProvider = settings?.assistant_web_search_provider ?? "serper";
+  const webSearchProvider = settings?.assistant_web_search_provider ?? "tavily";
   const webSearchEnabled = settings?.assistant_web_search_enabled ?? false;
   const webSearchNeedsKey =
     webSearchProvider === "serper" ||

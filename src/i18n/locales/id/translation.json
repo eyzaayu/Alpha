@@ -1,25 +1,27 @@
 {
-  "nav": {
-    "label": "Utama",
+  "appearance": {
+    "title": "Tampilan",
+    "description": "Pilih tema terang, gelap, atau ikut sistem.",
+    "system": "Sistem",
+    "light": "Terang",
+    "dark": "Gelap",
+    "textSize": "Ukuran teks",
+    "textSizeDescription": "Atur besar kecilnya teks dan tombol.",
+    "textSizeSmall": "Kecil",
+    "textSizeDefault": "Bawaan",
+    "textSizeLarge": "Besar",
+    "textSizeExtraLarge": "Sangat besar"
+  },
+  "tray": {
     "home": "Beranda",
-    "history": "Riwayat",
-    "assistant": "Asisten",
-    "meetings": "Rapat",
-    "cleanup": "Rapikan teks",
-    "dictionary": "Kamus",
-    "models": "Model",
-    "settings": "Pengaturan",
-    "insights": "Statistik",
-    "status": {
-      "label": "Model pendengaran: {{model}}, {{status}}. Buka pengaturan suara ke teks.",
-      "setup": "Perlu disiapkan",
-      "needsUpdate": "Perlu diperbarui",
-      "loading": "Memuat…",
-      "error": "Gagal dimuat",
-      "ready": "Siap",
-      "idle": "Menyala saat kamu mendikte",
-      "noModel": "Belum ada model pendengaran"
-    }
+    "openAssistant": "Buka asisten",
+    "checkUpdates": "Cek pembaruan…",
+    "sendFeedback": "Kirim masukan…",
+    "copyLastTranscript": "Salin transkrip terakhir",
+    "unloadModel": "Matikan model",
+    "model": "Model",
+    "quit": "Keluar",
+    "cancel": "Batalkan"
   },
   "sidebar": {
     "general": "Umum",
@@ -38,6 +40,1694 @@
     "maximize": "Besarkan",
     "restore": "Kembalikan ukuran",
     "close": "Tutup"
+  },
+  "sectionSubtitles": {
+    "meetings": "Rekam telepon, baca lagi per pembicara, lalu jadikan catatan.",
+    "history": "Dikte, hasil Flow, dan obrolan asisten terakhir kamu, disimpan di perangkat ini.",
+    "debug": "Alat diagnosa dan pengembang."
+  },
+  "modelSelector": {
+    "active": "Dipakai",
+    "switching": "Mengganti…",
+    "verifyingGeneric": "Memeriksa…",
+    "extractingGeneric": "Mengekstrak…",
+    "downloading": "Mengunduh {{percentage}}%",
+    "downloadingMultiple": "Mengunduh {{count}} model…",
+    "downloadDetails": "Rincian unduhan",
+    "downloadSize": "{{downloaded}} dari {{total}}",
+    "deleteModel": "Hapus {{modelName}}",
+    "cancel": "Batal",
+    "cancelDownload": "Batalkan unduhan",
+    "download": "Unduh",
+    "useModel": "Pakai model",
+    "capabilities": {
+      "languageSelection": "Bisa beberapa bahasa",
+      "singleLanguage": "Hanya bisa bahasa ini",
+      "multiLanguage": "Banyak bahasa",
+      "languageOnly": "Hanya {{language}}",
+      "languageList": "Bahasa yang dimengerti {{model}}",
+      "translation": "Bisa menerjemahkan ke bahasa Inggris",
+      "translate": "Terjemahkan ke bahasa Inggris",
+      "streaming": "Langsung mengalir",
+      "quantization": "Kuantisasi",
+      "legacy": "Versi lama",
+      "retired": "Sudah pensiun"
+    }
+  },
+  "settings": {
+    "personalMemory": {
+      "enable": {
+        "label": "Ingat aku"
+      },
+      "detail": {
+        "label": "Kedalaman ingatan",
+        "options": {
+          "light": "Ringan",
+          "balanced": "Seimbang",
+          "detailed": "Lengkap"
+        }
+      },
+      "aboutYou": {
+        "label": "Tentang kamu",
+        "placeholder": "mis. Suka jawaban pendek dan langsung. Lagi kuliah. Lagi bikin asisten suara sendiri."
+      },
+      "notes": {
+        "add": "Tambah",
+        "addPlaceholder": "Tambah sesuatu buat diingat…",
+        "delete": "Hapus catatan"
+      }
+    },
+    "modelSettings": {
+      "title": "Pengaturan {{model}}"
+    },
+    "general": {
+      "title": "Umum",
+      "recording": {
+        "title": "Rekaman"
+      },
+      "groups": {
+        "sounds": "Suara",
+        "startup": "Saat menyala dan ikon tray",
+        "overlay": "Tampilan rekam",
+        "updates": "Pembaruan",
+        "system": "Sistem"
+      },
+      "shortcut": {
+        "title": "Pintasan",
+        "description": "Pintasan buat mulai dan berhenti merekam.",
+        "loading": "Memuat pintasan…",
+        "none": "Belum ada pintasan",
+        "notFound": "Pintasan tidak ditemukan",
+        "pressKeys": "Tekan tombolnya…",
+        "bindings": {
+          "transcribe": {
+            "name": "Ketik pakai suara",
+            "description": "Tekan buat mulai merekam, tekan lagi buat berhenti dan mengetiknya."
+          },
+          "transcribe_toggle": {
+            "name": "Dikte bebas tangan",
+            "description": "Tekan sekali buat mulai, sekali lagi buat berhenti. Nggak perlu ditahan."
+          },
+          "cancel": {
+            "name": "Batalkan",
+            "description": "Menghentikan rekaman, atau jawaban yang lagi berjalan."
+          },
+          "transcribe_with_post_process": {
+            "name": "Ketik dan rapikan",
+            "description": "Ucapanmu dirapikan AI dulu sebelum diketik."
+          },
+          "assistant": {
+            "name": "Tanya cepat",
+            "description": "Tanya Alpha pakai suara, jawabannya muncul di panel kecil."
+          },
+          "assistant_vision": {
+            "name": "Tanya soal layar",
+            "description": "Tanya pakai suara sambil Alpha melihat layarmu."
+          },
+          "assistant_call": {
+            "name": "Mulai ngobrol",
+            "description": "Ngobrol dengan Alpha tanpa pegang tombol, dan dengar jawabannya. Tekan lagi buat selesai."
+          },
+          "hands_free": {
+            "name": "Bebas tangan",
+            "description": "Tekan sambil menahan tombol dikte, biar tetap merekam setelah dilepas. Tekan tombol dikte lagi buat selesai."
+          }
+        },
+        "errors": {
+          "restore": "Pintasan aslinya gagal dikembalikan.",
+          "set": "Pintasan gagal dipasang: {{error}}",
+          "inUse": "{{name}} sudah memakai {{keys}}. Pilih tombol lain, atau ganti pintasan itu dulu.",
+          "sameAsOther": "{{keys}} sudah dipakai pintasan ini.",
+          "reset": "Pintasan gagal diatur ulang."
+        },
+        "clickToChange": "Klik buat ganti",
+        "notSet": "Belum dipasang"
+      },
+      "language": {
+        "title": "Bahasa",
+        "description": "Bahasa yang kamu ucapkan. Memilih satu bahasa bisa bikin lebih akurat.",
+        "descriptionUnsupported": "Model ini mengenali bahasanya sendiri.",
+        "searchPlaceholder": "Cari bahasa…",
+        "noResults": "Bahasa tidak ditemukan",
+        "auto": "Otomatis"
+      },
+      "chineseScript": {
+        "title": "Aksara Mandarin",
+        "description": "Tulis transkrip Mandarin dengan aksara Sederhana atau Tradisional. Bahasa lain dibiarkan apa adanya.",
+        "options": {
+          "auto": "Sesuai transkrip",
+          "simplified": "Sederhana",
+          "traditional": "Tradisional"
+        }
+      },
+      "pushToTalk": {
+        "dictation": "Nyala: merekam selama tombolnya ditahan. Mati: sekali tekan mulai, tekan lagi berhenti.",
+        "assistant": "Nyala: mendengarkan selama tombolnya ditahan. Mati: sekali tekan mulai, tekan lagi dikirim.",
+        "dictationLabel": "Tahan buat ngomong",
+        "assistantLabel": "Tahan buat tanya"
+      },
+      "handsFree": {
+        "unavailableKeys": "Bisa dipakai kalau pintasan Dikte cuma tombol pengubah, misalnya Ctrl + Win. Dengan {{keys}}, matikan Tahan untuk bicara: dikte jalan terus sampai tombolnya ditekan lagi.",
+        "unavailableEngine": "Butuh mesin keyboard Alpha Keys ({{where}}). Atau matikan Tahan untuk bicara: dikte jalan terus sampai tombolnya ditekan lagi.",
+        "taken": "{{name}} sudah memakai {{keys}}, jadi tombol ini belum berfungsi sampai salah satunya diganti.",
+        "needsKey": "Pilih satu tombol, misalnya Spasi atau Enter.",
+        "pressKey": "Tekan satu tombol…",
+        "descriptionOff": "Dimatikan. Klik lalu tekan satu tombol, misalnya Spasi, buat menyalakannya lagi.",
+        "whileDictating": "Sambil mendikte, tekan"
+      },
+      "silenceStop": {
+        "label": "Berhenti kalau hening",
+        "description": "Dikte bebas tangan yang nggak mendengar suara selama ini akan berhenti dan menempel sendiri, seolah pintasannya ditekan lagi. Garis di pil akan habis tepat sebelum berhenti; ngomong lagi supaya lanjut."
+      }
+    },
+    "models": {
+      "yourModels": "Model yang sudah diunduh",
+      "availableModels": "Bisa diunduh",
+      "view": {
+        "label": "Model yang ditampilkan",
+        "all": "Semua model"
+      },
+      "recommendedFor": "Disarankan untuk {{language}}",
+      "recommendedAllDownloaded": "Semua model yang disarankan sudah kamu punya.",
+      "browseAll": "Lihat semua model",
+      "deleteConfirm": "Yakin mau hapus {{modelName}}? Kamu harus mengunduhnya lagi kalau mau pakai.",
+      "deleteActiveConfirm": "{{modelName}} lagi kamu pakai. Kalau dihapus, dikte berhenti sampai kamu pilih model lain. Yakin?",
+      "deleteTitle": "Hapus model",
+      "categories": {
+        "stt": "Transkripsi",
+        "llm": "Asisten",
+        "tts": "Suara"
+      },
+      "categoryDescriptions": {
+        "stt": "Ada model yang lebih akurat, ada yang lebih cepat. Pilih yang pas buat komputer kamu.",
+        "llm": "Model lokal untuk asisten dan Perapian AI.",
+        "tts": "Suara buat jawaban asisten. Kokoro jalan di komputer kamu."
+      },
+      "llmHint": "Setelah diunduh, pilih model ini di bagian Asisten pada penyedia bawaan (lokal).",
+      "ttsHint": "Model suara jalan di komputer kamu dan nggak perlu diunduh.",
+      "filters": {
+        "allLanguages": "Semua bahasa",
+        "streamingHint": "Hanya model yang menulis sambil kamu ngomong",
+        "translate": "Terjemahkan",
+        "translateHint": "Hanya model yang bisa menerjemahkan ucapan ke bahasa Inggris",
+        "noMatch": "Nggak ada model yang cocok",
+        "clear": "Hapus filter"
+      },
+      "searchPlaceholder": "Cari nama model…",
+      "clearSearch": "Hapus pencarian",
+      "noSearchResults": "Nggak ada model bernama “{{query}}”.",
+      "olderHint": "Format lama. {{model}} ({{size}}) adalah versi barunya.",
+      "retiredHint": "Memakai mesin lama yang sudah nggak ada di Alpha. Pakai {{model}} ({{size}}) saja.",
+      "retired": {
+        "notice": "Model-model ini memakai mesin lama yang sudah nggak ada di Alpha.",
+        "newVersion": "Versi baru: {{model}} · {{size}}",
+        "getNewVersion": "Ambil versi baru",
+        "useNewVersion": "Pakai versi baru",
+        "deleteOld": "Hapus file lama ({{size}})",
+        "deleteTitle": "Hapus file lama",
+        "deleteConfirm": "Hapus file lama model-model ini ({{size}})? Versi baru yang sudah kamu unduh tetap ada."
+      },
+      "customModel": {
+        "addButton": "Cari di Hugging Face",
+        "title": "Cari model di Hugging Face",
+        "subtitle": "Cari model GGUF, pilih versinya, lalu unduh langsung ke perangkat ini.",
+        "searchPlaceholder": "Cari nama model atau pembuatnya…",
+        "popularTitle": "Model GGUF populer",
+        "resultsTitle": "Hasil pencarian",
+        "resultCount_one": "{{count}} model",
+        "resultCount_other": "{{count}} model",
+        "searching": "Mencari di Hugging Face…",
+        "searchError": "Pencarian gagal. Cek internet kamu lalu coba lagi.",
+        "tryAgain": "Coba lagi",
+        "noResults": "Nggak ketemu. Coba kata lain.",
+        "downloads": "{{value}} unduhan",
+        "visionBadge": "Bisa lihat gambar",
+        "back": "Kembali ke hasil",
+        "loadingFiles": "Memuat daftar file…",
+        "repoFilesError": "File model ini gagal dimuat.",
+        "noGgufFiles": "Repositori ini nggak punya file .gguf yang bisa diunduh.",
+        "selectQuant": "Pilih unduhan",
+        "selectQuantHint": "Bingung? Q4_K_M biasanya paling seimbang antara kualitas, kecepatan, dan memori.",
+        "enableVision": "Sertakan kemampuan lihat layar",
+        "enableVisionHint": "Mengunduh file tambahan supaya model bisa mengerti gambar.",
+        "add": "Unduh",
+        "adding": "Memulai…",
+        "addError": "Model ini gagal ditambahkan. Coba lagi ya."
+      },
+      "localModel": {
+        "addButton": "Pakai model lokal",
+        "title": "Pakai model yang sudah kamu punya",
+        "subtitle": "Tambah file .gguf atau Whisper .bin dari perangkat ini, atau tautkan folder. Nggak ada yang disalin.",
+        "pickFiles": "Pilih file model",
+        "pickFilesHint": "Pilih satu atau beberapa file .gguf atau .bin. Cocok buat satu model yang baru kamu buat.",
+        "linkFolder": "Tautkan folder",
+        "linkFolderHint": "Dipindai otomatis, termasuk subfolder. Boleh tautkan sebanyak apa pun.",
+        "fileFilter": "File model",
+        "filesAdded_one": "{{count}} model ditambahkan.",
+        "filesAdded_other": "{{count}} model ditambahkan.",
+        "folderAdded_one": "Folder ditautkan. Ketemu {{count}} model.",
+        "folderAdded_other": "Folder ditautkan. Ketemu {{count}} model.",
+        "folderRemoved": "Tautan folder dilepas. File kamu nggak disentuh.",
+        "foldersTitle": "Folder yang ditautkan",
+        "removeFolder": "Lepas {{folder}}",
+        "rescan": "Pindai ulang",
+        "rescanning": "Memindai ulang…",
+        "rescanDone_one": "Ketemu {{count}} model lokal.",
+        "rescanDone_other": "Ketemu {{count}} model lokal.",
+        "footnote": "Folder yang ditautkan dipindai ulang tiap Alpha dibuka, jadi model yang kamu tambahkan nanti muncul sendiri. Melepas folder atau membuang model cuma menghapusnya dari daftar ini, file kamu tetap di tempatnya.",
+        "removeTitle": "Buang dari daftar?",
+        "removeConfirm": "Buang \"{{modelName}}\" dari daftar model kamu?\n\nFile-nya tetap ada di:\n{{path}}",
+        "missingBadge": "File hilang",
+        "fileMissing": "File model ini sudah nggak ada di:\n{{path}}\n\nMungkin dipindah, ganti nama, atau ada di drive yang nggak tersambung.",
+        "foldersEmptyShort": "Belum ada folder yang ditautkan."
+      }
+    },
+    "sound": {
+      "title": "Suara",
+      "microphone": {
+        "title": "Mikrofon",
+        "description": "Pilih mikrofon yang dipakai",
+        "placeholder": "Pilih mikrofon…",
+        "loading": "Memuat…"
+      },
+      "audioFeedback": {
+        "label": "Bunyi penanda",
+        "description": "Bunyikan nada waktu rekaman mulai dan berhenti"
+      },
+      "soundTheme": {
+        "label": "Jenis bunyi",
+        "description": "Pilih bunyi mulai dan berhenti",
+        "default": "Bawaan",
+        "preview": "Coba bunyinya",
+        "themes": {
+          "custom": "Punyamu"
+        }
+      },
+      "outputDevice": {
+        "title": "Speaker",
+        "description": "Pilih speaker buat bunyi penanda",
+        "placeholder": "Pilih speaker…",
+        "loading": "Memuat…"
+      },
+      "volume": {
+        "title": "Volume",
+        "description": "Atur volume bunyi penanda"
+      },
+      "ducking": {
+        "label": "Saat merekam",
+        "ariaLabel": "Suara lain saat merekam",
+        "description": "Kecilkan atau bisukan suara lain waktu kamu merekam, supaya nggak mengganggu atau masuk ke mikrofon. Suaranya balik lagi begitu rekaman selesai.",
+        "options": {
+          "off": "Biarkan",
+          "lower": "Kecilkan",
+          "mute": "Bisukan"
+        },
+        "amount": {
+          "label": "Kecilkan sebanyak",
+          "description": "Seberapa pelan suara lain dibuat. Geser sambil memutar sesuatu buat mendengar bedanya. Kalau kamu ubah sendiri volumenya waktu merekam, volumenya tetap di situ."
+        }
+      }
+    },
+    "advanced": {
+      "title": "Lanjutan",
+      "groups": {
+        "app": "Aplikasi",
+        "output": "Hasil",
+        "transcription": "Transkripsi",
+        "textReplacements": "Penggantian teks",
+        "history": "Riwayat",
+        "aiCorrection": "Perapian AI",
+        "experimental": "Percobaan"
+      },
+      "postProcessTimeout": {
+        "title": "Batas waktu Perapian AI",
+        "description": "Berapa lama menunggu model sebelum menyerah dan menempel transkrip aslinya. Untuk model lokal, kasih waktu cukup karena pertama kali harus dimuat dulu.",
+        "seconds": "{{seconds}} detik"
+      },
+      "experimentalToggle": {
+        "label": "Fitur percobaan",
+        "description": "Tampilkan fitur yang masih dikembangkan. Biasanya mati."
+      },
+      "lazyStreamClose": {
+        "label": "Biarkan mikrofon nyala di antara dikte",
+        "description": "Dikte beruntun jadi lebih cepat. Bisa menurunkan kualitas suara Bluetooth."
+      },
+      "mouseButtonShortcuts": {
+        "label": "Tombol mouse sebagai pintasan",
+        "description": "Pakai tombol tengah, Mundur, atau Maju di mouse sebagai pintasan: klik tombol pintasannya, lalu tekan tombol mouse. Selama jadi pintasan, tombol itu nggak melakukan hal lain.",
+        "needsEngine": "Butuh mesin keyboard Alpha Keys."
+      },
+      "longFormChunking": {
+        "title": "Pecah rekaman panjang",
+        "description": "Dikte panjang ditulis per bagian di jeda yang wajar, biar tetap akurat."
+      },
+      "acceleration": {
+        "title": "Pemroses suara",
+        "description": "Otomatis memakai kartu grafis kamu, yang khusus kalau ada dua. Pilih Prosesor kalau dikte sering berhenti atau driver grafis bermasalah. Lebih lambat, tapi jalan di mana saja.",
+        "auto": "Otomatis",
+        "cpu": "Prosesor (CPU)"
+      },
+      "startHidden": {
+        "label": "Mulai tersembunyi",
+        "description": "Langsung ke tray tanpa membuka jendela."
+      },
+      "autostart": {
+        "label": "Nyala bareng komputer",
+        "description": "Buka Alpha otomatis waktu kamu masuk ke Windows."
+      },
+      "showTrayIcon": {
+        "label": "Tampilkan ikon tray",
+        "description": "Simpan Alpha di tray, pojok kanan bawah."
+      },
+      "closeBehavior": {
+        "label": "Keluar waktu jendela ditutup",
+        "description": "Kalau mati, menutup jendela tetap membiarkan Alpha jalan di tray, jadi pintasannya masih berfungsi. Kalau nyala, Alpha benar-benar keluar."
+      },
+      "overlayStyle": {
+        "title": "Tampilan rekam",
+        "description": "Tampilan waktu kamu mendikte. Tidak ada menyembunyikannya, Minimal berupa pil kecil, dan Langsung menampilkan kata-katamu sambil kamu ngomong (untuk model yang mendukung).",
+        "options": {
+          "none": "Tidak ada",
+          "minimal": "Kecil",
+          "live": "Langsung"
+        }
+      },
+      "overlayLinger": {
+        "title": "Lama teks tetap di layar",
+        "description": "Berapa lama kartunya tetap tampil setelah kamu selesai mendikte. Arahkan kursor ke kartunya biar tetap terbuka.",
+        "options": {
+          "quick": "Sebentar (1 detik)",
+          "standard": "Biasa (3 detik)",
+          "long": "Lebih lama (6 detik)",
+          "extended": "Lama banget (10 detik)"
+        }
+      },
+      "overlay": {
+        "title": "Posisi tampilan rekam",
+        "description": "Tempat tampilan rekam muncul di layar.",
+        "options": {
+          "none": "Tidak ada",
+          "bottom": "Bawah",
+          "top": "Atas",
+          "topleft": "Kiri atas",
+          "topright": "Kanan atas",
+          "bottomleft": "Kiri bawah",
+          "bottomright": "Kanan bawah"
+        }
+      },
+      "pasteMethod": {
+        "title": "Cara menempel",
+        "description": "Cara teksnya dimasukkan ke aplikasi yang lagi dipakai.",
+        "options": {
+          "clipboard": "Papan klip ({{modifier}}+V)",
+          "clipboardCtrlShiftV": "Papan klip (Ctrl+Shift+V)",
+          "clipboardShiftInsert": "Papan klip (Shift+Insert)",
+          "direct": "Langsung diketik",
+          "none": "Tidak ada",
+          "externalScript": "Skrip luar"
+        }
+      },
+      "typingTool": {
+        "options": {
+          "auto": "Otomatis (disarankan)"
+        }
+      },
+      "clipboardHandling": {
+        "title": "Papan klip",
+        "description": "Apakah teksnya tetap di papan klip setelah ditempel.",
+        "options": {
+          "dontModify": "Jangan ubah papan klip",
+          "copyToClipboard": "Salin ke papan klip"
+        }
+      },
+      "autoSubmit": {
+        "title": "Kirim otomatis",
+        "description": "Tekan tombol kirim otomatis setelah teksnya masuk.",
+        "options": {
+          "off": "Mati"
+        }
+      },
+      "translateToEnglish": {
+        "label": "Terjemahkan ke bahasa Inggris",
+        "description": "Ucapan dalam bahasa lain diterjemahkan ke bahasa Inggris.",
+        "descriptionUnsupported": "Model {{model}} tidak bisa menerjemahkan."
+      },
+      "modelUnload": {
+        "title": "Matikan model",
+        "description": "Kosongkan memori kalau modelnya sudah lama tidak dipakai.",
+        "options": {
+          "never": "Jangan pernah",
+          "immediately": "Langsung",
+          "min2": "Setelah 2 menit",
+          "min5": "Setelah 5 menit",
+          "min10": "Setelah 10 menit",
+          "min15": "Setelah 15 menit",
+          "hour1": "Setelah 1 jam",
+          "sec15": "Setelah 15 detik (Debug)"
+        }
+      },
+      "customWords": {
+        "title": "Kata khusus",
+        "description": "Nama, produk, dan frasa yang harus dieja sesuai maumu.",
+        "info": "Contoh: tambahkan “Kokoro” kalau Alpha menulis “koko ro”.",
+        "placeholder": "Tambah nama, istilah, atau frasa pendek",
+        "add": "Tambah",
+        "empty": "Belum ada kata khusus.",
+        "remove": "Hapus {{word}}",
+        "duplicate": "\"{{word}}\" sudah ada"
+      },
+      "autoLearn": {
+        "label": "Pelajari kata yang aku perbaiki",
+        "description": "Mengingat ejaanmu waktu kamu memperbaiki kata yang salah.",
+        "info": "Alpha cuma membaca kolom yang baru dia ketik, sekitar satu menit. Tidak ada yang dikirim ke mana pun, dan semua kata yang dipelajari ada di sini.",
+        "unsupported": "Belajar dari koreksi baru ada di Windows. Kamu tetap bisa menambah kata sendiri di atas.",
+        "learnedTitle": "Dipelajari dari perbaikanmu",
+        "learnedEmpty": "Belum ada. Perbaiki kata yang salah di aplikasi tempat kamu mendikte, nanti muncul di sini.",
+        "keep": "Simpan {{word}} di kata khusus",
+        "remove": "Lupakan {{word}}",
+        "clearAll": "Lupakan semua",
+        "reviewHint": "Ini cuma tebakan. Centang buat memindahkannya ke kata kamu sendiri, atau hapus. Yang paling lama dibuang kalau lebih dari {{max}}."
+      },
+      "textReplacements": {
+        "title": "Ganti teks",
+        "description": "Ganti frasa di transkrip dengan teks yang sering kamu pakai. Contoh: “email aku” jadi “alex@example.com”.",
+        "rulesTitle": "Aturan pengganti",
+        "addRule": "Tambah pengganti",
+        "searchLabel": "Frasa yang diucapkan",
+        "searchPlaceholder": "email aku",
+        "replaceLabel": "Masukkan teks ini",
+        "advanced": "Pilihan lanjutan",
+        "trimBefore": "Rapatkan sebelumnya",
+        "trimAfter": "Rapatkan sesudahnya",
+        "enabledLabel": "Aktif",
+        "remove": "Hapus aturan",
+        "import": "Impor",
+        "export": "Ekspor",
+        "importSuccess": "{{count}} aturan pengganti diimpor",
+        "importError": "Gagal mengimpor: file ini bukan daftar pengganti yang benar",
+        "exportSuccess": "Daftar pengganti diekspor",
+        "exportError": "Daftar pengganti gagal diekspor",
+        "magicHint": "Pakai [date], [time], [uppercase], [lowercase], [capitalize], atau [nospace] di teks yang dimasukkan.",
+        "capitalization": {
+          "label": "Huruf",
+          "none": "Tidak ada",
+          "uppercase": "HURUF BESAR",
+          "lowercase": "huruf kecil",
+          "capitalize": "Awal Besar"
+        }
+      }
+    },
+    "postProcessing": {
+      "errors": {
+        "saveFailed": "Pengaturan Perapian AI gagal disimpan.",
+        "modelsLoadFailed": "Model dari penyedia ini gagal dimuat.",
+        "promptCreateFailed": "Instruksi gagal dibuat.",
+        "promptSelectFailed": "Instruksi dibuat, tapi gagal dipilih.",
+        "promptUpdateFailed": "Instruksi gagal diperbarui.",
+        "promptDeleteFailed": "Instruksi gagal dihapus.",
+        "promptRestoreFailed": "Instruksi gagal dikembalikan.",
+        "toneSelectFailed": "Gaya tulisan gagal dipilih.",
+        "toneCreateFailed": "Gaya tulisan gagal dibuat.",
+        "toneSelectAfterCreateFailed": "Gaya dibuat, tapi gagal dipilih.",
+        "toneUpdateFailed": "Gaya tulisan gagal diperbarui.",
+        "toneDeleteFailed": "Gaya tulisan gagal dihapus."
+      },
+      "tone": {
+        "options": {
+          "none": "Tidak ada (cuma dirapikan)",
+          "formal": "Formal",
+          "casual": "Santai",
+          "professional": "Profesional",
+          "friendly": "Ramah",
+          "concise": "Ringkas"
+        },
+        "namePlaceholder": "Contoh: Tenang dan rapi",
+        "createTone": "Buat gaya",
+        "updateTone": "Simpan perubahan",
+        "deleteTone": "Hapus gaya"
+      },
+      "api": {
+        "location": {
+          "title": "Jalan di mana",
+          "description": "Rapikan secara pribadi dengan model yang diunduh, atau pakai penyedia cloud."
+        },
+        "provider": {
+          "title": "Penyedia",
+          "description": "Pilih penyedia yang cocok dengan OpenAI."
+        },
+        "baseUrl": {
+          "description": "Alamat API penyedia yang dipilih. Bisa diubah untuk Kustom, Lokal, dan Azure OpenAI.",
+          "managed": "Alamatnya diatur oleh penyedia yang dipilih."
+        },
+        "apiKey": {
+          "title": "Kunci API",
+          "description": "Kunci API untuk penyedia yang dipilih."
+        },
+        "model": {
+          "title": "Model",
+          "descriptionCustom": "Isi nama model yang diminta penyedia kustom kamu.",
+          "descriptionDefault": "Pilih model yang disediakan penyedia ini.",
+          "placeholderWithOptions": "Cari atau pilih model",
+          "placeholderNoOptions": "Ketik nama model",
+          "refreshModels": "Muat ulang model"
+        },
+        "testConnection": {
+          "title": "Tes sambungan",
+          "description": "Mengirim satu permintaan pendek buat memastikan Perapian AI bisa memakai model ini. Model di perangkat dimuat dulu, jadi tes pertama bisa agak lama.",
+          "button": "Tes sambungan",
+          "testing": "Mengetes…"
+        }
+      },
+      "prompts": {
+        "selectedPrompt": {
+          "title": "Instruksi",
+          "description": "Instruksi dasar: apa yang dibetulkan model, dan apa yang harus dibiarkan. Teks ucapan kamu dikirim terpisah, jadi tulis instruksinya saja."
+        },
+        "noPrompts": "Belum ada instruksi",
+        "nonePrompt": "Tidak ada (tanpa instruksi)",
+        "selectPrompt": "Pilih instruksi",
+        "createNew": "Buat instruksi baru",
+        "edit": "Ubah",
+        "closeEditor": "Tutup",
+        "promptLabel": "Nama instruksi",
+        "promptLabelPlaceholder": "Isi nama instruksi",
+        "promptInstructions": "Isi instruksi",
+        "promptInstructionsPlaceholder": "Tulis instruksi buat merapikan transkrip. Contoh: Betulkan tata bahasa dan tanda baca, lalu tulis ulang jadi pesan yang rapi dan profesional.",
+        "updatePrompt": "Perbarui instruksi",
+        "deletePrompt": "Hapus instruksi",
+        "restorePrompt": "Kembalikan yang disarankan",
+        "createPrompt": "Buat instruksi",
+        "cancel": "Batal",
+        "selectToEdit": "Pilih instruksi di atas buat melihat dan mengubah isinya.",
+        "createFirst": "Klik 'Buat instruksi baru' di atas buat membuat instruksi pertama kamu."
+      }
+    },
+    "dictation": {
+      "cloud": {
+        "groupTitle": "Transkripsi jalan di mana",
+        "engine": {
+          "title": "Mesin ucapan ke teks",
+          "description": "Di komputer ini, atau penyedia online dengan kunci kamu sendiri.",
+          "info": "Di perangkat memakai model yang kamu unduh: pribadi, gratis, dan offline. Cloud mengirim rekaman kamu ke penyedia pilihanmu dan mereka menagih per menit suara, tapi modelnya paling canggih tanpa unduhan dan tanpa kartu grafis."
+        },
+        "bypassNotice": "Transkripsi cloud lagi nyala, jadi model di atas nggak dipakai dan nggak dimuat.",
+        "provider": {
+          "title": "Penyedia"
+        },
+        "key": {
+          "title": "Kunci API",
+          "stored": "Kunci tersimpan di penyimpanan aman sistem.",
+          "missing": "Belum ada kunci untuk penyedia ini.",
+          "placeholder": "Tempel kunci API kamu",
+          "replacePlaceholder": "Tempel kunci baru buat mengganti yang tersimpan",
+          "save": "Simpan",
+          "saved": "Kunci API disimpan",
+          "clear": "Hapus",
+          "getOne": "Dapatkan kunci"
+        },
+        "endpoint": {
+          "description": "Alamat server transkripsi yang cocok dengan OpenAI."
+        },
+        "amazon": {
+          "region": {
+            "title": "Wilayah"
+          }
+        },
+        "model": {
+          "title": "Model",
+          "info": "Ketik model apa pun yang disediakan, atau muat daftarnya. Untuk ElevenLabs, pilih scribe_v2_realtime supaya ditulis sambil kamu ngomong, dan scribe_v2 kalau ditulis setelah selesai.",
+          "load": "Muat model"
+        },
+        "streaming": {
+          "label": "Tulis sambil aku ngomong",
+          "description": "Teks masuk waktu kamu masih ngomong, jadi waktu tombol dilepas tinggal beberapa kata terakhir.",
+          "needsRealtimeModel": "Pilih model realtime di atas buat memakai ini. Model sekarang baru menulis setelah kamu selesai."
+        },
+        "keyterms": {
+          "label": "Kirim kata-kata khususku",
+          "description": "Mengirim kamus kamu ke penyedia supaya ejaannya mengikuti kata-kata itu.",
+          "unsupported": "{{provider}} nggak bisa menerima daftar kata, jadi kata khusus kamu dibetulkan di komputer ini."
+        },
+        "noVerbatim": {
+          "label": "Buang kata pengisi",
+          "description": "Membuang \"em\", \"eh\", salah mulai, dan pengulangan. Matikan kalau mau persis kata per kata."
+        },
+        "language": {
+          "description": "Bahasa yang kamu pakai. Semua penyedia di sini menjawab dalam bahasa yang sama. Kalau diberi tahu dari awal hasilnya lebih akurat, dan Otomatis membiarkannya menebak sendiri."
+        },
+        "translate": {
+          "supported": "{{provider}} bisa mengembalikan bahasa Inggris dari bahasa yang kamu pakai. Cuma bahasa Inggris."
+        },
+        "test": {
+          "title": "Tes sambungan",
+          "description": "Mengirim satu detik suara buat mengecek kunci, alamat, dan modelnya.",
+          "action": "Jalankan tes",
+          "running": "Mengetes…"
+        }
+      },
+      "aiCleanup": {
+        "unloadTimeout": {
+          "title": "Simpan model perapian di memori",
+          "description": "Berapa lama model perapian tetap di memori setelah nggak dipakai. Makin lama, makin jarang perlu dimuat ulang. Model yang diam memakai memori tapi nggak membebani prosesor. Terpisah dari pengaturan asisten."
+        },
+        "catalog": {
+          "recommendedDescription": "SpeakoFlow Mini dilatih khusus buat tugas ini dan mengalahkan model yang jauh lebih besar."
+        },
+        "tunedModelNotice": "Model ini dilatih buat merapikan dikte bahasa Inggris, jadi paling bagus dengan instruksi yang disarankan dan tanpa gaya."
+      },
+      "spokenEmoji": {
+        "title": "Emoji lewat suara",
+        "description": "Bilang “happy emoji” atau “thumbs up emoji” buat memasukkan 😊 atau 👍. Diolah di perangkat kamu; nama yang nggak dikenal tetap jadi teks."
+      },
+      "flow": {
+        "groupTitle": "Buat dengan Flow",
+        "enableLabel": "Buat dengan Flow",
+        "enableDescription": "Mulai dikte dengan frasa pemicu supaya AI menuliskan hasilnya. “Hey Flow, tulis email sopan minta ganti jadwal” langsung menempel email yang sudah jadi.",
+        "phraseLabel": "Frasa pemicu",
+        "phraseDescription": "Flow cuma aktif kalau dikte diawali frasa ini. Di tempat lain, kata yang sama ditempel seperti dikte biasa. Memakai model asisten kamu; kosongkan buat balik ke “Hey Flow”.",
+        "screenLabel": "Boleh lihat layar",
+        "screenDescription": "Flow boleh mengambil satu tangkapan layar kalau perintahnya jelas soal layar kamu, misalnya “lihat email ini dan buatkan balasan”. Modelnya yang memutuskan perlu atau nggak. Terpisah dari izin layar asisten."
+      }
+    },
+    "history": {
+      "storage": {
+        "title": "Penyimpanan rekaman",
+        "description": "Ini mengatur rekaman dikte dan Flow. Rekaman berbintang selalu disimpan. Obrolan asisten punya penyimpanan sendiri."
+      },
+      "filters": {
+        "label": "Jenis riwayat",
+        "all": "Semua",
+        "recordings": "Dikte",
+        "asks": "Asisten",
+        "calls": "Obrolan"
+      },
+      "openFolder": "Buka folder rekaman",
+      "loading": "Memuat riwayat…",
+      "empty": "Belum ada apa-apa. Dikte, hasil Flow, dan obrolan asisten kamu bakal muncul di sini.",
+      "emptyRecordings": "Belum ada dikte.",
+      "emptyFlow": "Belum ada hasil Flow.",
+      "emptyAsks": "Belum ada pertanyaan.",
+      "emptyCalls": "Belum ada obrolan.",
+      "kinds": {
+        "ask": "Asisten",
+        "call": "Obrolan"
+      },
+      "flowTranscriptLabel": "Kamu bilang",
+      "originalTranscriptionLabel": "Transkrip asli",
+      "flowNoOutput": "Flow nggak menghasilkan apa-apa.",
+      "copyToClipboard": "Salin transkrip",
+      "copyFlowOutput": "Salin hasil Flow",
+      "copyFinalText": "Salin teks akhir",
+      "save": "Simpan transkrip",
+      "unsave": "Buang dari simpanan",
+      "delete": "Hapus",
+      "deleteError": "Gagal dihapus. Coba lagi ya.",
+      "retranscribe": "Transkrip ulang",
+      "retranscribeError": "Gagal ditranskrip ulang. Coba lagi ya.",
+      "transcribing": "Menranskrip…",
+      "copyConversation": "Salin obrolan",
+      "copyAnswer": "Salin jawaban",
+      "noAnswer": "Nggak ada jawaban yang tersimpan untuk pertanyaan ini.",
+      "branchConversation": "Lanjut dari sini sebagai obrolan baru. Yang ini tetap apa adanya.",
+      "roleUser": "Kamu",
+      "roleAssistant": "Alpha",
+      "screenshotAttached": "Lihat layar",
+      "messageCount_one": "{{count}} pesan",
+      "messageCount_other": "{{count}} pesan",
+      "deleteAssistantError": "Obrolan gagal dihapus. Coba lagi ya.",
+      "openFolderError": "Folder rekaman gagal dibuka."
+    },
+    "debug": {
+      "historyLimit": {
+        "title": "Batas rekaman",
+        "entries": "rekaman"
+      },
+      "recordingRetention": {
+        "title": "Hapus rekaman otomatis",
+        "description": "Pilih kapan rekaman tanpa bintang dihapus. Langsung berlaku, dan tidak menyentuh obrolan asisten.",
+        "never": "Jangan pernah",
+        "preserveLimit": "Simpan sejumlah tertentu",
+        "days3": "Setelah 3 hari",
+        "weeks2": "Setelah 2 minggu",
+        "months3": "Setelah 3 bulan",
+        "customDays": "Setelah beberapa hari",
+        "customDaysTitle": "Hapus setelah",
+        "days": "hari",
+        "savedToast": "Tersimpan.",
+        "confirmTitle_other": "Ini menghapus {{count}} rekaman",
+        "confirmTitleUnknown": "Ini bisa menghapus rekaman",
+        "confirmBody": "Suara dan transkripnya dihapus dari komputer ini dan tidak bisa dikembalikan. Rekaman berbintang tetap disimpan."
+      },
+      "smartSpacing": {
+        "label": "Spasi pintar",
+        "description": "Menyesuaikan dikte dengan teks yang sudah ada, biar katanya tidak menempel."
+      },
+      "smartSpacingFixCase": {
+        "label": "Perbaiki huruf besar",
+        "description": "Mulai dengan huruf kecil kalau melanjutkan kalimat."
+      },
+      "smartSpacingJoin": {
+        "label": "Sambung kalimat yang terjeda",
+        "description": "Hapus titik yang muncul waktu kamu berhenti di tengah kalimat."
+      }
+    },
+    "about": {
+      "folders": {
+        "title": "Folder"
+      },
+      "appDataDirectory": {
+        "title": "Folder data aplikasi",
+        "description": "Tempat Alpha menyimpan model, riwayat, dan pengaturan kamu."
+      },
+      "sourceCode": {
+        "title": "Kode sumber",
+        "button": "Lihat di GitHub"
+      },
+      "license": {
+        "title": "Lisensi",
+        "description": "Alpha bersumber terbuka dengan Lisensi MIT. Dibuat dari SpeakoFlow oleh Abhishek Barali, yang dibuat dari Handy oleh CJ Pais (dua-duanya juga MIT).",
+        "button": "Lihat lisensi"
+      }
+    },
+    "assistant": {
+      "enable": {
+        "title": "Asisten",
+        "label": "Nyalakan asisten",
+        "description": "Matikan supaya Alpha cuma buat dikte. Panel mengambang ditutup, tombolnya dibebaskan, dan memorinya dikembalikan. Buat dengan Flow dan Perapian AI tetap jalan."
+      },
+      "shortcuts": {
+        "title": "Pintasan"
+      },
+      "brain": {
+        "title": "Otak asisten",
+        "whereLabel": "Jalan di mana",
+        "testLabel": "Tes sambungan",
+        "testDescription": "Mengirim satu pertanyaan pendek buat memastikan asisten bisa memakai model ini. Model di perangkat dimuat dulu, jadi tes pertama bisa agak lama.",
+        "testButton": "Tes sambungan",
+        "testing": "Mengetes…",
+        "onDevice": "Di komputer ini",
+        "cloud": "Cloud",
+        "recommendedDescription": "Tiga pilihan buat ngobrol: tercepat, disarankan, dan yang lebih pintar tapi lebih lambat.",
+        "acceleratorDetected": "{{name}} · memori grafis {{memory}} GB",
+        "acceleratorDetectedDedicated": "{{name}} · VRAM khusus {{memory}} GB",
+        "acceleratorDetectedIntegrated": "{{name}} · memori grafis bersama {{memory}} GB",
+        "acceleratorDetectedNoMemory": "{{name}} terdeteksi · memori grafis nggak diketahui",
+        "acceleratorUnknownWithMemory": "Memori grafis nggak diketahui · RAM {{memory}} GB buat cadangan prosesor",
+        "acceleratorUnknown": "Memori grafis nggak diketahui · kecepatan jawaban nggak bisa diperkirakan",
+        "detailFile": "File",
+        "detailLocation": "Lokasi",
+        "detailFormat": "Format",
+        "detailId": "ID model",
+        "switchBeforeDelete": "Model ini lagi dipakai. Ganti ke model lain dulu sebelum menghapusnya.",
+        "deleteModelConfirm": "Hapus {{modelName}}? File unduhan dan catatannya bakal dihapus.",
+        "deleteModelFailed": "Model gagal dihapus.",
+        "finderSectionTitle": "Model lain di perangkat",
+        "huggingFaceTitle": "Model kamu",
+        "catalogEmpty": "Belum ada model lokal yang disarankan sekarang."
+      },
+      "provider": {
+        "saveFailed": "Penyedia asisten gagal diganti.",
+        "providerLabel": "Penyedia",
+        "baseUrlDescription": "Alamat yang cocok dengan OpenAI. Alamat Azure disesuaikan otomatis.",
+        "apiKeyLabel": "Kunci API",
+        "apiKeyDescription": "Dipakai bareng Perapian AI.",
+        "apiKeyPlaceholder": "Masukkan kunci API…",
+        "modelLabel": "Model",
+        "modelSearchPlaceholder": "Cari atau ketik model…",
+        "loadModels": "Muat model",
+        "noModelsFound": "Nggak ada model yang muncul. Ketik saja namanya.",
+        "builtinEngineMissing": "Pertama kali dipakai, mesin lokal kecil diunduh otomatis (sekali saja), lalu jalan offline. Nggak perlu diatur.",
+        "builtinEngineDownloading": "Mengunduh mesin lokal… {{percent}}%",
+        "builtinEnginePreparing": "Mengunduh mesin lokal…",
+        "builtinEngineExtracting": "Memasang mesin lokal…",
+        "contextSizeLabel": "Panjang ingatan obrolan",
+        "contextSizeDescription": "Seberapa banyak obrolan yang bisa dibaca model sekaligus. Makin besar makin banyak yang diingat, tapi makin boros memori dan lama dimuat.",
+        "unloadTimeoutLabel": "Lepas dari memori setelah",
+        "unloadTimeoutDescription": "Kosongkan memori dengan melepas model lokal setelah nggak dipakai selama ini. Dimuat lagi otomatis waktu dipakai."
+      },
+      "characters": {
+        "galleryLabel": "Profil kamu",
+        "meowsOnly": "Cuma mengeong",
+        "builtin": "Bawaan",
+        "custom": "Kustom",
+        "newName": "Profil baru",
+        "copyName": "Salinan {{name}}",
+        "aiPlaceholder": "mis. penulis catatan yang ringkas, atau guru sabar yang menjelaskan tiap langkah",
+        "aiDictate": "Diktekan deskripsinya",
+        "aiDictateStop": "Berhenti mendikte",
+        "nameLabel": "Nama",
+        "catNote": "Si Kucing mengabaikan AI sama sekali, dia cuma mengeong. Nggak ada yang perlu diatur."
+      },
+      "behavior": {
+        "title": "Perilaku"
+      },
+      "memory": {
+        "label": "Ingatan obrolan",
+        "description": "Berapa pesan terakhir yang dikirim tiap giliran. 0 berarti nggak mengingat."
+      },
+      "autoSummarize": {
+        "label": "Ringkas obrolan panjang",
+        "description": "Meringkas obrolan panjang supaya asisten nggak lupa bagian awalnya."
+      },
+      "responseLength": {
+        "label": "Panjang jawaban",
+        "description": "Panjang jawaban yang kamu suka. \"Tanpa pengaruh\" membiarkan instruksi kamu apa adanya.",
+        "options": {
+          "default": "Tanpa pengaruh",
+          "short": "Pendek",
+          "medium": "Sedang",
+          "long": "Panjang"
+        }
+      },
+      "vision": {
+        "timing": {
+          "label": "Kapan layar diambil"
+        }
+      },
+      "webSearch": {
+        "title": "Cari di internet",
+        "enableLabel": "Boleh cari di internet",
+        "enableDescription": "Asisten boleh cari di internet kalau pertanyaannya butuh info terbaru.",
+        "openRouterNativeLabel": "Pakai pencarian bawaan OpenRouter",
+        "openRouterNativeDescription": "Kalau nyala, OpenRouter yang mencari dan memakai saldo OpenRouter kamu. Kalau mati, aplikasi mencari lewat penyedia di bawah.",
+        "providerLabel": "Penyedia pencarian",
+        "providerDescription": "Tavily langsung jalan tanpa akun dan tanpa kunci. Penyedia lain butuh kunci sendiri.",
+        "providers": {
+          "serper": "Serper (Google, cepat)",
+          "tavily": "Tavily (gratis, tanpa akun)",
+          "tinyfish": "TinyFish (gratis, tanpa kartu)"
+        },
+        "apiKeyLabel": "Kunci API",
+        "apiKeyPlaceholder": "Masukkan kunci API…",
+        "depthLabel": "Kedalaman pencarian",
+        "depthDescription": "Cepat buat fakta sederhana, Standar buat kebanyakan pertanyaan, Dalam buat yang sulit.",
+        "depthOptions": {
+          "low": "Cepat",
+          "medium": "Standar",
+          "high": "Dalam"
+        },
+        "localSmartLabel": "Keputusan cari yang lebih pintar (model lokal)",
+        "localSmartDescription": "Biarkan model lokal memutuskan kapan perlu mencari. Kalau mati, dipakai cek kata kunci yang cepat.",
+        "testLabel": "Tes pencarian",
+        "testButton": "Tes pencarian",
+        "testing": "Mencari…",
+        "testResult": "Dapat {{count}} hasil."
+      },
+      "tts": {
+        "title": "Suara jawaban",
+        "enableLabel": "Bacakan jawaban waktu ngobrol",
+        "enableDescription": "Jawaban dibacakan waktu kamu lagi ngobrol langsung. Jawaban teks cepat nggak pernah dibacakan.",
+        "stopOnDictationLabel": "Stop suara waktu dikte mulai",
+        "engineLabel": "Mesin",
+        "sectionLocal": "Di komputer ini",
+        "sectionLocalHint": "Gratis dan pribadi. Jalan di komputer ini dan bisa offline.",
+        "sectionCloud": "Cloud",
+        "sectionCloudHint": "Butuh kunci API dari penyedianya. Kustom tersambung ke server suara milik kamu sendiri.",
+        "readyLabel": "Siap dipakai",
+        "kokoroSetupLabel": "Model suara Kokoro",
+        "kokoroSetupDescription": "Unduh sekali, lalu jawaban suara jalan secara pribadi di perangkat ini.",
+        "kokoroDownload": "Unduh Kokoro",
+        "kokoroDownloading": "Mengunduh Kokoro",
+        "kokoroReady": "Siap di perangkat ini",
+        "kokoroRetry": "Coba unduh lagi",
+        "runsOnLabel": "Jalan di",
+        "runsOn": {
+          "auto": "Otomatis",
+          "gpu": "Kartu grafis",
+          "cpu": "Prosesor"
+        },
+        "kokoroNativeLabel": "Suara lewat prosesor",
+        "kokoroNativeDescription": "Supaya Kokoro tetap cepat lewat prosesor kalau kartu grafisnya nggak sanggup. Unduhan {{size}}.",
+        "kittenSizeLabel": "Ukuran Kitten",
+        "kittenSizeDescription": "Ketiga ukuran punya delapan suara yang sama. Yang lebih besar terdengar lebih alami tapi lebih lama mulai bicara, apalagi di prosesor kecil.",
+        "kittenSizes": {
+          "nano": "Nano · tercepat ({{size}})",
+          "micro": "Micro · seimbang ({{size}})",
+          "mini": "Mini · paling alami ({{size}})"
+        },
+        "packLabel": {
+          "kitten": "Suara Kitten",
+          "pocket": "Suara Pocket TTS",
+          "supertonic": "Suara Supertonic"
+        },
+        "packDescription": {
+          "kitten": "Suara kecil yang jalan di prosesor. Unduhan {{size}}.",
+          "pocket": "Suara alami dari Kyutai, dibuat buat prosesor, dengan 14 pembicara. Unduhan {{size}}.",
+          "supertonic": "Suara cepat dan jernih dari Supertone, dengan sepuluh pembicara. Unduhan {{size}}."
+        },
+        "voiceNamedFemale": "{{name}} (perempuan)",
+        "voiceNamedMale": "{{name}} (laki-laki)",
+        "voiceNumberedFemale": "Perempuan {{n}}",
+        "voiceNumberedMale": "Laki-laki {{n}}",
+        "packDownload": "Unduh ({{size}})",
+        "packDownloading": "Mengunduh",
+        "packInstalling": "Menyiapkan",
+        "packCancel": "Batalkan unduhan",
+        "packRemove": "Hapus",
+        "packUnsupported": "Nggak tersedia di sistem ini",
+        "kittenSuggestLabel": "Coba Kitten",
+        "kittenSuggestDescription": "Prosesor komputer ini kecil. Kitten suara yang lebih ringan dan lebih cepat menjawab di sini.",
+        "kittenSuggestButton": "Pakai Kitten",
+        "engines": {
+          "kokoro": "Kokoro (lokal, gratis)",
+          "kitten": "Kitten (lokal, ringan)",
+          "pocket": "Pocket TTS (lokal)",
+          "supertonic": "Supertonic (lokal)",
+          "custom": "Server sendiri (cocok dengan OpenAI)"
+        },
+        "voiceLabel": "Suara",
+        "dtypeLabel": "Presisi Kokoro",
+        "dtypeDescription": "Cuma buat Kokoro yang jalan di dalam aplikasi. fp32 paling bagus; q8 lebih kecil. Mengubah ini memuat ulang modelnya. Kalau suaranya rusak, atur Jalan di ke Prosesor.",
+        "speedLabel": "Kecepatan suara",
+        "speedDescription": "1× itu normal.",
+        "speedRange": "{{engine}} bisa {{min}}× sampai {{max}}×; di luar itu dipakai batas terdekat.",
+        "speedUnsupported": "{{engine}} selalu bicara dengan kecepatan alaminya.",
+        "speedCustomLabel": "Kecepatan suara sendiri",
+        "volumeLabel": "Volume suara",
+        "volumeDescription": "Seberapa keras jawaban dibacakan. Terpisah dari bunyi penanda.",
+        "expressivenessLabel": "Ekspresi",
+        "expressivenessDescription": "Seberapa hidup suaranya, dari tenang dan rata sampai ramai dan emosional.",
+        "expressivenessSteady": "Tenang",
+        "expressivenessExpressive": "Ekspresif",
+        "expressivenessDefault": "Bawaan suara",
+        "expressivenessReset": "Pakai bawaan suaranya",
+        "expressivenessLevels": {
+          "verySteady": "Sangat tenang",
+          "steady": "Tenang",
+          "balanced": "Seimbang",
+          "lively": "Hidup",
+          "veryExpressive": "Sangat ekspresif"
+        },
+        "audioTagsLabel": "Tanda ekspresi",
+        "audioTagIntensityLabel": "Penampilan",
+        "audioTagIntensityDescription": "Seberapa sering suaranya bereaksi dan menambah efek, dari sedikit sampai penuh.",
+        "audioTagIntensityLevels": {
+          "subtle": "Halus",
+          "balanced": "Seimbang",
+          "theatrical": "Teatrikal"
+        },
+        "testLabel": "Tes suara",
+        "testButton": "Tes suara",
+        "testing": "Mengetes…",
+        "testOk": "Sudah diputar ✓",
+        "testFailed": "Kokoro gagal membuat contohnya. Coba lagi, atau atur Jalan di ke Prosesor.",
+        "testGpuMoved": "Kartu grafis kamu merusak contohnya, jadi dibisukan. Kokoro sekarang memakai prosesor, coba tes lagi.",
+        "testGpuForced": "Kartu grafis kamu merusak contohnya, jadi dibisukan. Atur Jalan di ke Otomatis atau Prosesor.",
+        "testGpuSuspect": "Contohnya rusak, jadi dibisukan. Tes lagi buat mengecek kartu grafis kamu.",
+        "testPhrase": "Halo! Ini tes suara Alpha.",
+        "downloadError": "Model suara Kokoro gagal diunduh",
+        "apiKeyLabel": "Kunci API",
+        "apiKeyDescription": "Kunci API {{provider}} kamu. Tiap mesin suara punya kuncinya sendiri.",
+        "apiKeyOptionalDescription": "Cuma perlu kalau server kamu memintanya.",
+        "modelLabel": "Model",
+        "modelDescription": "Model yang berbicara. Kosongkan buat memakai bawaannya, yang tampil abu-abu.",
+        "voiceLoadDescription": "Tekan Muat suara buat melihat pilihan suara, atau ketik ID suaranya.",
+        "loadVoices": "Muat suara",
+        "loadModels": "Muat model",
+        "modelsUse": "Pakai \"{{model}}\"",
+        "voicesUse": "Pakai \"{{voice}}\"",
+        "elevenVoiceLabel": "ID suara",
+        "kokoroVoices": {
+          "usFemale": "{{name}} (perempuan, AS)",
+          "usFemaleSoft": "{{name}} (perempuan, AS, lembut)",
+          "usMale": "{{name}} (laki-laki, AS)",
+          "ukFemale": "{{name}} (perempuan, Inggris)",
+          "ukMale": "{{name}} (laki-laki, Inggris)"
+        },
+        "dtypes": {
+          "fp32": "fp32 (kualitas terbaik, WebGPU)",
+          "fp16": "fp16 (setengah presisi)",
+          "q8": "q8 (8-bit, cepat di prosesor)",
+          "q4": "q4 (4-bit, tercepat)",
+          "q4f16": "q4f16 (4-bit campuran)"
+        }
+      },
+      "appearance": {
+        "title": "Tampilan panel",
+        "previewLabel": "Pratinjau",
+        "previewUser": "Hei, kamu bisa apa aja?",
+        "previewAssistant": "Banyak! Tanya apa aja, aku juga bisa lihat layar kamu.",
+        "fontSizeLabel": "Ukuran teks",
+        "fontSizes": {
+          "small": "Kecil",
+          "medium": "Sedang",
+          "large": "Besar",
+          "extraLarge": "Sangat besar"
+        },
+        "askDisplayLabel": "Layar yang dipakai",
+        "askDisplayDescription": "Layar tempat asisten muncul. Bawaannya, layar tempat mouse kamu berada.",
+        "askDisplays": {
+          "cursor": "Layar tempat mouse berada",
+          "numbered": "Layar {{number}} ({{width}}×{{height}}){{suffix}}",
+          "mainSuffix": " · utama"
+        },
+        "askAnchorLabel": "Muncul di mana",
+        "askAnchorDescription": "Tempat asisten selalu muncul.",
+        "askAnchors": {
+          "center": "Tengah layar",
+          "top": "Atas",
+          "bottom": "Bawah",
+          "left": "Sisi kiri",
+          "right": "Sisi kanan"
+        },
+        "opacityLabel": "Kepekatan panel",
+        "opacityDescription": "Seberapa pekat panel mengambangnya. 100% berarti penuh; makin kecil, desktop makin kelihatan di baliknya."
+      }
+    },
+    "thinking": {
+      "title": "Mikir dulu",
+      "description": {
+        "cleanup": "Berapa lama model mikir sebelum merapikan dikte kamu. Mati itu paling cepat. Naikkan cuma kalau hasil rapiannya sering salah, karena tiap dikte jadi lebih lama.",
+        "assistant": "Berapa lama model mikir sebelum menjawab. Mati itu paling cepat. Tingkat lebih tinggi lebih jago buat pertanyaan sulit, tapi lebih lama mulai menjawab."
+      },
+      "unsupported": {
+        "builtin": "Model di komputer ini selalu menjawab tanpa mikir dulu, supaya tetap cepat.",
+        "anthropic": "Anthropic nggak membolehkan aplikasi mengatur ini, jadi Claude yang memutuskan. Pakai Claude lewat OpenRouter kalau mau mengaturnya.",
+        "apple": "Apple Intelligence nggak punya pengaturan ini."
+      },
+      "options": {
+        "off": "Mati",
+        "low": "Rendah",
+        "medium": "Sedang",
+        "high": "Tinggi"
+      }
+    }
+  },
+  "meetings": {
+    "newTitle": "Rapat {{when}}",
+    "speakers": {
+      "me": "Kamu",
+      "others": "Yang lain",
+      "numbered": "Pembicara {{number}}"
+    },
+    "recorder": {
+      "recording": "Merekam",
+      "paused": "Dijeda",
+      "start": "Mulai merekam",
+      "starting": "Memulai…",
+      "stop": "Berhenti",
+      "stopping": "Menghentikan…",
+      "stoppingHint": "Menyelesaikan transkrip. Bisa agak lama kalau rapatnya panjang.",
+      "pause": "Jeda",
+      "resume": "Lanjut",
+      "transcriptEmpty": "Belum ada yang tertulis. Teksnya muncul di sini waktu orang ngomong."
+    },
+    "offer": {
+      "detected": "Kayaknya kamu lagi telepon. Mau direkam?",
+      "detectedApp": "{{app}} kayaknya lagi telepon. Mau direkam?",
+      "idle": "Tidak merekam",
+      "record": "Rekam telepon ini",
+      "dismiss": "Lain kali aja"
+    },
+    "autoDetect": {
+      "title": "Tawarkan rekam telepon",
+      "description": "Menyadari kalau aplikasi lain mulai memakai mikrofon kamu, lalu menawarkan buat merekam. Nggak pernah mulai sendiri. Kalau salah tebak, tutup saja kartunya."
+    },
+    "indicator": {
+      "title": "Penanda mengambang",
+      "description": "Pil kecil yang menandakan rekaman lagi jalan. Klik buat melihat transkrip langsung. Matikan supaya layar kamu bersih; rekaman tetap jalan dan kamu hentikan dari halaman ini.",
+      "hide": "Sembunyikan penanda mengambang",
+      "show": "Tampilkan penanda mengambang"
+    },
+    "notesPrefs": {
+      "autoTitle": "Tulis catatan begitu telepon selesai",
+      "autoDescription": "Matikan kalau kamu cuma butuh transkripnya. Kamu tetap bisa menulis catatan satu rapat dari transkripnya.",
+      "languageTitle": "Bahasa catatan",
+      "languageDescription": "Bawaannya, catatan memakai bahasa rapatnya. Pilih satu bahasa kalau mau selalu dalam bahasa itu.",
+      "auto": "Sama dengan rapatnya",
+      "autoHint": "Bahasa yang paling banyak dipakai di rapat"
+    },
+    "pill": {
+      "expand": "Buka transkrip langsung",
+      "collapse": "Balik ke pil kecil",
+      "copy": "Salin transkrip",
+      "copied": "Transkrip disalin",
+      "stop": "Hentikan rekaman",
+      "listening": "Mendengarkan. Ucapan orang muncul di sini.",
+      "micOnly": "Cuma mikrofon kamu yang direkam. Ucapan peserta lain nggak bakal ada di transkrip ini."
+    },
+    "ask": {
+      "placeholder": "Tanya apa saja soal rapat ini…",
+      "send": "Tanya",
+      "stop": "Berhenti",
+      "thinking": "Membaca transkrip…",
+      "title": "Tanya soal rapat ini",
+      "empty": "Tanya apa yang diputuskan, siapa mengerjakan apa, atau hal lain yang dibahas.",
+      "clear": "Hapus pertanyaan-pertanyaan ini"
+    },
+    "systemAudio": {
+      "liveTitle": "Cuma suara kamu yang direkam",
+      "liveBody": "Suara sistem nggak bisa direkam, jadi rapat ini cuma berisi ucapan kamu, bukan ucapan peserta lain.",
+      "unavailableTitle": "Peserta lain nggak bisa direkam di komputer ini",
+      "unavailableBody": "Perekam suara sistem nggak tersedia, jadi rapat yang direkam sekarang cuma berisi suara kamu."
+    },
+    "list": {
+      "title": "Rapat yang direkam",
+      "emptyTitle": "Belum ada rapat",
+      "emptyHint": "Mulai merekam sebelum telepon, nanti Alpha menyimpan transkripnya per pembicara.",
+      "loadMore": "Muat lagi",
+      "speakers_one": "{{count}} pembicara",
+      "speakers_other": "{{count}} pembicara"
+    },
+    "status": {
+      "recording": "Merekam",
+      "processing": "Memproses",
+      "complete": "Selesai",
+      "interrupted": "Terputus"
+    },
+    "delete": {
+      "action": "Hapus rapat",
+      "whileRecording": "Hentikan rekamannya dulu sebelum menghapus rapat ini.",
+      "confirmTitle": "Hapus rapat ini?",
+      "confirmBody": "Transkrip, catatan, dan suaranya dihapus dari komputer ini. Nggak bisa dibatalkan."
+    },
+    "detail": {
+      "rename": "Ganti nama rapat",
+      "gone": "Rapat ini sudah dihapus.",
+      "tabsLabel": "Tampilan rapat"
+    },
+    "tabs": {
+      "myNotes": "Catatanku",
+      "transcript": "Transkrip",
+      "summary": "Ringkasan",
+      "ask": "Tanya"
+    },
+    "discuss": {
+      "button": "Bahas rapat ini",
+      "hint": "Bahas rapat ini sama asisten. Dia tahu apa yang dibicarakan dan bisa mencari di transkripnya.",
+      "whileRecording": "Bisa dipakai setelah rekaman berhenti.",
+      "nothingYet": "Belum ada yang tertulis.",
+      "failed": "Obrolan gagal dimulai: {{error}}",
+      "earlier": "Pembahasan sebelumnya",
+      "continue": "Lanjutkan pembahasan ini",
+      "untitled": "Pembahasan tanpa judul",
+      "messages_one": "{{count}} pesan",
+      "messages_other": "{{count}} pesan",
+      "more": "Selebihnya ada di Obrolan sebelumnya."
+    },
+    "myNotes": {
+      "description": "Tulis yang penting buat kamu. Nanti digabung dengan transkrip waktu catatan dibuat.",
+      "placeholder": "Apa yang mau kamu ingat dari rapat ini…",
+      "saving": "Menyimpan…",
+      "saved": "Tersimpan"
+    },
+    "transcript": {
+      "empty": "Rapat ini nggak punya transkrip.",
+      "loadingMore": "Memuat lanjutan transkrip…",
+      "renameSpeaker": "Ganti nama pembicara ini",
+      "copyTitle": "Salin seluruh transkrip dengan nama pembicara",
+      "lowConfidence": "Belum pasti",
+      "lowConfidenceHelp": "Nama pembicara ini cuma tebakan. Kata-katanya sesuai ucapan; yang belum pasti cuma siapa yang ngomong."
+    },
+    "diarize": {
+      "title": "Bedakan para pembicara",
+      "ready": "Kelompokkan peserta lain jadi Pembicara 1, Pembicara 2, dan seterusnya.",
+      "needsModel": "Butuh unduhan {{size}} MB sekali saja. Setelah itu jalan di komputer kamu, dan rapat berikutnya diberi nama otomatis.",
+      "install": "Unduh dan kenali",
+      "downloading": "Mengunduh…",
+      "identify": "Kenali pembicara",
+      "running": "Mendengarkan…",
+      "progress": "Membandingkan suara, {{done}} dari {{total}} bagian.",
+      "oneSpeaker": "Cuma ada satu suara lain di telepon ini, jadi nggak ada yang perlu dibedakan.",
+      "skipped": {
+        "modelNotInstalled": "Model pembicara belum terpasang.",
+        "noSystemAudio": "Rapat ini nggak punya rekaman peserta lain.",
+        "audioUnreadable": "Rekaman peserta lain nggak bisa dibaca. Ini terjadi kalau aplikasi ditutup di tengah rapat.",
+        "tooFewSegments": "Ucapan peserta lain terlalu sedikit buat dibandingkan.",
+        "alreadyDone": "Pembicara di rapat ini sudah dikenali.",
+        "modelUnusable": "Model pembicara gagal dimuat, jadi dihapus. Unduh lagi ya."
+      }
+    },
+    "summary": {
+      "template": "Format",
+      "languageAuto": "Bahasa rapat",
+      "templates": {
+        "general": "Umum",
+        "standup": "Laporan harian",
+        "one_on_one": "Empat mata",
+        "interview": "Wawancara",
+        "action_items": "Daftar tugas"
+      },
+      "templateHints": {
+        "general": "Ringkasan, poin penting, topik, keputusan, dan langkah berikutnya. Ini bawaannya.",
+        "standup": "Dikelompokkan per orang: apa yang selesai, apa berikutnya, apa yang menghambat.",
+        "one_on_one": "Topik, masukan, dan janji tiap orang.",
+        "interview": "Bukti soal kandidat, tanpa kesimpulan.",
+        "action_items": "Cuma tugasnya, dipisah antara punya kamu dan punya yang lain."
+      },
+      "generate": "Buat catatan",
+      "regenerate": "Buat ulang",
+      "generating": "Menulis catatan…",
+      "writing": "Menulis catatan rapat ini. Agak lama kalau teleponnya panjang.",
+      "autoCaption": "Ditulis waktu telepon selesai",
+      "retryCaption": "Catatan rapat ini belum ditulis.",
+      "whileRecording": "Catatan ditulis otomatis waktu rekaman berhenti.",
+      "copy": "Salin",
+      "copied": "Disalin",
+      "toggleTask": "Tandai langkah ini selesai atau belum",
+      "failed": "Catatan gagal ditulis: {{error}}",
+      "tryAgain": "Coba lagi",
+      "needsTranscript": "Nggak ada transkrip buat diringkas.",
+      "skipped_one": "Satu bagian transkrip gagal diringkas, jadi catatan ini ada yang bolong.",
+      "skipped_other": "{{count}} bagian transkrip gagal diringkas, jadi catatan ini ada yang bolong."
+    },
+    "errors": {
+      "startFailed": "Rapat gagal dimulai: {{error}}",
+      "stopFailed": "Rapat gagal dihentikan: {{error}}",
+      "pauseFailed": "Rekaman gagal diubah: {{error}}",
+      "loadFailed": "Daftar rapat gagal dimuat: {{error}}",
+      "transcriptFailed": "Transkrip gagal dimuat: {{error}}",
+      "deleteFailed": "Rapat gagal dihapus: {{error}}",
+      "renameFailed": "Nama rapat gagal diganti: {{error}}",
+      "renameSpeakerFailed": "Nama pembicara gagal diganti: {{error}}",
+      "notesSaveFailed": "Catatan kamu gagal disimpan: {{error}}",
+      "copyFailed": "Catatan gagal disalin: {{error}}"
+    }
+  },
+  "common": {
+    "loading": "Memuat…",
+    "save": "Simpan",
+    "cancel": "Batal",
+    "reset": "Atur ulang",
+    "add": "Tambah",
+    "remove": "Hapus",
+    "delete": "Hapus",
+    "edit": "Ubah",
+    "create": "Buat",
+    "update": "Perbarui",
+    "close": "Tutup",
+    "open": "Buka",
+    "default": "Bawaan",
+    "enabled": "Nyala",
+    "disabled": "Mati",
+    "on": "Nyala",
+    "off": "Mati",
+    "yes": "Ya",
+    "no": "Tidak",
+    "noOptionsFound": "Pilihan tidak ditemukan",
+    "back": "Kembali",
+    "showAdvanced": "Pilihan lain",
+    "showLess": "Tampilkan lebih sedikit",
+    "select": "Pilih…",
+    "search": "Cari",
+    "moreInfo": "Info lengkap",
+    "change": "Ganti",
+    "saveFailed": "Perubahan gagal disimpan. Coba lagi.",
+    "more": "Lainnya",
+    "hideTips": "Sembunyikan tips",
+    "showTips": "Tampilkan tips",
+    "play": "Putar",
+    "pause": "Jeda",
+    "unknownSize": "Ukuran tidak diketahui"
+  },
+  "errors": {
+    "loadDirectory": "Folder gagal dimuat: {{error}}",
+    "micPermissionDeniedTitle": "Mikrofon nggak diizinkan",
+    "micPermissionDenied": {
+      "generic": "Sistem menolak akses mikrofon. Izinkan mikrofon di pengaturan sistem kamu ya.",
+      "windows": "Nyalakan akses mikrofon di Settings → Privacy & security → Microphone (termasuk akses aplikasi desktop)."
+    },
+    "noInputDeviceTitle": "Mikrofon nggak ketemu",
+    "noInputDevice": "Nggak ada mikrofon yang terdeteksi. Sambungkan mikrofon atau headset, lalu coba lagi.",
+    "recordingFailed": "Rekaman gagal dimulai: {{error}}",
+    "modelLoadFailed": "Model gagal dimuat: {{model}}",
+    "modelLoadFailedUnknown": "model nggak dikenal",
+    "loadModelsFailed": "Daftar model gagal dimuat: {{error}}",
+    "switchModelFailed": "Model gagal diganti: {{error}}",
+    "cancelDownloadFailed": "Unduhan gagal dibatalkan: {{error}}",
+    "deleteModelFailed": "Model gagal dihapus: {{error}}",
+    "extractModelFailed": "Model gagal diekstrak: {{error}}",
+    "downloadFailedTitle": "Unduhan gagal",
+    "pasteFailedTitle": "Teks gagal ditempel",
+    "pasteFailed": "Teksnya gagal ditempel ke aplikasi yang lagi dibuka."
+  },
+  "appLanguage": {
+    "title": "Bahasa aplikasi",
+    "description": "Ganti bahasa menu Alpha"
+  },
+  "overlay": {
+    "preparing": "Menyiapkan mikrofon…",
+    "recording": "Merekam",
+    "transcribing": "Menulis ucapanmu…",
+    "loading": "Memuat model…",
+    "processing": "Merapikan…",
+    "generating": "Menulis…",
+    "vision": "Melihat layarmu…",
+    "notices": {
+      "flowNotConfigured": "Belum ada model asisten, jadi ditempel sebagai dikte",
+      "flowFailed": "Gagal membuat teks, tidak ada yang ditempel",
+      "cloudSttFailed": "Transkripsi cloud gagal. Cek kunci dan saldomu di Pengaturan",
+      "flowEmpty": "Ucapkan perintah setelah frasa pemicu",
+      "cleanupFallback": "Perapian AI tidak jalan, teks aslinya yang ditempel",
+      "cleanupModelRejected": "Model perapian ditolak penyedianya. Cek modelnya di Pengaturan",
+      "cloudSttFellBack": "Transkripsi cloud gagal, jadi pakai model di komputer ini",
+      "noSpeechModel": "Belum ada model pendengaran. Pilih di halaman Model"
+    },
+    "listening": "Mendengarkan…",
+    "locked": "Merekam bebas tangan. Tekan pintasan lagi buat selesai",
+    "cancel": "Batal",
+    "copy": "Salin transkrip",
+    "transcript": "Transkrip",
+    "copied": "Tersalin",
+    "copyFailed": "Gagal menyalin, coba lagi",
+    "done": "Selesai",
+    "finish": "Selesai",
+    "askAssistant": "Tanyakan ke asisten, jangan diketik",
+    "recovery": {
+      "dismissed": "Dibatalkan",
+      "failed": "Transkripsi gagal",
+      "undo": "Urungkan",
+      "retry": "Coba lagi"
+    },
+    "downloading": {
+      "title": "Mengunduh model pendengaran…",
+      "percent": "Mengunduh model pendengaran · {{percent}}%",
+      "hint": "Dikte bisa dipakai begitu selesai"
+    },
+    "update": {
+      "title": "{{model}} perlu diperbarui",
+      "hint": "Versi barunya ada di halaman Model"
+    },
+    "handsFreeHint": "Tekan {{key}} buat bebas tangan",
+    "lockedKeys": "Merekam bebas tangan. Tekan {{keys}} buat selesai",
+    "finishKeys": "Selesai ({{keys}})"
+  },
+  "reminders": {
+    "title": "Pengingat",
+    "due": {
+      "now": "barusan",
+      "minutesAgo": "{{count}} menit lalu",
+      "hoursAgo": "{{count}} jam lalu"
+    },
+    "done": "Selesai",
+    "snooze": "Tunda",
+    "snoozeFor_one": "{{count}} menit",
+    "snoozeFor_other": "{{count}} menit",
+    "snoozedTimes_one": "Ditunda sekali",
+    "snoozedTimes_other": "Ditunda {{count}}×",
+    "later": "Sembunyikan dulu, pengingatnya tetap ada",
+    "settings": {
+      "label": "Pengingat",
+      "description": "Minta asisten mengingatkan kamu; pengingatnya muncul di sini sampai waktunya.",
+      "empty": "Belum ada pengingat. Minta asisten mengingatkan kamu sesuatu.",
+      "waiting": "Menunggu kamu",
+      "cancel": "Batalkan pengingat ini",
+      "dueAt": "Waktunya {{when}}"
+    }
+  },
+  "assistant": {
+    "conversation": {
+      "title": "Obrolan",
+      "newChat": "Obrolan baru",
+      "type": "Ketik pesan",
+      "backToVoice": "Balik ke suara",
+      "mute": "Matikan mikrofon",
+      "unmute": "Nyalakan mikrofon",
+      "speakerOn": "Bacakan jawaban",
+      "speakerOff": "Jangan bacakan jawaban",
+      "expand": "Buka obrolan",
+      "collapse": "Kecilkan",
+      "historyOpen": "Obrolan sebelumnya",
+      "historyClose": "Balik ke obrolan ini",
+      "end": "Akhiri obrolan",
+      "send": "Kirim",
+      "stop": "Hentikan jawaban",
+      "placeholder": "Pesan buat {{name}}",
+      "dismiss": "Tutup",
+      "retry": "Coba lagi",
+      "details": "Rincian",
+      "startHint": "Langsung ngomong, atau ketik pesan.",
+      "mutedHint": "Mikrofon mati. Kamu tetap bisa mengetik.",
+      "heldHint": "Dijeda selama kamu mendikte.",
+      "preparingVoice": "Menyiapkan suara… {{progress}}%",
+      "history": {
+        "title": "Obrolan sebelumnya",
+        "hint": "Pilih satu buat dilanjutkan. Obrolan yang sekarang tetap terbuka.",
+        "empty": "Belum ada obrolan tersimpan.",
+        "noMatches": "Tidak ada yang cocok.",
+        "noMeetings": "Belum ada obrolan soal rapat. Buka rapat, lalu pilih Bahas rapat ini.",
+        "loading": "Memuat…",
+        "failed": "Obrolanmu gagal dimuat.",
+        "more": "Tampilkan lagi",
+        "untitled": "Obrolan tanpa judul",
+        "current": "Lagi dibuka",
+        "search": "Cari obrolan",
+        "clearSearch": "Hapus pencarian",
+        "scopeLabel": "Obrolan yang mana",
+        "scopes": {
+          "all": "Semua",
+          "meetings": "Rapat"
+        },
+        "groups": {
+          "today": "Hari ini",
+          "yesterday": "Kemarin",
+          "week": "7 hari sebelumnya",
+          "earlier": "Lebih lama"
+        },
+        "matchCount_one": "{{count}} obrolan",
+        "matchCount_other": "{{count}} obrolan",
+        "messages_one": "{{count}} pesan",
+        "messages_other": "{{count}} pesan"
+      },
+      "meeting": {
+        "about": "Soal {{title}}",
+        "chipHint": "Alpha punya catatan rapat ini dan bisa mencari di transkripnya.",
+        "untitled": "Rapat tanpa judul",
+        "startTitle": "Yuk bahas {{title}}",
+        "startHint": "Tanya apa aja soal rapat ini. Langsung ngomong, atau pilih satu:",
+        "prompts": {
+          "recap": "Rangkum singkat",
+          "next": "Habis ini aku harus ngapain?",
+          "followUp": "Buatkan pesan tindak lanjut",
+          "missed": "Ada yang kelewat?"
+        }
+      },
+      "options": "Pilihan obrolan",
+      "pace": "Waktu tunggu selesai ngomong",
+      "paceHint": "Berapa lama Alpha menunggu setelah kamu diam sebelum menjawab.",
+      "paces": {
+        "quick": "Cepat",
+        "natural": "Wajar",
+        "patient": "Sabar"
+      },
+      "sensitivity": "Kepekaan mikrofon",
+      "sensitivityHint": "Turunkan kalau suara bising atau suara Alpha sendiri sering kepotong.",
+      "sensitivities": {
+        "low": "Rendah: ruangan ramai atau pakai speaker",
+        "normal": "Normal",
+        "high": "Tinggi: ruangan sepi atau pakai headphone"
+      },
+      "phase": {
+        "off": "Obrolan selesai",
+        "starting": "Menyambungkan…",
+        "listening": "Mendengarkan",
+        "hearing": "Mendengarkan…",
+        "transcribing": "Memahami…",
+        "responding": "Mikir…",
+        "speaking": "Menjawab",
+        "muted": "Mikrofon mati",
+        "held": "Dijeda buat dikte",
+        "error": "Obrolan terputus"
+      },
+      "errors": {
+        "microphone": "Mikrofon gagal dibuka. Izinkan akses mikrofon, dan pastikan tidak lagi dipakai aplikasi lain.",
+        "device": "Mikrofonmu terputus. Sambungkan lagi, lalu coba lagi.",
+        "setup": "Obrolan gagal dimulai. Cek mikrofon, speaker, dan model asisten di Pengaturan.",
+        "turn": "Jawaban ini tidak selesai. Cek rinciannya, lalu coba lagi.",
+        "playback": "Suara jawaban gagal diputar. Cek suara dan speaker kamu.",
+        "tooLong": "Rekamannya sudah satu menit. Coba lagi dengan yang lebih pendek.",
+        "history": "Obrolan itu gagal dibuka. Coba lagi."
+      },
+      "chooseProfile": "Ganti profil, sekarang {{name}}",
+      "profiles": "Profil",
+      "profileHint": "Berlaku mulai jawaban berikutnya.",
+      "chatOnlyProfile": "Profil ini cuma bisa lewat ketikan.",
+      "profileError": "Gagal ganti profil. Coba lagi."
+    },
+    "title": "Alpha",
+    "character": {
+      "switch": "Ganti profil"
+    },
+    "empty": "Tanya pakai suara lewat pintasan,\natau ketik di bawah.",
+    "inputPlaceholder": "Pesan…",
+    "bar": {
+      "placeholder": "Tanya apa aja…"
+    },
+    "send": "Kirim",
+    "stop": "Berhenti",
+    "cancel": "Batal",
+    "copy": "Salin",
+    "copyCode": "Salin kode",
+    "insert": "Masukkan ke tempat kamu mengetik tadi",
+    "insertShort": "Masukkan",
+    "insertReplace": "Ganti teks yang kamu pilih dengan ini",
+    "insertReplaceShort": "Ganti",
+    "selectionAttached_one": "{{count}} karakter dipilih",
+    "selectionAttached_other": "{{count}} huruf dipilih",
+    "regenerate": "Jawab ulang (yang lama tetap ada di Riwayat)",
+    "summarizing": "Merangkum pesan sebelumnya…",
+    "screenAttached": "Layar",
+    "attach": {
+      "file": "Lampirkan gambar atau file",
+      "imageCount_one": "{{count}} gambar",
+      "imageCount_other": "{{count}} gambar",
+      "dropHint": "Lepas di sini"
+    },
+    "webSearch": {
+      "enable": "Nyalakan pencarian web",
+      "disable": "Matikan pencarian web"
+    },
+    "tts": {
+      "enable": "Nyalakan suara",
+      "disable": "Matikan suara"
+    },
+    "status": {
+      "listening": "Mendengarkan…",
+      "locked": "Mendengarkan",
+      "transcribing": "Memahami…",
+      "searching": "Mencari di web…",
+      "thinking": "Mikir…",
+      "speaking": "Menjawab…"
+    },
+    "tool": {
+      "search": "Mencari di web",
+      "screen": "Melihat layarmu…",
+      "meetingSearch": "Mencari di rapat",
+      "meetingRead": "Membaca rapat",
+      "working": "Lagi dikerjakan",
+      "elapsed": "{{seconds}} dtk"
+    },
+    "errors": {
+      "generic": "Ada yang salah. Coba lagi ya.",
+      "genericShort": "Ada yang salah",
+      "no_provider": "Belum ada model asisten. Pilih penyedianya di Pengaturan → Asisten.",
+      "no_providerShort": "Model belum disiapkan",
+      "no_model": "Model belum dipilih. Pilih di Pengaturan → Asisten.",
+      "no_modelShort": "Model belum dipilih",
+      "engine_start": "Otak bawaan gagal nyala. Coba lagi, atau pilih model lain di Pengaturan → Asisten.",
+      "engine_startShort": "Model gagal nyala",
+      "provider": "Modelnya tidak bisa menjawab. Cek kunci API dan koneksi, lalu coba lagi.",
+      "providerShort": "Tidak dapat jawaban",
+      "empty_reply": "Modelnya selesai tanpa menulis jawaban. Coba tanya lagi, atau pilih model lain.",
+      "empty_replyShort": "Jawaban kosong",
+      "vision_unsupported": "Model ini tidak bisa melihat layar. Pilih model yang bisa melihat gambar, atau tanya tanpa layar.",
+      "vision_unsupportedShort": "Model tidak bisa melihat gambar",
+      "screenshot_too_large": "Tangkapan layarnya terlalu besar buat penyedia ini. Coba lagi, nanti dikecilkan lagi.",
+      "screenshot_too_largeShort": "Tangkapan layar terlalu besar",
+      "screen_capture": "Layar gagal ditangkap. Coba lagi, atau tanya tanpa layar.",
+      "screen_captureShort": "Layar gagal ditangkap",
+      "transcription": "Ucapanmu gagal ditulis. Coba ngomong lagi.",
+      "transcriptionShort": "Transkripsi gagal",
+      "tts": "Suara jawabannya gagal. Baca jawabannya di panel, atau cek pengaturan suara.",
+      "ttsShort": "Suara gagal",
+      "tts_local": "Suara lokal gagal dimuat. Coba ganti mesin suara di Pengaturan.",
+      "tts_localShort": "Suara gagal dimuat",
+      "tts_blocked": "Suaranya ditahan sistem. Klik di mana aja di panel buat mendengarnya.",
+      "tts_blockedShort": "Klik panel buat mendengar",
+      "tts_playback": "Suara gagal diputar. Cek speaker kamu, lalu coba lagi.",
+      "tts_playbackShort": "Suara gagal diputar",
+      "tts_gpu": "Kartu grafis kamu merusak suaranya, jadi dibisukan. Jawaban berikutnya memakai suara prosesor.",
+      "tts_gpuShort": "Suara dibisukan: rusak oleh kartu grafis",
+      "tts_gpu_slow": "Kartu grafis kamu merusak suaranya, jadi dibisukan. Sekarang jawaban jalan di prosesor, dan bakal lambat sampai kamu unduh suara prosesor di Model → Suara.",
+      "tts_gpu_slowShort": "Suara dibisukan: rusak oleh kartu grafis",
+      "tts_gpu_forced": "Kartu grafis kamu merusak suaranya, jadi dibisukan. Atur Jalan di ke Otomatis atau Prosesor di Model → Suara.",
+      "tts_gpu_forcedShort": "Suara dibisukan: rusak oleh kartu grafis",
+      "mic_denied": "Akses mikrofon diblokir. Izinkan di pengaturan privasi sistem.",
+      "mic_deniedShort": "Mikrofon diblokir",
+      "mic_unavailable": "Mikrofon tidak ditemukan. Sambungkan dulu, lalu coba lagi.",
+      "mic_unavailableShort": "Mikrofon tidak ada",
+      "mic_error": "Mikrofon gagal nyala. Mungkin lagi dipakai aplikasi lain.",
+      "mic_errorShort": "Mikrofon gagal nyala",
+      "file_read": "File itu tidak bisa dilampirkan.",
+      "file_readShort": "File gagal dilampirkan"
+    },
+    "notices": {
+      "web_search_failed": "Pencarian web tidak ada hasilnya, jadi dijawab tanpa itu.",
+      "web_search_failedShort": "Tidak ada hasil web",
+      "queued": "Masuk antrean, dikirim setelah jawaban ini selesai.",
+      "queuedShort": "Antre"
+    },
+    "engineSetup": {
+      "downloading": "Menyiapkan mesin lokal (pertama kali)… {{percent}}%",
+      "preparing": "Menyiapkan mesin lokal (pertama kali)…",
+      "extracting": "Memasang mesin lokal…",
+      "short": "Menyiapkan mesin…"
+    },
+    "quick": {
+      "selection": "Pilihan",
+      "copied": "Tersalin"
+    }
+  },
+  "nav": {
+    "label": "Utama",
+    "home": "Beranda",
+    "history": "Riwayat",
+    "assistant": "Asisten",
+    "meetings": "Rapat",
+    "cleanup": "Rapikan teks",
+    "dictionary": "Kamus",
+    "models": "Model",
+    "settings": "Pengaturan",
+    "status": {
+      "label": "Model pendengaran: {{model}}, {{status}}. Buka pengaturan suara ke teks.",
+      "setup": "Perlu disiapkan",
+      "needsUpdate": "Perlu diperbarui",
+      "loading": "Memuat…",
+      "error": "Gagal dimuat",
+      "ready": "Siap",
+      "idle": "Menyala saat kamu mendikte",
+      "noModel": "Belum ada model pendengaran"
+    },
+    "insights": "Statistik"
+  },
+  "settingsDialog": {
+    "title": "Pengaturan",
+    "tabs": {
+      "general": "Umum",
+      "shortcuts": "Pintasan",
+      "audio": "Suara",
+      "dictation": "Dikte",
+      "privacy": "Privasi & data",
+      "advanced": "Lanjutan",
+      "about": "Tentang"
+    },
+    "general": {
+      "appearance": "Tampilan"
+    },
+    "shortcuts": {
+      "intro": "Semua pintasan bisa dipakai di aplikasi mana pun. Klik pintasannya buat ganti.",
+      "dictation": "Dikte",
+      "assistant": "Asisten",
+      "mouse": "Mouse",
+      "cleanupOff": "Nyalakan perapian AI buat memakai pintasan ini.",
+      "assistantOff": "Asisten dimatikan, jadi pintasannya tidak berfungsi."
+    },
+    "audio": {
+      "microphone": "Mikrofon",
+      "otherAudio": "Suara lain",
+      "otherAudioHint": "Musik, video, dan panggilan yang lagi bunyi waktu kamu mendikte atau bertanya.",
+      "overlayHint": "Kotak kecil yang muncul waktu merekam."
+    },
+    "dictation": {
+      "intro": "Cara ucapanmu masuk ke aplikasi yang lagi kamu pakai.",
+      "output": "Mengetik dan menempel",
+      "extras": "Tambahan"
+    },
+    "privacy": {
+      "intro": "Rekaman dan riwayat cuma disimpan di komputer ini. Pilih berapa lama disimpan.",
+      "recordingsFolder": "Folder rekaman"
+    },
+    "advanced": {
+      "performance": "Performa"
+    },
+    "about": {
+      "appName": "Alpha",
+      "version": "Versi {{version}}",
+      "project": "Proyek",
+      "origin": "Dibuat dari SpeakoFlow",
+      "originDescription": "Aplikasi terbuka buatan Abhishek Barali yang jadi dasar Alpha.",
+      "originButton": "Lihat aslinya"
+    }
   },
   "home": {
     "greeting": {
@@ -74,7 +1764,9 @@
       "wordsLabel": "Kata didikte",
       "wpmLabel": "Kata per menit",
       "savedLabel": "Waktu dihemat",
+      "streakLabel_one": "Hari beruntun",
       "streakLabel_other": "Hari berturut-turut",
+      "streakUnit_one": "hari beruntun",
       "streakUnit_other": "hari berturut-turut",
       "seeInsights": "Lihat statistik"
     },
@@ -154,326 +1846,187 @@
       "board": "Papan taktik: kamu ngomong, Alpha mikir, jawaban masuk gawang"
     }
   },
-  "common": {
-    "loading": "Memuat…",
-    "save": "Simpan",
-    "cancel": "Batal",
-    "reset": "Atur ulang",
-    "add": "Tambah",
-    "remove": "Hapus",
-    "delete": "Hapus",
-    "edit": "Ubah",
-    "create": "Buat",
-    "update": "Perbarui",
-    "close": "Tutup",
-    "open": "Buka",
-    "default": "Bawaan",
-    "enabled": "Nyala",
-    "disabled": "Mati",
-    "on": "Nyala",
-    "off": "Mati",
-    "yes": "Ya",
-    "no": "Tidak",
-    "noOptionsFound": "Pilihan tidak ditemukan",
-    "back": "Kembali",
-    "showAdvanced": "Pilihan lain",
-    "showLess": "Tampilkan lebih sedikit",
-    "select": "Pilih…",
-    "search": "Cari",
-    "moreInfo": "Info lengkap",
-    "change": "Ganti",
-    "saveFailed": "Perubahan gagal disimpan. Coba lagi.",
-    "more": "Lainnya",
-    "hideTips": "Sembunyikan tips",
-    "showTips": "Tampilkan tips",
-    "play": "Putar",
-    "pause": "Jeda",
-    "unknownSize": "Ukuran tidak diketahui"
+  "speechUpdate": {
+    "title": "{{model}} memakai mesin lama yang sudah nggak ada di Alpha.",
+    "newVersion": "Versi barunya {{model}}.",
+    "ready": "{{model}} sudah diunduh dan siap.",
+    "noVersion": "Pilih model lain supaya bisa terus mendikte.",
+    "failed": "{{model}} gagal diunduh.",
+    "download": "Unduh versi baru ({{size}})",
+    "retry": "Coba lagi",
+    "chooseAnother": "Pilih model lain",
+    "progressLabel": "Mengunduh versi baru",
+    "dialogTitle": "Alpha punya mesin suara baru",
+    "dialogBody": "Lebih cepat dan lebih stabil, jadi masalahnya lebih sedikit. {{model}} memakai mesin lama dan butuh versi barunya supaya tetap jalan.",
+    "later": "Nanti"
   },
-  "tray": {
-    "home": "Beranda",
-    "openAssistant": "Buka asisten",
-    "checkUpdates": "Cek pembaruan…",
-    "sendFeedback": "Kirim masukan…",
-    "copyLastTranscript": "Salin transkrip terakhir",
-    "unloadModel": "Matikan model",
-    "model": "Model",
-    "quit": "Keluar",
-    "cancel": "Batalkan"
-  },
-  "appearance": {
-    "title": "Tampilan",
-    "description": "Pilih tema terang, gelap, atau ikut sistem.",
-    "system": "Sistem",
-    "light": "Terang",
-    "dark": "Gelap",
-    "textSize": "Ukuran teks",
-    "textSizeDescription": "Atur besar kecilnya teks dan tombol.",
-    "textSizeSmall": "Kecil",
-    "textSizeDefault": "Bawaan",
-    "textSizeLarge": "Besar",
-    "textSizeExtraLarge": "Sangat besar"
-  },
-  "appLanguage": {
-    "title": "Bahasa aplikasi",
-    "description": "Ganti bahasa menu Alpha"
-  },
-  "overlay": {
-    "preparing": "Menyiapkan mikrofon…",
-    "recording": "Merekam",
-    "transcribing": "Menulis ucapanmu…",
-    "loading": "Memuat model…",
-    "processing": "Merapikan…",
-    "generating": "Menulis…",
-    "vision": "Melihat layarmu…",
-    "notices": {
-      "flowNotConfigured": "Belum ada model asisten, jadi ditempel sebagai dikte",
-      "flowFailed": "Gagal membuat teks, tidak ada yang ditempel",
-      "cloudSttFailed": "Transkripsi cloud gagal. Cek kunci dan saldomu di Pengaturan",
-      "cleanupFallback": "Perapian AI tidak jalan, teks aslinya yang ditempel",
-      "cleanupModelRejected": "Model perapian ditolak penyedianya. Cek modelnya di Pengaturan",
-      "cloudSttFellBack": "Transkripsi cloud gagal, jadi pakai model di komputer ini",
-      "noSpeechModel": "Belum ada model pendengaran. Pilih di halaman Model"
-    },
-    "listening": "Mendengarkan…",
-    "locked": "Merekam bebas tangan. Tekan pintasan lagi buat selesai",
-    "cancel": "Batal",
-    "copy": "Salin transkrip",
-    "transcript": "Transkrip",
-    "copied": "Tersalin",
-    "copyFailed": "Gagal menyalin, coba lagi",
-    "done": "Selesai",
-    "finish": "Selesai",
-    "askAssistant": "Tanyakan ke asisten, jangan diketik",
-    "recovery": {
-      "dismissed": "Dibatalkan",
-      "failed": "Transkripsi gagal",
-      "undo": "Urungkan",
-      "retry": "Coba lagi"
-    },
-    "downloading": {
-      "title": "Mengunduh model pendengaran…",
-      "percent": "Mengunduh model pendengaran · {{percent}}%",
-      "hint": "Dikte bisa dipakai begitu selesai"
-    },
-    "update": {
-      "title": "{{model}} perlu diperbarui",
-      "hint": "Versi barunya ada di halaman Model"
-    },
-    "handsFreeHint": "Tekan {{key}} buat bebas tangan",
-    "lockedKeys": "Merekam bebas tangan. Tekan {{keys}} buat selesai",
-    "finishKeys": "Selesai ({{keys}})"
-  },
-  "assistant": {
-    "title": "Alpha",
-    "conversation": {
-      "title": "Obrolan",
-      "newChat": "Obrolan baru",
-      "type": "Ketik pesan",
-      "backToVoice": "Balik ke suara",
-      "mute": "Matikan mikrofon",
-      "unmute": "Nyalakan mikrofon",
-      "speakerOn": "Bacakan jawaban",
-      "speakerOff": "Jangan bacakan jawaban",
-      "expand": "Buka obrolan",
-      "collapse": "Kecilkan",
-      "historyOpen": "Obrolan sebelumnya",
-      "historyClose": "Balik ke obrolan ini",
-      "end": "Akhiri obrolan",
-      "send": "Kirim",
-      "stop": "Hentikan jawaban",
-      "placeholder": "Pesan buat {{name}}",
-      "dismiss": "Tutup",
-      "retry": "Coba lagi",
-      "details": "Rincian",
-      "startHint": "Langsung ngomong, atau ketik pesan.",
-      "mutedHint": "Mikrofon mati. Kamu tetap bisa mengetik.",
-      "heldHint": "Dijeda selama kamu mendikte.",
-      "preparingVoice": "Menyiapkan suara… {{progress}}%",
-      "history": {
-        "title": "Obrolan sebelumnya",
-        "hint": "Pilih satu buat dilanjutkan. Obrolan yang sekarang tetap terbuka.",
-        "empty": "Belum ada obrolan tersimpan.",
-        "noMatches": "Tidak ada yang cocok.",
-        "noMeetings": "Belum ada obrolan soal rapat. Buka rapat, lalu pilih Bahas rapat ini.",
-        "loading": "Memuat…",
-        "failed": "Obrolanmu gagal dimuat.",
-        "more": "Tampilkan lagi",
-        "untitled": "Obrolan tanpa judul",
-        "current": "Lagi dibuka",
-        "search": "Cari obrolan",
-        "clearSearch": "Hapus pencarian",
-        "scopeLabel": "Obrolan yang mana",
-        "scopes": {
-          "all": "Semua",
-          "meetings": "Rapat"
-        },
-        "groups": {
-          "today": "Hari ini",
-          "yesterday": "Kemarin",
-          "week": "7 hari sebelumnya",
-          "earlier": "Lebih lama"
-        },
-        "matchCount_other": "{{count}} obrolan",
-        "messages_other": "{{count}} pesan"
-      },
-      "meeting": {
-        "about": "Soal {{title}}",
-        "chipHint": "Alpha punya catatan rapat ini dan bisa mencari di transkripnya.",
-        "untitled": "Rapat tanpa judul",
-        "startTitle": "Yuk bahas {{title}}",
-        "startHint": "Tanya apa aja soal rapat ini. Langsung ngomong, atau pilih satu:",
-        "prompts": {
-          "recap": "Rangkum singkat",
-          "next": "Habis ini aku harus ngapain?",
-          "followUp": "Buatkan pesan tindak lanjut",
-          "missed": "Ada yang kelewat?"
-        }
-      },
-      "options": "Pilihan obrolan",
-      "pace": "Waktu tunggu selesai ngomong",
-      "paceHint": "Berapa lama Alpha menunggu setelah kamu diam sebelum menjawab.",
-      "paces": {
-        "quick": "Cepat",
-        "natural": "Wajar",
-        "patient": "Sabar"
-      },
-      "sensitivity": "Kepekaan mikrofon",
-      "sensitivityHint": "Turunkan kalau suara bising atau suara Alpha sendiri sering kepotong.",
-      "sensitivities": {
-        "low": "Rendah: ruangan ramai atau pakai speaker",
-        "normal": "Normal",
-        "high": "Tinggi: ruangan sepi atau pakai headphone"
-      },
-      "phase": {
-        "off": "Obrolan selesai",
-        "starting": "Menyambungkan…",
-        "listening": "Mendengarkan",
-        "hearing": "Mendengarkan…",
-        "transcribing": "Memahami…",
-        "responding": "Mikir…",
-        "speaking": "Menjawab",
-        "muted": "Mikrofon mati",
-        "held": "Dijeda buat dikte",
-        "error": "Obrolan terputus"
-      },
-      "errors": {
-        "microphone": "Mikrofon gagal dibuka. Izinkan akses mikrofon, dan pastikan tidak lagi dipakai aplikasi lain.",
-        "device": "Mikrofonmu terputus. Sambungkan lagi, lalu coba lagi.",
-        "setup": "Obrolan gagal dimulai. Cek mikrofon, speaker, dan model asisten di Pengaturan.",
-        "turn": "Jawaban ini tidak selesai. Cek rinciannya, lalu coba lagi.",
-        "playback": "Suara jawaban gagal diputar. Cek suara dan speaker kamu.",
-        "tooLong": "Rekamannya sudah satu menit. Coba lagi dengan yang lebih pendek.",
-        "history": "Obrolan itu gagal dibuka. Coba lagi."
-      },
-      "chooseProfile": "Ganti profil, sekarang {{name}}",
-      "profiles": "Profil",
-      "profileHint": "Berlaku mulai jawaban berikutnya.",
-      "chatOnlyProfile": "Profil ini cuma bisa lewat ketikan.",
-      "profileError": "Gagal ganti profil. Coba lagi."
-    },
-    "character": {
-      "switch": "Ganti profil"
-    },
-    "empty": "Tanya pakai suara lewat pintasan,\natau ketik di bawah.",
-    "inputPlaceholder": "Pesan…",
-    "bar": {
-      "placeholder": "Tanya apa aja…"
-    },
-    "send": "Kirim",
-    "stop": "Berhenti",
-    "cancel": "Batal",
-    "copy": "Salin",
-    "copyCode": "Salin kode",
-    "insert": "Masukkan ke tempat kamu mengetik tadi",
-    "insertShort": "Masukkan",
-    "insertReplace": "Ganti teks yang kamu pilih dengan ini",
-    "insertReplaceShort": "Ganti",
-    "selectionAttached_other": "{{count}} huruf dipilih",
-    "regenerate": "Jawab ulang (yang lama tetap ada di Riwayat)",
-    "summarizing": "Merangkum pesan sebelumnya…",
-    "screenAttached": "Layar",
-    "attach": {
-      "file": "Lampirkan gambar atau file",
-      "imageCount_other": "{{count}} gambar",
-      "dropHint": "Lepas di sini"
-    },
-    "webSearch": {
-      "enable": "Nyalakan pencarian web",
-      "disable": "Matikan pencarian web"
-    },
-    "tts": {
-      "enable": "Nyalakan suara",
-      "disable": "Matikan suara"
+  "modelsHub": {
+    "description": "Tiap tugas di Alpha dikerjakan model pilihanmu. Jalankan di komputer ini biar privat, atau di cloud biar cepat.",
+    "addLocal": "Tambah file model",
+    "privacyNote": "Model di komputer ini tidak pernah mengirim suara atau teksmu ke mana pun. Model cloud mengirimnya ke penyedia pilihanmu, pakai kunci API kamu.",
+    "inUse": "Dipakai",
+    "needsSetup": "Perlu disiapkan",
+    "needsUpdate": "Perlu diperbarui",
+    "performance": "Performa",
+    "where": {
+      "device": "Di komputer ini",
+      "deviceShort": "Komputer ini"
     },
     "status": {
-      "listening": "Mendengarkan…",
-      "locked": "Mendengarkan",
-      "transcribing": "Memahami…",
-      "searching": "Mencari di web…",
-      "thinking": "Mikir…",
-      "speaking": "Menjawab…"
+      "voiceOff": "Suara jawaban mati",
+      "assistantOff": "Asisten dimatikan",
+      "noModel": "Model belum dipilih",
+      "notDownloaded": "Model belum diunduh",
+      "needsUpdate": "{{model}} perlu diperbarui",
+      "noKey": "Tambahkan kunci API",
+      "noEndpoint": "Tambahkan alamat server"
     },
-    "tool": {
-      "search": "Mencari di web",
-      "screen": "Melihat layarmu…",
-      "meetingSearch": "Mencari di rapat",
-      "meetingRead": "Membaca rapat",
-      "working": "Lagi dikerjakan",
-      "elapsed": "{{seconds}} dtk"
+    "voice": {
+      "kokoroModel": "Suara Kokoro"
     },
-    "errors": {
-      "generic": "Ada yang salah. Coba lagi ya.",
-      "genericShort": "Ada yang salah",
-      "no_provider": "Belum ada model asisten. Pilih penyedianya di Pengaturan → Asisten.",
-      "no_providerShort": "Model belum disiapkan",
-      "no_model": "Model belum dipilih. Pilih di Pengaturan → Asisten.",
-      "no_modelShort": "Model belum dipilih",
-      "engine_start": "Otak bawaan gagal nyala. Coba lagi, atau pilih model lain di Pengaturan → Asisten.",
-      "engine_startShort": "Model gagal nyala",
-      "provider": "Modelnya tidak bisa menjawab. Cek kunci API dan koneksi, lalu coba lagi.",
-      "providerShort": "Tidak dapat jawaban",
-      "empty_reply": "Modelnya selesai tanpa menulis jawaban. Coba tanya lagi, atau pilih model lain.",
-      "empty_replyShort": "Jawaban kosong",
-      "vision_unsupported": "Model ini tidak bisa melihat layar. Pilih model yang bisa melihat gambar, atau tanya tanpa layar.",
-      "vision_unsupportedShort": "Model tidak bisa melihat gambar",
-      "screen_capture": "Layar gagal ditangkap. Coba lagi, atau tanya tanpa layar.",
-      "screen_captureShort": "Layar gagal ditangkap",
-      "transcription": "Ucapanmu gagal ditulis. Coba ngomong lagi.",
-      "transcriptionShort": "Transkripsi gagal",
-      "tts": "Suara jawabannya gagal. Baca jawabannya di panel, atau cek pengaturan suara.",
-      "ttsShort": "Suara gagal",
-      "tts_local": "Suara lokal gagal dimuat. Coba ganti mesin suara di Pengaturan.",
-      "tts_localShort": "Suara gagal dimuat",
-      "tts_blocked": "Suaranya ditahan sistem. Klik di mana aja di panel buat mendengarnya.",
-      "tts_blockedShort": "Klik panel buat mendengar",
-      "tts_playback": "Suara gagal diputar. Cek speaker kamu, lalu coba lagi.",
-      "tts_playbackShort": "Suara gagal diputar",
-      "mic_denied": "Akses mikrofon diblokir. Izinkan di pengaturan privasi sistem.",
-      "mic_deniedShort": "Mikrofon diblokir",
-      "mic_unavailable": "Mikrofon tidak ditemukan. Sambungkan dulu, lalu coba lagi.",
-      "mic_unavailableShort": "Mikrofon tidak ada",
-      "mic_error": "Mikrofon gagal nyala. Mungkin lagi dipakai aplikasi lain.",
-      "mic_errorShort": "Mikrofon gagal nyala",
-      "file_read": "File itu tidak bisa dilampirkan.",
-      "file_readShort": "File gagal dilampirkan"
+    "usedBy": {
+      "label": "Dipakai buat",
+      "dictation": "Dikte",
+      "assistant": "Asisten",
+      "meetings": "Rapat",
+      "cleanup": "Perapian AI",
+      "meetingNotes": "Catatan rapat",
+      "calls": "Obrolan",
+      "flow": "Buat dengan Flow",
+      "spokenReplies": "Suara jawaban"
     },
-    "notices": {
-      "web_search_failed": "Pencarian web tidak ada hasilnya, jadi dijawab tanpa itu.",
-      "web_search_failedShort": "Tidak ada hasil web",
-      "queued": "Masuk antrean, dikirim setelah jawaban ini selesai.",
-      "queuedShort": "Antre"
-    },
-    "engineSetup": {
-      "downloading": "Menyiapkan mesin lokal (pertama kali)… {{percent}}%",
-      "preparing": "Menyiapkan mesin lokal (pertama kali)…",
-      "extracting": "Memasang mesin lokal…",
-      "short": "Menyiapkan mesin…"
-    },
-    "quick": {
-      "selection": "Pilihan",
-      "copied": "Tersalin"
+    "slots": {
+      "stt": {
+        "name": "Pendengaran",
+        "description": "Mengubah suaramu jadi teks.",
+        "whereHint": "Di komputer ini privat dan gratis. Cloud memakai layanan penyedia dan kunci kamu.",
+        "catalogTitle": "Model pendengaran",
+        "catalogDescription": "Semua model di sini jalan di komputer ini. Yang cepat cocok buat dikte, yang besar lebih akurat."
+      },
+      "cleanup": {
+        "name": "Perapian AI",
+        "description": "Mengikuti ralat yang kamu ucapkan, memakai gaya tulisan, dan menulis catatan rapat.",
+        "turnOn": "Nyalakan perapian AI",
+        "offNotice": "Perapian AI mati. Catatan rapat tetap memakai model ini.",
+        "borrowsNotice": "Belum ada model perapian, jadi memakai model asisten ({{model}}).",
+        "catalogTitle": "Model perapian"
+      },
+      "assistant": {
+        "name": "Otak",
+        "description": "Menjawab pertanyaan, melihat layar, dan ngobrol sama kamu.",
+        "openAssistant": "Buka Asisten",
+        "offNotice": "Asisten lagi mati. Buat dengan Flow dan cadangan perapian tetap memakai model ini.",
+        "catalogTitle": "Model otak",
+        "fallbackNote": "Perapian AI dan catatan rapat juga memakai model ini kalau belum punya sendiri."
+      },
+      "voice": {
+        "name": "Suara",
+        "description": "Membacakan jawaban Alpha."
+      }
     }
+  },
+  "cleanup": {
+    "description": "Kata pengisi sudah dibuang di tiap dikte. Perapian AI lebih jauh lagi: mengikuti ralat yang kamu ucapkan, dan memakai gaya tulisan.",
+    "toggle": "Perapian AI",
+    "how": {
+      "plain": "Mengetik persis yang kamu ucapkan.",
+      "cleaned": "Mengetik ucapanmu yang sudah dirapikan AI.",
+      "off": "Nyalakan perapian AI buat memakai pintasan ini.",
+      "change": "Ganti"
+    },
+    "model": {
+      "title": "Model perapian",
+      "borrows": "Meminjam dari asisten",
+      "own": "Jalan tiap kamu pakai pintasan perapian",
+      "change": "Ganti",
+      "info": "Jalan tiap kali kamu memakai pintasan perapian. Kalau nggak punya model sendiri, perapian memakai model asisten."
+    },
+    "needsModel": {
+      "description": "Perapian AI butuh model dulu. Sampai itu ada, teksnya diketik apa adanya.",
+      "action": "Pilih model",
+      "short": "Pilih model buat mulai merapikan."
+    },
+    "instructions": {
+      "title": "Instruksi perapian",
+      "description": "Instruksi dasar yang memberi tahu model apa yang dibetulkan. Kebanyakan orang nggak pernah mengubahnya.",
+      "current": "Memakai"
+    },
+    "styles": {
+      "title": "Gaya tulisan",
+      "description": "Gaya teks setelah dirapikan.",
+      "createTitle": "Gaya baru",
+      "createHint": "Ceritakan gaya teks yang kamu mau.",
+      "editTitle": "Ubah gaya",
+      "inUse": "Dipakai",
+      "builtin": {
+        "none": "Memperbaiki salah ketik, kata-katamu tetap sama.",
+        "professional": "Rapi dan jelas, buat pesan kerja dan email.",
+        "friendly": "Hangat dan santai, kayak pesan ke teman.",
+        "concise": "Membuang kata berlebih, langsung ke inti.",
+        "formal": "Kalimat lengkap dengan bahasa resmi.",
+        "casual": "Santai kayak ngobrol."
+      },
+      "groups": {
+        "builtin": "Bawaan",
+        "custom": "Punyamu"
+      },
+      "manage": "Atur",
+      "manageTitle": "Gaya tulisanmu",
+      "newStyle": "Gaya baru",
+      "preview": {
+        "youSay": "Kamu bilang",
+        "itTypes": "Yang diketik",
+        "yourInstruction": "Instruksi kamu"
+      },
+      "samples": {
+        "raw": "besok kita ketemu jam sepuluh, eh nggak jadi, jam sebelas, terus bahas anggaran",
+        "none": "Besok kita ketemu jam sebelas, terus bahas anggaran.",
+        "professional": "Saya sarankan kita bertemu besok pukul 11.00 untuk membahas anggaran.",
+        "friendly": "Gimana kalau besok kita ketemu jam sebelas sambil bahas anggaran bareng?",
+        "concise": "Ketemu besok jam 11, bahas anggaran.",
+        "formal": "Saya mengusulkan agar kita bertemu besok pukul sebelas untuk membahas anggaran.",
+        "casual": "besok ketemu jam sebelas yuk, bahas anggaran"
+      },
+      "form": {
+        "name": "Nama",
+        "instruction": "Instruksi",
+        "instructionTip": "Bagaimana kata-katanya harus berubah. Dipakai setelah dirapikan, jadi perbaikannya tetap sama.",
+        "instructionPlaceholder": "Contoh: tetap santai dan huruf kecil, dan ubah nama emoji jadi emoji."
+      },
+      "specialist": {
+        "ignored": "{{model}} cuma bisa merapikan biasa, jadi gaya tulisan diabaikan. Pakai model umum kalau mau pakai gaya.",
+        "changeModel": "Ganti model"
+      }
+    },
+    "shortcut": {
+      "title": "Pintasan",
+      "info": "Kasih perapian pintasannya sendiri, atau biarkan pintasan dikte merapikan semua dikte supaya tombolnya cuma satu.",
+      "separate": "Pintasan sendiri",
+      "dictation": "Sama dengan dikte"
+    },
+    "skipShort": {
+      "title": "Jangan rapikan dikte pendek",
+      "info": "Dikte pendek, misalnya pencarian atau balasan singkat, diketik apa adanya tanpa menunggu model. Yang lebih panjang tetap dirapikan.",
+      "limit": "Lebih pendek dari",
+      "limitInfo": "Dihitung per kata. Untuk bahasa tanpa spasi seperti Mandarin, Jepang, atau Thai, jumlahnya diperkirakan dari karakter.",
+      "words_one": "kata",
+      "words_other": "kata"
+    },
+    "shortcutRow": "Pintasan"
+  },
+  "dictionary": {
+    "description": "Ajari Alpha nama dan istilah yang kamu pakai, dan buat singkatan yang jadi teks panjang.",
+    "words": {
+      "title": "Kata kamu",
+      "description": "Nama, istilah, dan ejaan yang harus selalu benar.",
+      "placeholder": "Tambah nama, istilah, atau ejaan…",
+      "empty": "Masih kosong. Tambahkan kata yang sering salah."
+    },
+    "replacements": {
+      "title": "Penggantian",
+      "description": "Ucapkan satu frasa, yang muncul teks lain. Misalnya \"email aku\" jadi alamat emailmu."
+    },
+    "addWord": "Tambah kata"
   },
   "assistantPage": {
     "description": "Tanya apa aja pakai suara, dari aplikasi mana pun. Alpha bisa melihat layarmu, mencari di web, dan mengingat hal penting buat kamu.",
@@ -538,7 +2091,18 @@
         }
       },
       "webSearch": {
-        "offHint": "Mati: jawaban cuma dari modelnya, jadi bisa ketinggalan info."
+        "offHint": "Mati: jawaban cuma dari modelnya, jadi bisa ketinggalan info.",
+        "keyFor": "Kunci API {{provider}}",
+        "noKeyNeeded": "Langsung jalan, tanpa akun dan tanpa kunci.",
+        "getKey": "Dapatkan kunci gratis di {{site}}.",
+        "hints": {
+          "tinyfish": "Gratis, tanpa kartu",
+          "serper": "Hasil Google",
+          "brave": "Indeks sendiri",
+          "tavily": "Gratis, tanpa akun",
+          "exa": "Pencarian neural",
+          "serpapi": "Hasil Google"
+        }
       },
       "reminders": {
         "description": "Minta diingatkan, nanti muncul catatan pas waktunya.",
@@ -549,7 +2113,9 @@
           "three": "“Lihat ini, terus ingatkan aku besok”"
         },
         "upcoming": "Sebentar lagi",
-        "none": "Belum ada yang dijadwalkan."
+        "none": "Belum ada yang dijadwalkan.",
+        "more_one": "dan {{count}} lagi",
+        "more_other": "dan {{count}} lagi"
       },
       "memory": {
         "title": "Ingatan",
@@ -588,6 +2154,7 @@
       "replyLength": "Panjang jawaban",
       "reminders": {
         "none": "Belum ada",
+        "count_one": "{{count}} terpasang",
         "count_other": "{{count}} aktif"
       },
       "memory": {
@@ -609,6 +2176,8 @@
       "screenCall": "Alpha melihat layar waktu ngobrol kalau kamu minta, atau kalau kamu lagi membahas isi layar.",
       "captureTiming": "Ambil gambar layar waktu kamu mulai tanya, atau waktu dikirim.",
       "webSearch": "Mencari di internet kalau butuh info terbaru.",
+      "depth": "Cepat buat fakta sederhana, Dalam buat pertanyaan sulit.",
+      "openRouterSearch": "Memakai pencarian OpenRouter dan saldo OpenRouter kamu.",
       "localSmart": "Biar model di komputer ini yang memutuskan kapan perlu mencari.",
       "reminders": "Tinggal bilang: \"Ingatkan aku telepon Ibu 20 menit lagi.\" Catatannya muncul pas waktunya.",
       "memory": "Mengingat hal penting buat kamu. Cuma disimpan di komputer ini.",
@@ -621,29 +2190,46 @@
       "display": "Layar tempat panelnya terbuka."
     },
     "memory": {
-      "notesTitle": "Hal yang diingat",
+      "aboutTip": "Ringkasan pendek yang diingat di setiap jawaban. Berubah sambil kalian ngobrol, dan bisa kamu ubah kapan saja.",
       "aboutEmpty": "Masih kosong. Terisi sendiri sambil ngobrol, atau tulis sendiri.",
       "write": "Tulis",
+      "notesTitle": "Hal yang diingat",
+      "notesTip": "Hal-hal yang ditangkap dari obrolan kamu, plus yang kamu tambahkan. Tiap jawaban memakai yang cocok.",
       "notesEmpty": "Masih kosong. Alpha belajar dari obrolan, atau tambahkan di atas.",
       "showAll": "Tampilkan semua ({{count}})",
       "showFewer": "Tampilkan lebih sedikit",
+      "detailTip": "Ringan cuma memakai ringkasan. Lengkap menambah lebih banyak catatan dan sedikit lebih lambat.",
       "more": "Pilihan ingatan lain",
       "learnNow": "Pelajari obrolan ini sekarang",
       "export": "Ekspor ingatan…",
       "import": "Impor ingatan…",
       "erase": "Hapus ingatan…",
       "eraseTitle": "Hapus ingatan?",
+      "eraseBody_one": "Ini menghapus ringkasan dan {{count}} catatan. Nggak bisa dibatalkan.",
       "eraseBody_other": "Ringkasan dan semua {{count}} catatan akan dihapus. Ini tidak bisa dibatalkan.",
       "eraseConfirm": "Hapus",
+      "learnedToast": "Ingatan diperbarui dari obrolan ini",
+      "exportedToast": "Ingatan diekspor",
+      "importedToast": "Ingatan diimpor",
       "dialogDescription": "Yang diketahui Alpha soal kamu. Semuanya tetap di komputer ini, dan bisa kamu ubah atau hapus."
     },
     "profiles": {
       "new": "Profil baru",
       "newBlank": "Mulai dari kosong",
       "newWithAi": "Ceritakan, biar AI yang menulis",
+      "listMore": "Pilihan profil lainnya",
+      "import": "Impor dari file…",
+      "restoreBuiltins": "Kembalikan profil bawaan",
+      "restored_one": "{{count}} profil dikembalikan",
+      "restored_other": "{{count}} profil dikembalikan",
+      "restoredNone": "Semua profil bawaan sudah ada di sini",
       "inUse": "Dipakai",
       "use": "Pakai profil ini",
+      "more": "Pilihan lain untuk profil ini",
       "duplicate": "Gandakan",
+      "export": "Ekspor…",
+      "exported": "Profil diekspor",
+      "restoreDefault": "Kembalikan aslinya",
       "delete": "Hapus profil…",
       "deleteTitle": "Hapus {{name}}?",
       "deleteBody": "Ini tidak bisa dibatalkan.",
@@ -651,8 +2237,12 @@
       "changePicture": "Ganti gambar",
       "removePicture": "Hapus gambar",
       "roleLabel": "Keterangan",
+      "roleTip": "Beberapa kata yang tampil di bawah namanya.",
+      "rolePlaceholder": "Contoh: jawaban pendek dan langsung",
       "instructionsLabel": "Instruksi",
+      "instructionsTip": "Cara profil ini berpikir dan ngomong. Dikirim di setiap pesan.",
       "lengthLabel": "Panjang jawaban",
+      "lengthTip": "Bawaannya mengikuti Panjang jawaban di halaman Asisten.",
       "lengths": {
         "inherit": "Bawaan",
         "short": "Pendek",
@@ -660,7 +2250,10 @@
         "long": "Panjang"
       },
       "greetingLabel": "Sapaan",
+      "greetingTip": "Boleh kosong. Tampil waktu obrolan baru dimulai.",
       "greetingPlaceholder": "Hai! Kita mau ngerjain apa?",
+      "aiTitle": "Gambarkan profil baru",
+      "aiBody": "Ucapkan atau ketik seperti apa profilnya. Asisten yang menuliskan nama dan instruksinya.",
       "aiCreate": "Buat profil"
     },
     "panel": {
@@ -669,6 +2262,18 @@
       "opacity": "Transparansi",
       "screen": "Layar yang mana"
     }
+  },
+  "meetingsPage": {
+    "transcript": "Transkrip",
+    "notes": "Catatan",
+    "hero": {
+      "title": "Tiap rapat, <em>tercatat.</em>",
+      "subtitle": "Dipisah per pembicara, lengkap dengan catatan di akhir."
+    },
+    "transcribedBy": "Ditulis oleh",
+    "notesBy": "Catatan oleh",
+    "transcribedByTip": "Yang menulis transkrip. Ini model Suara ke teks kamu, sama dengan yang dipakai dikte.",
+    "notesByTip": "Yang menulis catatan dan judul, dan menjawab soal rapat. Ini model Asisten kamu."
   },
   "historyPage": {
     "today": "Hari ini",
@@ -692,532 +2297,82 @@
       "assistantOff": "Nyalakan asisten buat melanjutkan."
     }
   },
-  "meetingsPage": {
-    "transcript": "Transkrip",
-    "notes": "Catatan",
-    "hero": {
-      "title": "Tiap rapat, <em>tercatat.</em>",
-      "subtitle": "Dipisah per pembicara, lengkap dengan catatan di akhir."
-    },
-    "transcribedBy": "Ditulis oleh",
-    "notesBy": "Catatan oleh",
-    "transcribedByTip": "Yang menulis transkrip. Ini model Suara ke teks kamu, sama dengan yang dipakai dikte.",
-    "notesByTip": "Yang menulis catatan dan judul, dan menjawab soal rapat. Ini model Asisten kamu."
-  },
-  "dictionary": {
-    "description": "Ajari Alpha nama dan istilah yang kamu pakai, dan buat singkatan yang jadi teks panjang.",
-    "words": {
-      "title": "Kata kamu",
-      "description": "Nama, istilah, dan ejaan yang harus selalu benar.",
-      "placeholder": "Tambah nama, istilah, atau ejaan…",
-      "empty": "Masih kosong. Tambahkan kata yang sering salah."
-    },
-    "replacements": {
-      "title": "Penggantian",
-      "description": "Ucapkan satu frasa, yang muncul teks lain. Misalnya \"email aku\" jadi alamat emailmu."
-    },
-    "addWord": "Tambah kata"
-  },
-  "cleanup": {
-    "description": "Kata pengisi sudah dibuang di tiap dikte. Perapian AI lebih jauh lagi: mengikuti ralat yang kamu ucapkan, dan memakai gaya tulisan.",
-    "toggle": "Perapian AI",
-    "how": {
-      "plain": "Mengetik persis yang kamu ucapkan.",
-      "cleaned": "Mengetik ucapanmu yang sudah dirapikan AI.",
-      "off": "Nyalakan perapian AI buat memakai pintasan ini.",
-      "change": "Ganti"
-    },
-    "model": {
-      "title": "Model perapian",
-      "borrows": "Meminjam dari asisten",
-      "own": "Jalan tiap kamu pakai pintasan perapian",
-      "change": "Ganti"
-    },
-    "needsModel": {
-      "description": "Perapian AI butuh model dulu. Sampai itu ada, teksnya diketik apa adanya.",
-      "action": "Pilih model",
-      "short": "Pilih model buat mulai merapikan."
-    },
-    "instructions": {
-      "title": "Instruksi perapian",
-      "current": "Memakai"
-    },
-    "styles": {
-      "title": "Gaya tulisan",
-      "description": "Gaya teks setelah dirapikan.",
-      "createTitle": "Gaya baru",
-      "createHint": "Ceritakan gaya teks yang kamu mau.",
-      "editTitle": "Ubah gaya",
-      "inUse": "Dipakai",
-      "builtin": {
-        "none": "Memperbaiki salah ketik, kata-katamu tetap sama.",
-        "professional": "Rapi dan jelas, buat pesan kerja dan email.",
-        "friendly": "Hangat dan santai, kayak pesan ke teman.",
-        "concise": "Membuang kata berlebih, langsung ke inti.",
-        "formal": "Kalimat lengkap dengan bahasa resmi.",
-        "casual": "Santai kayak ngobrol."
-      },
-      "groups": {
-        "builtin": "Bawaan",
-        "custom": "Punyamu"
-      },
-      "manage": "Atur",
-      "manageTitle": "Gaya tulisanmu",
-      "newStyle": "Gaya baru",
-      "preview": {
-        "youSay": "Kamu bilang",
-        "itTypes": "Yang diketik"
-      },
-      "form": {
-        "name": "Nama",
-        "instruction": "Instruksi"
-      }
-    },
-    "shortcut": {
-      "title": "Pintasan",
-      "separate": "Pintasan sendiri",
-      "dictation": "Sama dengan dikte"
-    },
-    "skipShort": {
-      "title": "Jangan rapikan dikte pendek",
-      "limit": "Lebih pendek dari",
-      "words_other": "kata"
-    },
-    "shortcutRow": "Pintasan"
-  },
-  "modelsHub": {
-    "description": "Tiap tugas di Alpha dikerjakan model pilihanmu. Jalankan di komputer ini biar privat, atau di cloud biar cepat.",
-    "addLocal": "Tambah file model",
-    "privacyNote": "Model di komputer ini tidak pernah mengirim suara atau teksmu ke mana pun. Model cloud mengirimnya ke penyedia pilihanmu, pakai kunci API kamu.",
-    "inUse": "Dipakai",
-    "needsSetup": "Perlu disiapkan",
-    "needsUpdate": "Perlu diperbarui",
-    "performance": "Performa",
-    "where": {
+  "pickers": {
+    "browse": "Kelola model",
+    "download": "Unduh model lain",
+    "choose": "Pilih model",
+    "switchFailed": "Model gagal diganti. Coba lagi ya.",
+    "borrowsAssistant": "Memakai {{model}} punya asisten",
+    "needsKey": "Butuh kunci API",
+    "groups": {
       "device": "Di komputer ini",
-      "deviceShort": "Komputer ini"
+      "cloud": "Cloud",
+      "setup": "Belum disiapkan"
     },
-    "status": {
-      "voiceOff": "Suara jawaban mati",
-      "assistantOff": "Asisten dimatikan",
-      "noModel": "Model belum dipilih",
-      "notDownloaded": "Model belum diunduh",
-      "needsUpdate": "{{model}} perlu diperbarui",
-      "noKey": "Tambahkan kunci API",
-      "noEndpoint": "Tambahkan alamat server"
+    "label": {
+      "assistant": "Model asisten",
+      "cleanup": "Model Perapian AI",
+      "stt": "Model pendengaran",
+      "voice": "Suara"
     },
-    "voice": {
-      "kokoroModel": "Suara Kokoro"
+    "needsSetup": "Perlu disiapkan",
+    "finishSetup": "Selesaikan penyiapan",
+    "setup": {
+      "title": "Siapkan {{provider}}",
+      "bodyKey": "Tempel kunci API kamu, lalu pilih model.",
+      "bodyServer": "Masukkan alamat server kamu, lalu pilih model.",
+      "bodyBoth": "Masukkan alamat dan kunci API kamu, lalu pilih model.",
+      "endpoint": "Alamat URL",
+      "apiKey": "Kunci API",
+      "apiKeyOptional": "Kunci API (boleh kosong)",
+      "keyPlaceholder": "Tempel kunci kamu",
+      "getKey": "Dapatkan kunci di {{site}}",
+      "model": "Model",
+      "modelPlaceholder": "Pilih atau ketik model",
+      "loadModels": "Muat model",
+      "noModels": "Nggak ada model yang ketemu. Ketik saja namanya.",
+      "typeInstead": "Ketik namanya saja",
+      "pickFromList": "Pilih dari daftar",
+      "use": "Simpan dan pakai",
+      "done": "Sekarang memakai {{provider}}"
     },
-    "usedBy": {
-      "label": "Dipakai buat",
-      "dictation": "Dikte",
+    "voiceSetup": {
+      "bodyKey": "Tempel kunci API kamu, lalu pilih suara.",
+      "bodyEndpoint": "Masukkan alamat dan kunci API kamu, lalu pilih suara.",
+      "voice": "Suara",
+      "voicePlaceholder": "Pilih suara",
+      "loadVoices": "Muat suara",
+      "noVoices": "Nggak ada suara yang ketemu. Tempel ID suaranya saja.",
+      "model": "Model (boleh kosong)"
+    }
+  },
+  "catalog": {
+    "recommended": "Disarankan",
+    "searchHuggingFace": "Cari di Hugging Face",
+    "useFor": {
       "assistant": "Asisten",
-      "meetings": "Rapat",
       "cleanup": "Perapian AI",
-      "meetingNotes": "Catatan rapat",
-      "calls": "Obrolan",
-      "spokenReplies": "Suara jawaban"
+      "cleanupOnly": "Dibuat khusus buat merapikan; nggak bisa diajak ngobrol."
     },
-    "slots": {
-      "stt": {
-        "name": "Pendengaran",
-        "description": "Mengubah suaramu jadi teks.",
-        "whereHint": "Di komputer ini privat dan gratis. Cloud memakai layanan penyedia dan kunci kamu.",
-        "catalogTitle": "Model pendengaran",
-        "catalogDescription": "Semua model di sini jalan di komputer ini. Yang cepat cocok buat dikte, yang besar lebih akurat."
-      },
-      "cleanup": {
-        "name": "Perapian AI",
-        "description": "Mengikuti ralat yang kamu ucapkan, memakai gaya tulisan, dan menulis catatan rapat.",
-        "turnOn": "Nyalakan perapian AI",
-        "offNotice": "Perapian AI mati. Catatan rapat tetap memakai model ini.",
-        "borrowsNotice": "Belum ada model perapian, jadi memakai model asisten ({{model}}).",
-        "catalogTitle": "Model perapian"
-      },
-      "assistant": {
-        "name": "Otak",
-        "description": "Menjawab pertanyaan, melihat layar, dan ngobrol sama kamu.",
-        "openAssistant": "Buka Asisten",
-        "catalogTitle": "Model otak",
-        "fallbackNote": "Perapian AI dan catatan rapat juga memakai model ini kalau belum punya sendiri."
-      },
-      "voice": {
-        "name": "Suara",
-        "description": "Membacakan jawaban Alpha."
-      }
-    }
+    "use": "Pakai",
+    "useNamed": "Pakai {{model}} untuk {{job}}",
+    "useForJob": "Pakai untuk {{job}}",
+    "inUseShort": "Dipakai",
+    "more": "Lainnya",
+    "moreFor": "Pilihan lain untuk {{model}}",
+    "showDetails": "Tampilkan rincian file",
+    "hideDetails": "Sembunyikan rincian file",
+    "removeFromList": "Buang dari daftar",
+    "nowUsing": "Sekarang memakai {{model}} untuk {{job}}.",
+    "yoursInfo": "Model yang kamu unduh atau tambahkan dari komputer. Semuanya bisa dipakai buat dua tugas; lewat menu ⋯ kamu bisa memakainya buat tugas yang satunya."
   },
-  "settingsDialog": {
-    "about": {
-      "appName": "Alpha",
-      "origin": "Dibuat dari SpeakoFlow",
-      "originDescription": "Aplikasi terbuka buatan Abhishek Barali yang jadi dasar Alpha.",
-      "originButton": "Lihat aslinya",
-      "version": "Versi {{version}}",
-      "project": "Proyek"
-    },
-    "title": "Pengaturan",
-    "tabs": {
-      "general": "Umum",
-      "shortcuts": "Pintasan",
-      "audio": "Suara",
-      "dictation": "Dikte",
-      "privacy": "Privasi & data",
-      "advanced": "Lanjutan",
-      "about": "Tentang"
-    },
-    "general": {
-      "appearance": "Tampilan"
-    },
-    "shortcuts": {
-      "intro": "Semua pintasan bisa dipakai di aplikasi mana pun. Klik pintasannya buat ganti.",
-      "dictation": "Dikte",
-      "assistant": "Asisten",
-      "mouse": "Mouse",
-      "cleanupOff": "Nyalakan perapian AI buat memakai pintasan ini.",
-      "assistantOff": "Asisten dimatikan, jadi pintasannya tidak berfungsi."
-    },
-    "audio": {
-      "microphone": "Mikrofon",
-      "otherAudio": "Suara lain",
-      "otherAudioHint": "Musik, video, dan panggilan yang lagi bunyi waktu kamu mendikte atau bertanya.",
-      "overlayHint": "Kotak kecil yang muncul waktu merekam."
-    },
-    "dictation": {
-      "intro": "Cara ucapanmu masuk ke aplikasi yang lagi kamu pakai.",
-      "output": "Mengetik dan menempel",
-      "extras": "Tambahan"
-    },
-    "privacy": {
-      "intro": "Rekaman dan riwayat cuma disimpan di komputer ini. Pilih berapa lama disimpan.",
-      "recordingsFolder": "Folder rekaman"
-    },
-    "advanced": {
-      "performance": "Performa"
-    }
-  },
-  "settings": {
-    "about": {
-      "license": {
-        "description": "Alpha bersumber terbuka dengan Lisensi MIT. Dibuat dari SpeakoFlow oleh Abhishek Barali, yang dibuat dari Handy oleh CJ Pais (dua-duanya juga MIT)."
-      }
-    },
-    "assistant": {
-      "tts": {
-        "testPhrase": "Halo! Ini tes suara Alpha."
-      }
-    },
-    "general": {
-      "title": "Umum",
-      "recording": {
-        "title": "Rekaman"
-      },
-      "groups": {
-        "sounds": "Suara",
-        "startup": "Saat menyala dan ikon tray",
-        "overlay": "Tampilan rekam",
-        "updates": "Pembaruan",
-        "system": "Sistem"
-      },
-      "shortcut": {
-        "title": "Pintasan",
-        "description": "Pintasan buat mulai dan berhenti merekam.",
-        "loading": "Memuat pintasan…",
-        "none": "Belum ada pintasan",
-        "notFound": "Pintasan tidak ditemukan",
-        "pressKeys": "Tekan tombolnya…",
-        "bindings": {
-          "transcribe": {
-            "name": "Ketik pakai suara",
-            "description": "Tekan buat mulai merekam, tekan lagi buat berhenti dan mengetiknya."
-          },
-          "transcribe_toggle": {
-            "name": "Dikte bebas tangan"
-          },
-          "cancel": {
-            "name": "Batalkan",
-            "description": "Menghentikan rekaman, atau jawaban yang lagi berjalan."
-          },
-          "transcribe_with_post_process": {
-            "name": "Ketik dan rapikan",
-            "description": "Ucapanmu dirapikan AI dulu sebelum diketik."
-          },
-          "assistant": {
-            "name": "Tanya cepat",
-            "description": "Tanya Alpha pakai suara, jawabannya muncul di panel kecil."
-          },
-          "assistant_vision": {
-            "name": "Tanya soal layar",
-            "description": "Tanya pakai suara sambil Alpha melihat layarmu."
-          },
-          "assistant_call": {
-            "name": "Mulai ngobrol",
-            "description": "Ngobrol dengan Alpha tanpa pegang tombol, dan dengar jawabannya. Tekan lagi buat selesai."
-          },
-          "hands_free": {
-            "name": "Bebas tangan",
-            "description": "Tekan sambil menahan tombol dikte, biar tetap merekam setelah dilepas. Tekan tombol dikte lagi buat selesai."
-          }
-        },
-        "errors": {
-          "restore": "Pintasan aslinya gagal dikembalikan.",
-          "set": "Pintasan gagal dipasang: {{error}}",
-          "inUse": "{{name}} sudah memakai {{keys}}. Pilih tombol lain, atau ganti pintasan itu dulu.",
-          "sameAsOther": "{{keys}} sudah dipakai pintasan ini.",
-          "reset": "Pintasan gagal diatur ulang."
-        },
-        "clickToChange": "Klik buat ganti",
-        "notSet": "Belum dipasang"
-      },
-      "language": {
-        "title": "Bahasa",
-        "description": "Bahasa yang kamu ucapkan. Memilih satu bahasa bisa bikin lebih akurat.",
-        "descriptionUnsupported": "Model ini mengenali bahasanya sendiri.",
-        "searchPlaceholder": "Cari bahasa…",
-        "noResults": "Bahasa tidak ditemukan",
-        "auto": "Otomatis"
-      },
-      "pushToTalk": {
-        "dictation": "Nyala: merekam selama tombolnya ditahan. Mati: sekali tekan mulai, tekan lagi berhenti.",
-        "assistant": "Nyala: mendengarkan selama tombolnya ditahan. Mati: sekali tekan mulai, tekan lagi dikirim.",
-        "dictationLabel": "Tahan buat ngomong",
-        "assistantLabel": "Tahan buat tanya"
-      },
-      "handsFree": {
-        "taken": "{{name}} sudah memakai {{keys}}, jadi tombol ini belum berfungsi sampai salah satunya diganti.",
-        "needsKey": "Pilih satu tombol, misalnya Spasi atau Enter.",
-        "pressKey": "Tekan satu tombol…",
-        "descriptionOff": "Dimatikan. Klik lalu tekan satu tombol, misalnya Spasi, buat menyalakannya lagi.",
-        "whileDictating": "Sambil mendikte, tekan"
-      },
-      "silenceStop": {
-        "label": "Berhenti kalau hening"
-      }
-    },
-    "sound": {
-      "title": "Suara",
-      "microphone": {
-        "title": "Mikrofon",
-        "description": "Pilih mikrofon yang dipakai",
-        "placeholder": "Pilih mikrofon…",
-        "loading": "Memuat…"
-      },
-      "audioFeedback": {
-        "label": "Bunyi penanda",
-        "description": "Bunyikan nada waktu rekaman mulai dan berhenti"
-      },
-      "soundTheme": {
-        "label": "Jenis bunyi",
-        "description": "Pilih bunyi mulai dan berhenti",
-        "default": "Bawaan",
-        "preview": "Coba bunyinya",
-        "themes": {
-          "custom": "Punyamu"
-        }
-      },
-      "outputDevice": {
-        "title": "Speaker",
-        "description": "Pilih speaker buat bunyi penanda",
-        "placeholder": "Pilih speaker…",
-        "loading": "Memuat…"
-      },
-      "volume": {
-        "title": "Volume",
-        "description": "Atur volume bunyi penanda"
-      },
-      "ducking": {
-        "label": "Saat merekam",
-        "ariaLabel": "Suara lain saat merekam",
-        "options": {
-          "off": "Biarkan",
-          "lower": "Kecilkan",
-          "mute": "Bisukan"
-        },
-        "amount": {
-          "label": "Kecilkan sebanyak"
-        }
-      }
-    },
-    "advanced": {
-      "title": "Lanjutan",
-      "groups": {
-        "app": "Aplikasi",
-        "output": "Hasil",
-        "transcription": "Transkripsi",
-        "textReplacements": "Penggantian teks",
-        "history": "Riwayat",
-        "aiCorrection": "Perapian AI",
-        "experimental": "Percobaan"
-      },
-      "experimentalToggle": {
-        "label": "Fitur percobaan",
-        "description": "Tampilkan fitur yang masih dikembangkan. Biasanya mati."
-      },
-      "lazyStreamClose": {
-        "label": "Biarkan mikrofon nyala di antara dikte",
-        "description": "Dikte beruntun jadi lebih cepat. Bisa menurunkan kualitas suara Bluetooth."
-      },
-      "mouseButtonShortcuts": {
-        "label": "Tombol mouse sebagai pintasan"
-      },
-      "longFormChunking": {
-        "title": "Pecah rekaman panjang",
-        "description": "Dikte panjang ditulis per bagian di jeda yang wajar, biar tetap akurat."
-      },
-      "acceleration": {
-        "title": "Pemroses suara",
-        "auto": "Otomatis",
-        "cpu": "Prosesor (CPU)"
-      },
-      "startHidden": {
-        "label": "Mulai tersembunyi",
-        "description": "Langsung ke tray tanpa membuka jendela."
-      },
-      "autostart": {
-        "label": "Nyala bareng komputer",
-        "description": "Buka Alpha otomatis waktu kamu masuk ke Windows."
-      },
-      "showTrayIcon": {
-        "label": "Tampilkan ikon tray",
-        "description": "Simpan Alpha di tray, pojok kanan bawah."
-      },
-      "closeBehavior": {
-        "label": "Keluar waktu jendela ditutup",
-        "description": "Kalau mati, menutup jendela tetap membiarkan Alpha jalan di tray, jadi pintasannya masih berfungsi. Kalau nyala, Alpha benar-benar keluar."
-      },
-      "overlayStyle": {
-        "title": "Tampilan rekam",
-        "options": {
-          "none": "Tidak ada",
-          "minimal": "Kecil",
-          "live": "Langsung"
-        }
-      },
-      "overlayLinger": {
-        "title": "Lama teks tetap di layar",
-        "description": "Berapa lama kartunya tetap tampil setelah kamu selesai mendikte. Arahkan kursor ke kartunya biar tetap terbuka.",
-        "options": {
-          "quick": "Sebentar (1 detik)",
-          "standard": "Biasa (3 detik)",
-          "long": "Lebih lama (6 detik)",
-          "extended": "Lama banget (10 detik)"
-        }
-      },
-      "overlay": {
-        "title": "Posisi tampilan rekam",
-        "description": "Tempat tampilan rekam muncul di layar.",
-        "options": {
-          "none": "Tidak ada",
-          "bottom": "Bawah",
-          "top": "Atas",
-          "topleft": "Kiri atas",
-          "topright": "Kanan atas",
-          "bottomleft": "Kiri bawah",
-          "bottomright": "Kanan bawah"
-        }
-      },
-      "pasteMethod": {
-        "title": "Cara menempel",
-        "description": "Cara teksnya dimasukkan ke aplikasi yang lagi dipakai.",
-        "options": {
-          "clipboard": "Papan klip ({{modifier}}+V)",
-          "clipboardCtrlShiftV": "Papan klip (Ctrl+Shift+V)",
-          "clipboardShiftInsert": "Papan klip (Shift+Insert)",
-          "direct": "Langsung diketik",
-          "none": "Tidak ada",
-          "externalScript": "Skrip luar"
-        }
-      },
-      "clipboardHandling": {
-        "title": "Papan klip",
-        "description": "Apakah teksnya tetap di papan klip setelah ditempel.",
-        "options": {
-          "dontModify": "Jangan ubah papan klip",
-          "copyToClipboard": "Salin ke papan klip"
-        }
-      },
-      "autoSubmit": {
-        "title": "Kirim otomatis",
-        "description": "Tekan tombol kirim otomatis setelah teksnya masuk.",
-        "options": {
-          "off": "Mati"
-        }
-      },
-      "translateToEnglish": {
-        "label": "Terjemahkan ke bahasa Inggris",
-        "description": "Ucapan dalam bahasa lain diterjemahkan ke bahasa Inggris.",
-        "descriptionUnsupported": "Model {{model}} tidak bisa menerjemahkan."
-      },
-      "modelUnload": {
-        "title": "Matikan model",
-        "description": "Kosongkan memori kalau modelnya sudah lama tidak dipakai.",
-        "options": {
-          "never": "Jangan pernah",
-          "immediately": "Langsung",
-          "min2": "Setelah 2 menit",
-          "min5": "Setelah 5 menit",
-          "min10": "Setelah 10 menit",
-          "min15": "Setelah 15 menit",
-          "hour1": "Setelah 1 jam",
-          "sec15": "Setelah 15 detik (Debug)"
-        }
-      },
-      "customWords": {
-        "title": "Kata khusus",
-        "description": "Nama, produk, dan frasa yang harus dieja sesuai maumu.",
-        "info": "Contoh: tambahkan “Kokoro” kalau Alpha menulis “koko ro”.",
-        "placeholder": "Tambah nama, istilah, atau frasa pendek",
-        "add": "Tambah",
-        "empty": "Belum ada kata khusus.",
-        "remove": "Hapus {{word}}",
-        "duplicate": "\"{{word}}\" sudah ada"
-      },
-      "autoLearn": {
-        "label": "Pelajari kata yang aku perbaiki",
-        "description": "Mengingat ejaanmu waktu kamu memperbaiki kata yang salah.",
-        "info": "Alpha cuma membaca kolom yang baru dia ketik, sekitar satu menit. Tidak ada yang dikirim ke mana pun, dan semua kata yang dipelajari ada di sini.",
-        "learnedTitle": "Dipelajari dari perbaikanmu",
-        "learnedEmpty": "Belum ada. Perbaiki kata yang salah di aplikasi tempat kamu mendikte, nanti muncul di sini.",
-        "keep": "Simpan {{word}} di kata khusus",
-        "remove": "Lupakan {{word}}",
-        "clearAll": "Lupakan semua"
-      }
-    },
-    "debug": {
-      "historyLimit": {
-        "title": "Batas rekaman",
-        "entries": "rekaman"
-      },
-      "recordingRetention": {
-        "title": "Hapus rekaman otomatis",
-        "description": "Pilih kapan rekaman tanpa bintang dihapus. Langsung berlaku, dan tidak menyentuh obrolan asisten.",
-        "never": "Jangan pernah",
-        "preserveLimit": "Simpan sejumlah tertentu",
-        "days3": "Setelah 3 hari",
-        "weeks2": "Setelah 2 minggu",
-        "months3": "Setelah 3 bulan",
-        "customDays": "Setelah beberapa hari",
-        "customDaysTitle": "Hapus setelah",
-        "days": "hari",
-        "savedToast": "Tersimpan.",
-        "confirmTitle_other": "Ini menghapus {{count}} rekaman",
-        "confirmTitleUnknown": "Ini bisa menghapus rekaman",
-        "confirmBody": "Suara dan transkripnya dihapus dari komputer ini dan tidak bisa dikembalikan. Rekaman berbintang tetap disimpan."
-      },
-      "smartSpacing": {
-        "label": "Spasi pintar",
-        "description": "Menyesuaikan dikte dengan teks yang sudah ada, biar katanya tidak menempel."
-      },
-      "smartSpacingFixCase": {
-        "label": "Perbaiki huruf besar",
-        "description": "Mulai dengan huruf kecil kalau melanjutkan kalimat."
-      },
-      "smartSpacingJoin": {
-        "label": "Sambung kalimat yang terjeda",
-        "description": "Hapus titik yang muncul waktu kamu berhenti di tengah kalimat."
-      }
-    }
+  "models": {
+    "runsOn": "Jalan di",
+    "options": "Pilihan",
+    "downloadTitle": "Unduh model",
+    "cleanupOff": "Perapian AI lagi mati. Catatan rapat tetap memakai model ini.",
+    "assistantOff": "Asisten lagi mati. Buat dengan Flow dan perapian tetap memakai model ini.",
+    "usedBy": "Dipakai oleh: {{features}}."
   },
   "shortcutEditor": {
     "change": "Ganti pintasan {{name}}",
@@ -1226,11 +2381,56 @@
     "turnedOff": "Pintasan {{name}} dimatikan",
     "undo": "Urungkan",
     "addAnother": "Tambah satu lagi",
+    "addAnotherHint": "Kasih pintasan ini tombol kedua, misalnya tombol mouse",
     "addButtonOrKeys": "Tambah tombol mouse atau tombol lain",
+    "addButtonOrKeysHint": "Kasih pintasan ini tombol mouse, atau tombol kedua di samping tombol yang sudah ada",
+    "mouseAddedAsOther": "{{button}} sekarang juga bisa buat {{name}}. {{keys}} tetap bisa dipakai.",
+    "mouseNeedsOtherSlot": "{{name}} sudah punya tombol lain ({{keys}}). Klik tombol itu kalau mau menggantinya dengan tombol mouse.",
+    "mouseNeedsOwnKeys": "Kasih {{name}} tombol keyboard dulu. Tombol mouse ditambahkan di sampingnya.",
     "remove": "Hapus",
     "or": "atau",
     "changeOther": "Ganti tombol lain buat pintasan {{name}}",
-    "pressKeysOrButton": "Tekan tombol atau tombol mouse…"
+    "pressKeysOrButton": "Tekan tombol atau tombol mouse…",
+    "mouseNeedsKeysEngine": "Tombol mouse butuh mesin keyboard Alpha Keys (Pengaturan → Lanjutan → Eksperimental).",
+    "mouse": {
+      "middle": "Mouse Tengah",
+      "back": "Mouse Mundur",
+      "forward": "Mouse Maju"
+    }
+  },
+  "memoryManager": {
+    "editNote": "Ubah catatan",
+    "source": {
+      "learned": "Dipelajari",
+      "added": "Kamu tambahkan"
+    },
+    "search": "Cari catatan",
+    "noMatches": "Nggak ada catatan yang cocok."
+  },
+  "providerGrid": {
+    "showAll": "Tampilkan semua {{count}} penyedia",
+    "showFewer": "Tampilkan lebih sedikit"
+  },
+  "voiceEngines": {
+    "kokoro": "Kualitas terbaik",
+    "kitten": "Paling ringan",
+    "pocket": "14 suara",
+    "supertonic": "Cepat dan jernih",
+    "openai": "Suara GPT",
+    "elevenlabs": "Paling alami",
+    "openrouter": "Banyak suara",
+    "deepgram": "Cepat, murah",
+    "cartesia": "Paling cepat merespons",
+    "google": "Suara Chirp 3 HD",
+    "azure": "Suara neural",
+    "groq": "Suara Orpheus",
+    "xai": "Suara Grok",
+    "mistral": "Suara Voxtral",
+    "inworld": "Suara ekspresif",
+    "custom": "Server kamu sendiri",
+    "names": {
+      "custom": "Kustom"
+    }
   },
   "insights": {
     "about": "Cara kamu memakai Alpha, dihitung di komputer ini.",
@@ -1238,13 +2438,27 @@
     "goHome": "Lihat pintasanmu",
     "figures": {
       "dictations": "Jumlah dikte",
+      "dictationsInfo": "Tiap dikte dihitung sekali, sepanjang apa pun.",
       "questions": "Pertanyaan",
       "meetings": "Rapat direkam"
     },
     "activityTitle": "Aktivitas",
+    "pages_one": "Sekitar {{count}} halaman",
     "pages_other": "Sekitar {{count}} halaman",
+    "longest_one": "Terlama: {{count}} hari",
     "longest_other": "Terlama: {{count}} hari",
+    "streakHint": "Satu hari dihitung kalau kamu mendikte, tanya asisten, telepon, atau merekam rapat.",
+    "gridSummary_one": "{{words}} kata dalam {{count}} hari selama 6 bulan terakhir",
+    "gridSummary_other": "{{words}} kata dalam {{count}} hari selama 6 bulan terakhir",
+    "gridSummaryAssistant_one": "{{questions}} dalam {{count}} hari selama 6 bulan terakhir",
+    "gridSummaryAssistant_other": "{{questions}} dalam {{count}} hari selama 6 bulan terakhir",
+    "gridSummaryMeetings_one": "Rapat {{time}} dalam {{count}} hari selama 6 bulan terakhir",
+    "gridSummaryMeetings_other": "Rapat {{time}} dalam {{count}} hari selama 6 bulan terakhir",
+    "gridSummaryAll_one": "Aktif {{count}} hari selama 6 bulan terakhir",
+    "gridSummaryAll_other": "Aktif {{count}} hari selama 6 bulan terakhir",
+    "dayWords_one": "{{formatted}} kata",
     "dayWords_other": "{{formatted}} kata",
+    "dayQuestions_one": "{{formatted}} pertanyaan",
     "dayQuestions_other": "{{formatted}} pertanyaan",
     "dayMeetings": "{{time}} rapat",
     "dayNoneFor": {
@@ -1258,6 +2472,11 @@
     "busiest": "Hari tersibuk",
     "best": "Hari terbaik",
     "typical": "Hari biasa",
+    "typicalFor": {
+      "dictation": "Di hari kamu mendikte",
+      "assistant": "Di hari kamu bertanya",
+      "meetings": "Di hari ada rapat"
+    },
     "activity": {
       "label": "Aktivitas yang ditampilkan",
       "all": "Semua",
@@ -1266,7 +2485,22 @@
       "meetings": "Rapat"
     },
     "assistantCard": {
+      "info": "Tanya cepat, dan ucapan kamu waktu ngobrol. Tetap dihitung walau obrolannya dihapus.",
       "noCalls": "Belum ada obrolan"
+    },
+    "meetingsCard": {
+      "info": "Rapat yang kamu rekam. Tetap dihitung walau rapatnya dihapus."
     }
+  },
+  "settingsNotice": {
+    "restored": "Pengaturan kamu rusak dan sudah dikembalikan dari cadangan.",
+    "restoredDescription": "Perubahan terakhir mungkin hilang.",
+    "unrecoverableTitle": "Pengaturan kamu nggak bisa dikembalikan",
+    "unrecoverableDescription": "Alpha mulai dengan pengaturan bawaan. File yang rusak disimpan sebagai {{file}}.",
+    "notSavingTitle": "Perubahan pengaturan nggak bakal tersimpan",
+    "notSavingDescription": "File pengaturannya nggak bisa dibaca, jadi dibiarkan. Buka ulang Alpha buat mencoba lagi.",
+    "saveFailingTitle": "Pengaturan nggak tersimpan",
+    "saveFailingDescription": "Perubahan terakhir belum tersimpan. Alpha bakal terus mencoba.",
+    "dismiss": "Tutup"
   }
 }
