@@ -143,11 +143,11 @@ jobs:
         uses: oven-sh/setup-bun@v2
 
       - name: install Rust stable
-        # Pinned: from 1.101 cargo lays out its build folder differently, and
-        # ort-sys 2.0.0-rc.12 cannot place its DLLs in the new one.
+        # Pinned: from 1.100 cargo lays out its build folder differently, and
+        # ort-sys 2.0.0-rc.12 and tauri-build expect the old one.
         uses: dtolnay/rust-toolchain@master
         with:
-          toolchain: "1.100.1"
+          toolchain: "1.99.1"
           # Those targets are only used on macos runners so it's in an `if` to
           # slightly speed up windows and linux builds.
           targets: ${{ contains(inputs.platform, 'macos') && 'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
