@@ -1,0 +1,30 @@
+name: "Rakit Alpha (Windows)"
+
+# Builds the Windows installer for Alpha, unsigned, and attaches it to the run
+# as a download. Runs on every push to the `alpha` branch, or by hand.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [alpha]
+    paths-ignore:
+      - "**/*.md"
+
+concurrency:
+  group: build-alpha-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  windows:
+    permissions:
+      contents: write
+    uses: ./.github/workflows/build.yml
+    with:
+      platform: "windows-latest"
+      target: "x86_64-pc-windows-msvc"
+      build-args: ""
+      sign-binaries: false
+      upload-artifacts: true
+      asset-prefix: "alpha"
+      no-cache: false
+    secrets: inherit

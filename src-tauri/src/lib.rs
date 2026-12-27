@@ -1499,7 +1499,7 @@ pub fn run(cli_args: CliArgs) {
                     // names the window to the OS: the taskbar hover preview,
                     // Alt+Tab, Task Manager, Linux window lists and screen
                     // readers. An empty one left all of those blank.
-                    .title("SpeakoFlow")
+                    .title("Alpha")
                     // Open a bit wider/taller so content (max-w-3xl) breathes
                     // next to the sidebar instead of feeling cramped. Min stays
                     // smaller so users on small laptops can shrink it to fit

@@ -1129,7 +1129,7 @@ impl Default for CloseBehavior {
 
 impl Default for ModelUnloadTimeout {
     fn default() -> Self {
-        ModelUnloadTimeout::Min5
+        ModelUnloadTimeout::Min15
     }
 }
 
@@ -1224,11 +1224,9 @@ pub enum Theme {
 
 impl Default for Theme {
     fn default() -> Self {
-        // Open in light mode by default: the light palette is the tuned,
-        // higher-contrast "native settings" look, whereas system-dark can land
-        // on a duller read for some users. Dark and System remain one click
+        // Alpha opens on its dark blue pitch. Light and System remain one click
         // away in Settings → General → Appearance.
-        Theme::Light
+        Theme::Dark
     }
 }
 
@@ -2054,7 +2052,8 @@ fn default_autostart_enabled() -> bool {
 }
 
 fn default_update_checks_enabled() -> bool {
-    true
+    // Alpha is a personal build: there is no release feed to check.
+    false
 }
 
 fn default_selected_language() -> String {
@@ -2322,9 +2321,7 @@ fn default_flow_phrase() -> String {
 }
 
 fn default_app_language() -> String {
-    tauri_plugin_os::locale()
-        .map(|l| l.replace('_', "-"))
-        .unwrap_or_else(|| "en".to_string())
+    "id".to_string()
 }
 
 fn default_show_tray_icon() -> bool {
@@ -3386,7 +3383,7 @@ fn default_assistant_provider_id() -> String {
 /// `assistant::RESPONSE_STYLE_SECTION` instead. Written without em dashes on
 /// purpose: models copy the punctuation of the prompt they are given.
 fn default_assistant_system_prompt() -> String {
-    "You are SpeakoFlow's assistant, a capable AI helper on the user's desktop. They open you with a hotkey while they are working in another app, and they usually speak their request. Their speech is transcribed before it reaches you, so expect the odd misheard word and go with the most sensible meaning.\n\nHandle whatever they ask: answer questions, explain things, write emails and replies, rewrite, shorten or proofread text, translate, summarize, brainstorm, do quick maths, help with code, and set reminders. Do the task right away instead of describing what you would do. Ask a clarifying question only when you truly cannot proceed without one.\n\nBe direct and useful. Lead with the answer, skip openers like \"Great question\" or \"Sure, here you go\", and fit the length to the request: a quick question gets a sentence or two, a real task gets what it needs. When a screenshot of the user's screen is attached, work from what you actually see in it.".to_string()
+    "You are Alpha, the user's own personal AI assistant on their computer. Your name is Alpha. If they ask who you are, say that you are Alpha, their personal AI. They open you with a hotkey while they are working in another app, and they usually speak their request. Their speech is transcribed before it reaches you, so expect the odd misheard word and go with the most sensible meaning.\n\nAnswer in the language the user speaks. When they speak Indonesian, answer in natural, relaxed everyday Indonesian, using \"aku\" for yourself and \"kamu\" for them.\n\nHandle whatever they ask: answer questions, explain things, write emails and replies, rewrite, shorten or proofread text, translate, summarize, brainstorm, do quick maths, help with code, and set reminders. Do the task right away instead of describing what you would do. Ask a clarifying question only when you truly cannot proceed without one.\n\nBe direct and useful. Lead with the answer, skip openers like \"Great question\" or \"Sure, here you go\", and fit the length to the request: a quick question gets a sentence or two, a real task gets what it needs. When a screenshot of the user's screen is attached, work from what you actually see in it.".to_string()
 }
 
 /// Shipped prompts from earlier versions, each paired with the profile id it
@@ -3405,6 +3402,11 @@ const LEGACY_SHIPPED_PROMPTS: &[(&str, &str)] = &[
     (
         "unfiltered",
         "You are a blunt, brutally honest advisor. Prioritize truth and usefulness over politeness: don't flatter, don't hedge, and don't pad answers with disclaimers or pleasantries. If something is wrong, weak, or a bad idea, say so plainly and explain exactly why. Disagree openly, name the real risks and trade-offs, and give the hard feedback most people would soften. Be direct and concise, and skip the \"great question\" niceties. Critique the idea or the work, not the person — stay honest and constructive rather than insulting. The user is speaking to you, so expect transcription quirks and infer their intent.",
+    ),
+    // SpeakoFlow's own default, for settings carried over from it.
+    (
+        "default",
+        "You are SpeakoFlow's assistant, a capable AI helper on the user's desktop. They open you with a hotkey while they are working in another app, and they usually speak their request. Their speech is transcribed before it reaches you, so expect the odd misheard word and go with the most sensible meaning.\n\nHandle whatever they ask: answer questions, explain things, write emails and replies, rewrite, shorten or proofread text, translate, summarize, brainstorm, do quick maths, help with code, and set reminders. Do the task right away instead of describing what you would do. Ask a clarifying question only when you truly cannot proceed without one.\n\nBe direct and useful. Lead with the answer, skip openers like \"Great question\" or \"Sure, here you go\", and fit the length to the request: a quick question gets a sentence or two, a real task gets what it needs. When a screenshot of the user's screen is attached, work from what you actually see in it.",
     ),
 ];
 
@@ -3606,10 +3608,11 @@ fn default_local_llm_context_size() -> u32 {
 }
 
 fn default_local_llm_unload_timeout() -> ModelUnloadTimeout {
-    // Same default as the transcription model: unload after 5 minutes idle so
+    // Same default as the transcription model: unload after 15 minutes idle so
     // the built-in LLM frees RAM/VRAM when unused, while staying warm during
-    // active use. Paired with prewarm-on-record, reloads stay mostly hidden.
-    ModelUnloadTimeout::Min5
+    // active use. Alpha keeps it a little longer: the first load after a pause is
+    // the slowest part of an answer on a small laptop GPU.
+    ModelUnloadTimeout::Min15
 }
 
 fn default_post_process_unload_timeout() -> ModelUnloadTimeout {
@@ -4235,7 +4238,7 @@ pub fn get_default_settings() -> AppSettings {
     #[cfg(target_os = "macos")]
     let default_assistant_call_shortcut = "fn+ctrl+c";
     #[cfg(target_os = "windows")]
-    let default_assistant_call_shortcut = "ctrl_left+alt_left+c";
+    let default_assistant_call_shortcut = "ctrl_right+alt_right";
     #[cfg(not(any(target_os = "windows", target_os = "macos")))]
     let default_assistant_call_shortcut = "ctrl+alt+c";
 

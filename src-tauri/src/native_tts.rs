@@ -2004,6 +2004,97 @@ fn synthesize_pcm(request: &NativeRequest, text: &str) -> Result<Option<(Vec<f32
     result
 }
 
+/// Words that settle whether a sentence is Indonesian or English. Everyday
+/// function words only, and none that both languages write the same way.
+const INDONESIAN_WORDS: &[&str] = &[
+    "ada",
+    "adalah",
+    "akan",
+    "aku",
+    "apa",
+    "atau",
+    "bagaimana",
+    "banget",
+    "belum",
+    "bisa",
+    "bukan",
+    "buat",
+    "dalam",
+    "dan",
+    "dari",
+    "dengan",
+    "di",
+    "dia",
+    "gimana",
+    "halo",
+    "hari",
+    "ini",
+    "itu",
+    "jadi",
+    "jam",
+    "juga",
+    "kalau",
+    "kamu",
+    "karena",
+    "kasih",
+    "ke",
+    "kita",
+    "lagi",
+    "lebih",
+    "mau",
+    "nama",
+    "namaku",
+    "nggak",
+    "oke",
+    "pada",
+    "saja",
+    "sama",
+    "satu",
+    "saya",
+    "sebuah",
+    "selamat",
+    "seperti",
+    "siap",
+    "sudah",
+    "supaya",
+    "terima",
+    "tapi",
+    "tidak",
+    "tolong",
+    "udah",
+    "untuk",
+    "ya",
+    "yang",
+];
+const ENGLISH_WORDS: &[&str] = &[
+    "about", "and", "are", "but", "can", "do", "for", "from", "have", "hello", "how", "in", "is",
+    "it", "my", "not", "of", "on", "or", "that", "the", "this", "to", "was", "what", "when",
+    "where", "which", "will", "with", "you", "your",
+];
+
+/// The `extra` JSON naming the language Supertonic should read `text` in. Alpha
+/// speaks Indonesian; a sentence that is clearly English keeps the English
+/// reading, because each one sounds wrong in the other's accent.
+fn supertonic_lang(text: &str) -> &'static CStr {
+    let (mut indonesian, mut english) = (0usize, 0usize);
+    for word in text.split(|c: char| !c.is_alphabetic()) {
+        if word.is_empty() {
+            continue;
+        }
+        let word = word.to_lowercase();
+        if INDONESIAN_WORDS.contains(&word.as_str()) {
+            indonesian += 1;
+        } else if ENGLISH_WORDS.contains(&word.as_str()) {
+            english += 1;
+        }
+    }
+    if english > indonesian {
+        c"{\"lang\":\"en\"}"
+    } else {
+        c"{\"lang\":\"id\"}"
+    }
+}
+
 /// The part of [`synthesize_pcm`] that runs with the engine slot locked.
 fn synthesize_locked(
     slot: &mut Option<Loaded>,
@@ -2050,7 +2141,7 @@ fn synthesize_locked(
         VoiceFamily::Supertonic => {
             generation.sid = supertonic_sid(&request.voice);
             generation.num_steps = flow_steps(SUPERTONIC_STEPS);
-            extra = Some(CString::from(c"{\"lang\":\"en\"}"));
+            extra = Some(CString::from(supertonic_lang(text)));
         }
         VoiceFamily::Pocket => {
             let clip = pocket_clip(&request.voice);

@@ -31,13 +31,12 @@ use tauri_plugin_opener::OpenerExt;
 
 /// Must match `plugins.updater.endpoints[0]` in tauri.conf.json (tested).
 pub const UPDATE_MANIFEST_URL: &str =
-    "https://github.com/AbhishekBarali/SpeakoFlow/releases/latest/download/latest.json";
+    "https://github.com/eyzaayu/Alpha/releases/latest/download/latest.json";
 
 /// The only place a downloaded installer may come from.
-const RELEASE_DOWNLOAD_PREFIX: &str =
-    "https://github.com/AbhishekBarali/SpeakoFlow/releases/download/";
+const RELEASE_DOWNLOAD_PREFIX: &str = "https://github.com/eyzaayu/Alpha/releases/download/";
 
-pub const RELEASES_PAGE_URL: &str = "https://github.com/AbhishekBarali/SpeakoFlow/releases/latest";
+pub const RELEASES_PAGE_URL: &str = "https://github.com/eyzaayu/Alpha/releases/latest";
 
 /// Event carrying installer-download progress to the webview.
 pub const INSTALLER_PROGRESS_EVENT: &str = "update-installer-progress";
