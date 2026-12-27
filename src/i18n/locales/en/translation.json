@@ -2779,7 +2779,7 @@
       "start": "Start talking",
       "you": "You talk",
       "thinks": "Alpha thinks",
-      "answer": "The answer goes in",
+      "answer": "Answer goes in",
       "board": "Tactics board: you talk, Alpha thinks, the answer goes in the goal"
     }
   },
