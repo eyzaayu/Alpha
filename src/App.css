@@ -40,39 +40,43 @@
  */
 @theme {
   /* === Surfaces === */
-  --color-canvas: #f3f6f6; /* content pane */
-  --color-canvas-soft: #eaeff0; /* chrome: title bar + sidebar */
+  --color-canvas: #f2f4fb; /* content pane */
+  --color-canvas-soft: #e5e9f6; /* chrome: title bar + sidebar */
   --color-surface: #ffffff; /* cards */
-  --color-surface-strong: #ebf0f1; /* fills, hover, badges */
-  --color-surface-muted: #f5f8f8; /* quiet wells inside a card */
+  --color-surface-strong: #e7ebf7; /* fills, hover, badges */
+  --color-surface-muted: #f6f8fd; /* quiet wells inside a card */
 
   /* === Ink / text === */
-  --color-ink: #1b292e;
-  --color-ink-soft: #26353a;
-  --color-body: #3d494d;
-  --color-muted: #616d70; /* ≥4.8:1 on every surface above */
-  --color-muted-soft: #99a4a6; /* decorative + disabled only */
+  --color-ink: #131b41;
+  --color-ink-soft: #1f2a58;
+  --color-body: #39436b;
+  --color-muted: #5a6388; /* ≥4.8:1 on every surface above */
+  --color-muted-soft: #969fbe; /* decorative + disabled only */
 
   /* === Hairlines === */
-  --color-hairline: #e3e8e8;
-  --color-hairline-strong: #d1d8da;
+  --color-hairline: #dde2f0;
+  --color-hairline-strong: #c8cfe4;
 
   /* === Feature banners ===
    * The dark stage. It is also the default for anything drawn with the hero
    * tokens outside a banner (the onboarding tour's keys, on its dark faux
    * desktop); the light theme overrides them on `.hero-stage` only. */
-  --color-hero-surface: #0b0d0e; /* the art is rendered on exactly this */
-  --color-hero-ink: #f6f2ec; /* warm white, 17:1 on the stage */
-  --color-hero-muted: #aba7a0; /* 8.4:1 on the stage */
-  --color-hero-border: #ffffff24;
-  --color-hero-control: #1f2225;
-  --color-hero-hover: #ffffff17;
+  --color-hero-surface: #1b3b96; /* the art is rendered on exactly this */
+  --color-hero-ink: #ffffff; /* warm white, 17:1 on the stage */
+  --color-hero-muted: #cdd8fb; /* 8.4:1 on the stage */
+  --color-hero-border: #ffffff2e;
+  --color-hero-control: #0d1433;
+  --color-hero-hover: #ffffff1f;
 
-  /* === Brand teal (state and links) === */
-  --color-accent: #007e70;
-  --color-accent-strong: #00675e;
-  /* A lighter teal for fills that carry no text (tiles, bars, dots). */
-  --color-accent-fill: #009684;
+  /* === Brand maroon (state and links) === */
+  --color-accent: #97123f;
+  --color-accent-strong: #7a0d32;
+  /* A brighter maroon for fills that carry no text (tiles, bars, dots). */
+  --color-accent-fill: #b5174d;
+
+  /* === The kit: maroon for the mark and the open page, yellow for the ball === */
+  --color-club: #97123f;
+  --color-ball: #f5c518;
 
   /* === Semantic === */
   --color-success: #15803d;
@@ -81,11 +85,11 @@
 
   /* === On-colour text === */
   --color-on-primary: #ffffff; /* text on accent fills */
-  --color-on-ink: #f9fcfc; /* text on ink (primary) buttons */
+  --color-on-ink: #f7f8fe; /* text on ink (primary) buttons */
 
   /* === Toggle switch === */
   --color-toggle-track-on: var(--color-accent);
-  --color-toggle-track-off: #c9d1d2;
+  --color-toggle-track-off: #c6cde1;
   --color-toggle-knob-on: #ffffff;
 
   /* === Back-compat aliases (leaf components still use these names) === */
@@ -93,20 +97,21 @@
   --color-text: var(--color-ink);
   --color-background-ui: var(--color-accent);
   --color-logo-primary: var(--color-accent);
-  --color-logo-stroke: #1e2b2f;
+  --color-logo-stroke: #131b41;
   --color-text-stroke: #ffffff;
-  --color-mid-gray: #7f8a8d;
+  --color-mid-gray: #7a83a6;
 
   /* === Type families === */
   --font-sans:
-    "Inter Variable", -apple-system, BlinkMacSystemFont,
+    "Barlow", "Inter Variable", -apple-system, BlinkMacSystemFont,
     "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
   --font-brand:
-    "Inter Variable", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui,
-    sans-serif;
+    "Big Shoulders Display", "Inter Variable", -apple-system,
+    BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
   /* Banner headlines only. */
   --font-hero:
-    "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+    "Big Shoulders Display", "Instrument Serif", "Iowan Old Style",
+    "Palatino Linotype", Georgia, serif;
 }
 
 :root[data-theme="light"] {
@@ -156,18 +161,19 @@
 /* Headings. Inter at a heavier weight with slightly tightened tracking, so a
  * title reads as the same voice as the label under it, only louder. */
 .font-display {
-  font-family: var(--font-sans);
-  font-weight: 620;
-  letter-spacing: -0.021em;
-  line-height: 1.15;
+  font-family: "Big Shoulders Display", var(--font-sans);
+  font-size-adjust: none;
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 1.12;
   text-wrap: balance;
 }
 
 /* Brand wordmark. */
 .font-brand {
   font-family: var(--font-brand);
-  font-weight: 600;
-  letter-spacing: -0.02em;
+  font-weight: 800;
+  letter-spacing: 0;
   font-optical-sizing: auto;
 }
 
@@ -184,44 +190,44 @@
  * muted on a card 6.0:1, accent on a card 9.0:1. */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --color-canvas: #121a1c;
-  --color-canvas-soft: #0c1315;
-  --color-surface: #1a2326;
-  --color-surface-strong: #263134;
+  --color-canvas: #0d1433;
+  --color-canvas-soft: #080c22;
+  --color-surface: #161f4b;
+  --color-surface-strong: #243068;
   /* Lighter than a card, so a hovered row lifts instead of sinking. */
-  --color-surface-muted: #1e282b;
+  --color-surface-muted: #1c2657;
 
-  --color-ink: #e4ebeb;
-  --color-ink-soft: #d6dedf;
-  --color-body: #bfcacb;
-  --color-muted: #94a1a4;
-  --color-muted-soft: #5f6c6e;
+  --color-ink: #eef0fa;
+  --color-ink-soft: #dde1f2;
+  --color-body: #c5cbe6;
+  --color-muted: #a4acd0;
+  --color-muted-soft: #6d76a3;
 
-  --color-hairline: #273133;
-  --color-hairline-strong: #354144;
+  --color-hairline: #26316a;
+  --color-hairline-strong: #38447f;
 
-  --color-accent: #5cd6be;
-  --color-accent-strong: #90e8d4;
-  --color-accent-fill: #1ea28f;
+  --color-accent: #f5c518;
+  --color-accent-strong: #ffdc5e;
+  --color-accent-fill: #b5174d;
 
   --color-success: #4ade80;
   --color-error: #f06a5f;
   --color-warning: #f5a14a;
 
-  --color-on-primary: #04241f;
-  --color-on-ink: #121a1c;
+  --color-on-primary: #0d1433;
+  --color-on-ink: #0d1433;
 
-  /* The deeper teal, not the mint: a white knob on mint disappeared. */
+  /* Maroon, not the yellow: a white knob on yellow would disappear. */
   --color-toggle-track-on: var(--color-accent-fill);
-  --color-toggle-track-off: #414d50;
+  --color-toggle-track-off: #46518a;
   --color-toggle-knob-on: #ffffff;
 
   --color-background: var(--color-canvas);
   --color-text: var(--color-ink);
   --color-background-ui: var(--color-accent);
   --color-logo-primary: var(--color-accent);
-  --color-logo-stroke: #d6dedf;
-  --color-mid-gray: #94a1a4;
+  --color-logo-stroke: #dde1f2;
+  --color-mid-gray: #a4acd0;
 
   /* Light-on-dark reads heavier, so every weight eases off a notch (Inter is
    * variable, so these are real weights, not synthesized). */
@@ -233,7 +239,7 @@
   background-color: var(--color-canvas);
 }
 :root[data-theme="dark"] .font-display {
-  font-weight: 580;
+  font-weight: 700;
 }
 
 /* Pre-JS fallback: honour the OS preference only until data-theme is set (it is
@@ -241,23 +247,23 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     color-scheme: dark;
-    --color-canvas: #121a1c;
-    --color-canvas-soft: #0c1315;
-    --color-surface: #1a2326;
-    --color-surface-strong: #263134;
-    --color-surface-muted: #1e282b;
-    --color-ink: #e4ebeb;
-    --color-ink-soft: #d6dedf;
-    --color-body: #bfcacb;
-    --color-muted: #94a1a4;
-    --color-muted-soft: #5f6c6e;
-    --color-hairline: #273133;
-    --color-hairline-strong: #354144;
-    --color-accent: #5cd6be;
-    --color-accent-strong: #90e8d4;
-    --color-accent-fill: #1ea28f;
-    --color-on-primary: #04241f;
-    --color-on-ink: #121a1c;
+    --color-canvas: #0d1433;
+    --color-canvas-soft: #080c22;
+    --color-surface: #161f4b;
+    --color-surface-strong: #243068;
+    --color-surface-muted: #1c2657;
+    --color-ink: #eef0fa;
+    --color-ink-soft: #dde1f2;
+    --color-body: #c5cbe6;
+    --color-muted: #a4acd0;
+    --color-muted-soft: #6d76a3;
+    --color-hairline: #26316a;
+    --color-hairline-strong: #38447f;
+    --color-accent: #f5c518;
+    --color-accent-strong: #ffdc5e;
+    --color-accent-fill: #b5174d;
+    --color-on-primary: #0d1433;
+    --color-on-ink: #0d1433;
     --color-background: var(--color-canvas);
     --color-text: var(--color-ink);
   }
@@ -310,7 +316,7 @@
   /* Cards carry their edge with a hairline; the shadow only lifts them a hair
    * off the pane. */
   .elev-card {
-    box-shadow: 0 1px 2px rgba(13, 24, 28, 0.035);
+    box-shadow: 0 1px 2px rgba(13, 20, 51, 0.035);
   }
 
   .elev-hover {
@@ -321,19 +327,19 @@
   }
   .elev-hover:hover {
     box-shadow:
-      0 1px 2px rgba(13, 24, 28, 0.04),
-      0 8px 24px -14px rgba(13, 24, 28, 0.18);
+      0 1px 2px rgba(13, 20, 51, 0.04),
+      0 8px 24px -14px rgba(13, 20, 51, 0.18);
   }
 
   .elev-chip {
     box-shadow:
-      0 1px 2px rgba(13, 24, 28, 0.06),
+      0 1px 2px rgba(13, 20, 51, 0.06),
       inset 0 1px 0 rgba(255, 255, 255, 0.9);
   }
 
   /* The content pane, lifted off the chrome toward the sidebar. */
   .elev-pane {
-    box-shadow: -1px 0 0 rgba(13, 24, 28, 0.02);
+    box-shadow: -1px 0 0 rgba(13, 20, 51, 0.02);
   }
 
   /* Floating menus overlay real content, so they are opaque. */
@@ -344,8 +350,8 @@
   /* Popover / menu shadow, shared by every floating surface. */
   .elev-float {
     box-shadow:
-      0 18px 44px -16px rgba(13, 24, 28, 0.3),
-      0 2px 6px rgba(13, 24, 28, 0.06);
+      0 18px 44px -16px rgba(13, 20, 51, 0.3),
+      0 2px 6px rgba(13, 20, 51, 0.06);
   }
 }
 
@@ -394,35 +400,19 @@
     inset 0 0 0 1px rgba(255, 255, 255, 0.07),
     0 1px 2px rgba(0, 0, 0, 0.4);
 }
-/* Film grain, so the dark reads as a material rather than a flat fill. */
-:root[data-theme="dark"] .hero-stage::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: 0.1;
-  mix-blend-mode: soft-light;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+/* Mown stripes, like a pitch under floodlights. */
+.hero-stage {
+  background-image: repeating-linear-gradient(
+    90deg,
+    transparent 0 5.5rem,
+    rgba(255, 255, 255, 0.045) 5.5rem 11rem
+  );
 }
-
-/* The light stage: a pale, faintly teal surface between the pane and a card,
- * edged by a hairline, with the art drawn as ink on it. It was near-black in
- * both themes until it proved to be the most distracting thing in the light
- * window. Every hero token is redefined here, so the utilities and controls
- * on the stage (`text-hero-muted`, a shortcut being recorded, the switch's
- * `onHero` tone) follow without a light variant of their own. Scoped to the
- * stage rather than :root because the onboarding tour draws hero keys on a
- * faux desktop that stays dark. `--color-hero-surface` must match
- * `STAGE_LIGHT` in scripts/hero-art.py. */
-:root:not([data-theme="dark"]) .hero-stage {
-  --color-hero-surface: #e7eeec;
-  --color-hero-ink: var(--color-ink);
-  --color-hero-muted: #57625f; /* 5.4:1 on the stage */
-  --color-hero-border: rgba(13, 24, 28, 0.14);
-  --color-hero-control: #ffffff;
-  --color-hero-hover: rgba(13, 24, 28, 0.05);
-  box-shadow: inset 0 0 0 1px rgba(13, 24, 28, 0.06);
+/* The art is drawn on near-black; `screen` drops that ground out and the hue
+ * turn takes its teal to the pitch's own blue. */
+.hero-art {
+  mix-blend-mode: screen;
+  filter: hue-rotate(50deg) saturate(0.8);
 }
 
 /* Narrow pages: the art fills the stage behind the text, faded well down. */
@@ -515,17 +505,18 @@
  * is the real italic. */
 .hero-title {
   font-family: var(--font-hero);
-  font-weight: 400;
-  font-size: 2.375rem;
-  line-height: 1.04;
-  letter-spacing: -0.012em;
+  font-weight: 800;
+  font-size: 2.5rem;
+  line-height: 1;
+  letter-spacing: 0;
   color: var(--color-hero-ink);
   text-wrap: balance;
   font-synthesis: none;
 }
 .hero-title em {
-  font-style: italic;
-  letter-spacing: -0.02em;
+  font-style: normal;
+  color: #f5c518;
+  letter-spacing: 0;
 }
 /* Instrument Serif covers Latin only. Other scripts would fall back to
  * whatever serif the system has, which rarely matches, so they get the UI
@@ -679,8 +670,8 @@
   color: var(--color-hero-ink);
 }
 .rec-side[data-active="true"] .rec-side-light {
-  background: #5cd6be;
-  box-shadow: 0 0 0 3px rgba(92, 214, 190, 0.22);
+  background: #f5c518;
+  box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.25);
 }
 .rec-side[data-captured="false"] {
   color: #f5c46b;
@@ -730,75 +721,6 @@
   background: rgba(255, 255, 255, 0.16);
 }
 
-/* ---------- The same controls on the light stage ----------
- * The tokens carry most of it; these are the surfaces that were drawn in
- * white-on-dark glass directly. The primary action becomes the app's own:
- * ink-filled, like every other primary button on a light page. */
-:root:not([data-theme="dark"]) .hero-stage {
-  & .hero-button {
-    background: var(--color-ink);
-    color: var(--color-on-ink);
-    box-shadow: 0 1px 2px rgba(13, 24, 28, 0.12);
-  }
-  & .hero-button:hover:not(:disabled) {
-    background: var(--color-ink-soft);
-  }
-  & .hero-glass {
-    background: rgba(255, 255, 255, 0.72);
-    border-color: rgba(13, 24, 28, 0.12);
-  }
-  & .hero-glass:hover:not(:disabled) {
-    background: #ffffff;
-    border-color: rgba(13, 24, 28, 0.2);
-  }
-  & .hero-corner {
-    background: rgba(255, 255, 255, 0.72);
-    border-color: rgba(13, 24, 28, 0.1);
-  }
-  & .hero-corner:hover {
-    background: #ffffff;
-  }
-  & .hero-corner[aria-pressed="true"] {
-    color: #8a4b00;
-    background: #fff1dc;
-    border-color: #f0cf9c;
-  }
-  & .hero-corner.hero-corner-plain[aria-pressed="true"],
-  & .hero-corner.hero-corner-plain[aria-pressed="true"]:hover {
-    color: var(--color-ink);
-    background: #ffffff;
-    border-color: rgba(13, 24, 28, 0.18);
-  }
-  & .rec-dot[data-paused="true"] {
-    box-shadow: 0 0 0 4px rgba(13, 24, 28, 0.06);
-  }
-  & .rec-side {
-    border-color: rgba(13, 24, 28, 0.1);
-    background: rgba(255, 255, 255, 0.6);
-  }
-  & .rec-side-light {
-    background: rgba(13, 24, 28, 0.2);
-  }
-  & .rec-side[data-active="true"] .rec-side-light {
-    background: var(--color-accent-fill);
-    box-shadow: 0 0 0 3px rgba(0, 150, 132, 0.18);
-  }
-  & .rec-side[data-captured="false"] {
-    color: var(--color-warning);
-    border-color: rgba(180, 83, 9, 0.3);
-    text-decoration-color: rgba(180, 83, 9, 0.55);
-  }
-  & .rec-side[data-captured="false"] .rec-side-light {
-    background: #d97706;
-  }
-  /* Paused fades the art toward the stage. Darkening it, as the dark stage
-   * does, or desaturating it would also shift the image's own background
-   * off the stage colour and show its edge as a faint rectangle. */
-  &[data-paused="true"] .hero-art {
-    filter: opacity(0.4);
-  }
-}
-
 /* Tips fold away: rows animate from their height to zero, content keeps its
  * size (so nothing rewraps mid-fold) and fades a little ahead of the fold. */
 .hero-fold {
@@ -823,15 +745,15 @@
  * Keycaps
  * ==========================================================================*/
 .keycap {
-  background: linear-gradient(180deg, #ffffff 0%, #f1f5f5 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #eef1fa 100%);
   border: 1px solid var(--color-hairline-strong);
   box-shadow:
-    inset 0 -1.5px 0 rgba(13, 24, 28, 0.09),
-    0 1px 1.5px rgba(13, 24, 28, 0.05);
+    inset 0 -1.5px 0 rgba(13, 20, 51, 0.09),
+    0 1px 1.5px rgba(13, 20, 51, 0.05);
 }
 :root[data-theme="dark"] .keycap {
-  background: linear-gradient(180deg, #2c373a 0%, #222c2f 100%);
-  border-color: #3a474a;
+  background: linear-gradient(180deg, #2a3675 0%, #202a60 100%);
+  border-color: #3f4c8c;
   box-shadow:
     inset 0 -1.5px 0 rgba(0, 0, 0, 0.45),
     inset 0 1px 0 rgba(255, 255, 255, 0.06);
@@ -851,16 +773,6 @@
     0 8px 18px -12px rgba(0, 0, 0, 0.9);
   -webkit-backdrop-filter: blur(10px);
   backdrop-filter: blur(10px);
-}
-/* On the light stage the keys are the app's ordinary keycaps. */
-:root:not([data-theme="dark"]) .hero-stage .keycap-hero {
-  background: linear-gradient(180deg, #ffffff 0%, #f1f5f5 100%);
-  border-color: var(--color-hairline-strong);
-  box-shadow:
-    inset 0 -1.5px 0 rgba(13, 24, 28, 0.09),
-    0 1px 1.5px rgba(13, 24, 28, 0.05);
-  -webkit-backdrop-filter: none;
-  backdrop-filter: none;
 }
 
 /* ============================================================================
@@ -1107,11 +1019,11 @@
 .segmented-pill {
   background-color: var(--color-surface);
   box-shadow:
-    0 1px 2px rgba(13, 24, 28, 0.12),
-    0 0 0 0.5px rgba(13, 24, 28, 0.05);
+    0 1px 2px rgba(13, 20, 51, 0.12),
+    0 0 0 0.5px rgba(13, 20, 51, 0.05);
 }
 :root[data-theme="dark"] .segmented-pill {
-  background-color: #334044;
+  background-color: #35427f;
   box-shadow:
     inset 0 1px 0 rgba(255, 255, 255, 0.05),
     0 1px 2px rgba(0, 0, 0, 0.45);

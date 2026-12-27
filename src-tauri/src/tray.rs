@@ -385,25 +385,6 @@ pub fn update_tray_menu(app: &AppHandle, state: &TrayIconState, locale: Option<&
         None::<&str>,
     )
     .expect("failed to create open assistant item");
-    let check_updates_i = MenuItem::with_id(
-        app,
-        "check_updates",
-        &strings.check_updates,
-        // A manual check is always allowed. The setting only controls whether
-        // the app looks on its own; greying this out left anyone who had
-        // turned background checks off with no way to ask at all.
-        true,
-        None::<&str>,
-    )
-    .expect("failed to create check updates item");
-    let send_feedback_i = MenuItem::with_id(
-        app,
-        "send_feedback",
-        &strings.send_feedback,
-        true,
-        None::<&str>,
-    )
-    .expect("failed to create send feedback item");
     let copy_last_transcript_i = MenuItem::with_id(
         app,
         "copy_last_transcript",
@@ -482,8 +463,6 @@ pub fn update_tray_menu(app: &AppHandle, state: &TrayIconState, locale: Option<&
                     &separator(),
                     &open_assistant_i,
                     &home_i,
-                    &check_updates_i,
-                    &send_feedback_i,
                     &separator(),
                     &quit_i,
                 ],
@@ -502,8 +481,6 @@ pub fn update_tray_menu(app: &AppHandle, state: &TrayIconState, locale: Option<&
                 &separator(),
                 &open_assistant_i,
                 &home_i,
-                &check_updates_i,
-                &send_feedback_i,
                 &separator(),
                 &quit_i,
             ],

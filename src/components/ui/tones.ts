@@ -44,7 +44,7 @@ export const TONE_TILE: Record<SettingTone, string> = {
  *  style). For hero moments — onboarding cards, nav cards — where the UI
  *  should feel alive; quiet settings rows keep the soft TONE_TILE wash. */
 export const TONE_TILE_VIVID: Record<SettingTone, string> = {
-  teal: "bg-gradient-to-br from-teal-400 to-teal-600 text-white shadow-sm",
+  teal: "bg-gradient-to-br from-[#b5174d] to-[#7a0d32] text-white shadow-sm",
   rose: "bg-gradient-to-br from-rose-400 to-rose-600 text-white shadow-sm",
   violet:
     "bg-gradient-to-br from-violet-400 to-violet-600 text-white shadow-sm",
@@ -57,7 +57,7 @@ export const TONE_TILE_VIVID: Record<SettingTone, string> = {
 };
 /** Tinted value pill (e.g. a shortcut chip) that echoes the row's tone. */
 export const TONE_PILL: Record<SettingTone, string> = {
-  teal: "bg-teal-500/10 text-teal-700 dark:text-teal-300 border-teal-500/30",
+  teal: "bg-accent/10 text-accent border-accent/30",
   rose: "bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/30",
   violet:
     "bg-violet-500/10 text-violet-700 dark:text-violet-300 border-violet-500/30",

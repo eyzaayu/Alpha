@@ -15,7 +15,7 @@ import type { SettingTone } from "@/components/ui/tones";
  * which speaker gets which colour.
  */
 export const TONE_HEX: Record<SettingTone, string> = {
-  teal: "#5eead4",
+  teal: "#f5c518",
   rose: "#fda4af",
   violet: "#c4b5fd",
   amber: "#fcd34d",

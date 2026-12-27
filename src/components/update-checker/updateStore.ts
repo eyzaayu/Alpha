@@ -70,8 +70,7 @@ interface UpdateState {
   restart: () => Promise<void>;
 }
 
-const DEFAULT_RELEASE_PAGE =
-  "https://github.com/AbhishekBarali/SpeakoFlow/releases/latest";
+const DEFAULT_RELEASE_PAGE = "https://github.com/eyzaayu/Alpha/releases/latest";
 
 /** The plugin's handle for the found update. Not serialisable, so not in state. */
 let pending: Update | null = null;

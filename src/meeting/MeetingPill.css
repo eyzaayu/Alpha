@@ -24,8 +24,8 @@
  */
 
 :root {
-  --mp-surface: rgba(19, 22, 23, 0.97);
-  --mp-surface-hover: rgba(25, 29, 30, 0.98);
+  --mp-surface: rgba(13, 19, 48, 0.97);
+  --mp-surface-hover: rgba(20, 28, 66, 0.98);
   --mp-raise: rgba(255, 255, 255, 0.06);
   --mp-raise-strong: rgba(255, 255, 255, 0.11);
   --mp-inset: rgba(0, 0, 0, 0.28);
@@ -39,7 +39,7 @@
     inset 0 1px 0 rgba(255, 255, 255, 0.06),
     inset 0 0 0 0.5px rgba(0, 0, 0, 0.5);
   --mp-live: #ff5a52;
-  --mp-accent: #5cd6be;
+  --mp-accent: #f5c518;
   --mp-warn: #f5c46b;
   --mp-error: #fda4af;
   --mp-ease-out: cubic-bezier(0.22, 0.61, 0.36, 1);
@@ -633,7 +633,7 @@
 
 .pill-side[data-active="true"] .pill-side-light {
   background: var(--mp-accent);
-  box-shadow: 0 0 0 3px rgba(92, 214, 190, 0.2);
+  box-shadow: 0 0 0 3px rgba(245, 197, 24, 0.22);
 }
 
 /* Not being recorded at all — different from quiet, and it must look it. */

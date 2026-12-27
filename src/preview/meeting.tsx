@@ -16,6 +16,10 @@ import React, { useEffect, useState } from "react";
 import ReactDOM from "react-dom/client";
 import { emit } from "@tauri-apps/api/event";
 import "@fontsource-variable/inter";
+import "@fontsource/barlow/400.css";
+import "@fontsource/barlow/500.css";
+import "@fontsource/barlow/600.css";
+import "@fontsource/barlow/700.css";
 import "../i18n";
 import MeetingPill from "@/meeting/MeetingPill";
 

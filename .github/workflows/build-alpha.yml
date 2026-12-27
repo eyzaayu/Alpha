@@ -11,7 +11,7 @@ on:
       - "**/*.md"
 
 concurrency:
-  group: build-alpha-${{ github.ref }}
+  group: build-alpha-${{ github.sha }}
   cancel-in-progress: true
 
 jobs:

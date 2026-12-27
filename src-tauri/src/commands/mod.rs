@@ -82,6 +82,19 @@ pub fn commit_recording(app: AppHandle) {
     }
 }
 
+/// Start a conversation with Alpha, or end the one going on: the button on Home,
+/// doing exactly what the shortcut does. Async because the panel's window may be
+/// created here, which on Windows must not happen inside a synchronous command.
+#[tauri::command]
+#[specta::specta]
+pub async fn toggle_assistant_call(app: AppHandle) -> Result<(), String> {
+    let action = crate::actions::ACTION_MAP
+        .get("assistant_call")
+        .ok_or_else(|| "The conversation shortcut is not available".to_string())?;
+    action.start(&app, "assistant_call", "in-app");
+    Ok(())
+}
+
 /// Start/stop a plain dictation recording programmatically, for in-app
 /// "dictate into this field" mic buttons (e.g. the Create-with-AI persona
 /// description box). Hands-free toggle like the assistant pill mic: the first

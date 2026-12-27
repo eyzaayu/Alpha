@@ -35,10 +35,10 @@
     "downloading": "Downloading… {{progress}}%",
     "downloadingUnknown": "Downloading…",
     "installing": "Installing…",
-    "reopening": "SpeakoFlow is closing to install the update and will reopen in a few seconds.",
+    "reopening": "Alpha is closing to install the update and will reopen in a few seconds.",
     "updatedTo": "Updated to version {{version}}",
     "restart": "Restart now",
-    "readyToRestart": "The update is installed. Restart SpeakoFlow to start using it.",
+    "readyToRestart": "The update is installed. Restart Alpha to start using it.",
     "installFailed": "The update didn't install. You can try again, or download the installer and run it yourself.",
     "downloadFailed": "The download didn't finish. Check your connection and try again.",
     "downloadInstaller": "Download installer",
@@ -49,13 +49,13 @@
     "showInFolder": "Show in folder",
     "viewRelease": "View on GitHub",
     "hint": {
-      "windows": "SpeakoFlow closes, installs the update, and opens again. Nothing else to click.",
-      "macos": "SpeakoFlow restarts on the new version. macOS may ask you to allow Microphone and Accessibility again afterwards.",
-      "linux": "SpeakoFlow restarts on the new version. A .deb install asks for your password first."
+      "windows": "Alpha closes, installs the update, and opens again. Nothing else to click.",
+      "macos": "Alpha restarts on the new version. macOS may ask you to allow Microphone and Accessibility again afterwards.",
+      "linux": "Alpha restarts on the new version. A .deb install asks for your password first."
     },
     "modes": {
       "portable": "This is the portable build, which can't replace itself. Download the new version and copy your Data folder into it.",
-      "packageManager": "Your package manager installed SpeakoFlow, so update it there, for example with yay -Syu speakoflow-bin.",
+      "packageManager": "Your package manager installed Alpha, so update it there, for example with yay -Syu speakoflow-bin.",
       "download": "This copy can't update itself in place. Download the installer and run it to get the new version."
     },
     "pill": {
@@ -70,7 +70,7 @@
   "feedback": {
     "button": "Send feedback",
     "title": "Send feedback",
-    "description": "I read every message myself, so say it however it comes out. Thanks for helping make SpeakoFlow better.",
+    "description": "I read every message myself, so say it however it comes out. Thanks for helping make Alpha better.",
     "kind": {
       "label": "Kind of feedback",
       "bug": "Bug",
@@ -79,7 +79,7 @@
     },
     "placeholder": {
       "bug": "What happened, and what did you expect instead?",
-      "idea": "What would make SpeakoFlow better for you?",
+      "idea": "What would make Alpha better for you?",
       "question": "What would you like to know?"
     },
     "messageLabel": "Message",
@@ -159,10 +159,10 @@
       "retry": "Try again"
     },
     "tour": {
-      "features": "What SpeakoFlow does",
+      "features": "What Alpha does",
       "count": "{{current}} of {{total}}",
       "next": "Next",
-      "finish": "Open SpeakoFlow",
+      "finish": "Open Alpha",
       "tabs": {
         "dictate": "Dictation",
         "ask": "Assistant",
@@ -240,7 +240,7 @@
       "ready": "You're ready"
     },
     "speechToText": {
-      "title": "How should SpeakoFlow hear you?",
+      "title": "How should Alpha hear you?",
       "subtitle": "This turns your voice into text, right on your machine. Pick one, switch anytime.",
       "cards": {
         "fast": {
@@ -305,7 +305,7 @@
       "downloadingVoice": "Your voice model is landing. {{percentage}}% there.",
       "downloadingGeneric": "Still downloading. {{percentage}}% there.",
       "signOff": "That's it. Go say something.",
-      "openApp": "Open SpeakoFlow"
+      "openApp": "Open Alpha"
     },
     "errors": {
       "selectModel": "Couldn't select that model. Please try again.",
@@ -437,7 +437,7 @@
     },
     "permissions": {
       "title": "Permissions required",
-      "description": "SpeakoFlow needs a couple of permissions to work properly.",
+      "description": "Alpha needs a couple of permissions to work properly.",
       "microphone": {
         "title": "Microphone access",
         "description": "Required to hear your voice for transcription."
@@ -447,7 +447,7 @@
         "description": "Required to type transcribed text into your applications.",
         "stuckHint": "Already switched on in System Settings? After an update, macOS can keep a permission that no longer matches this version.",
         "reset": "Reset permission",
-        "resetDone": "Now switch SpeakoFlow on again in System Settings."
+        "resetDone": "Now switch Alpha on again in System Settings."
       },
       "grant": "Grant permission",
       "granted": "Granted",
@@ -456,7 +456,7 @@
       "errors": {
         "checkFailed": "Couldn't check permissions. Please try again.",
         "requestFailed": "Couldn't request permission. Please try again.",
-        "resetFailed": "Couldn't reset the permission. Remove SpeakoFlow from the Accessibility list and add it again."
+        "resetFailed": "Couldn't reset the permission. Remove Alpha from the Accessibility list and add it again."
       }
     },
     "frame": {
@@ -684,7 +684,7 @@
       },
       "handsFree": {
         "unavailableKeys": "Works when Dictate is modifier keys alone, like Ctrl + Win. With {{keys}}, turn off Hold to talk instead: every dictation then keeps going until you press the keys again.",
-        "unavailableEngine": "Needs the SpeakoFlow Keys keyboard engine ({{where}}). Or turn off Hold to talk: every dictation then keeps going until you press the keys again.",
+        "unavailableEngine": "Needs the Alpha Keys keyboard engine ({{where}}). Or turn off Hold to talk: every dictation then keeps going until you press the keys again.",
         "taken": "{{name}} already uses {{keys}}, so this key does nothing until one of them changes.",
         "needsKey": "Pick one key, like Space or Enter. A modifier on its own can't be the hands-free key.",
         "pressKey": "Press a key…",
@@ -741,9 +741,9 @@
       "clearSearch": "Clear search",
       "noSearchResults": "No models named “{{query}}”.",
       "olderHint": "Older format. {{model}} ({{size}}) is the newer version of this model.",
-      "retiredHint": "Uses an older engine SpeakoFlow no longer includes. Get {{model}} ({{size}}) instead.",
+      "retiredHint": "Uses an older engine Alpha no longer includes. Get {{model}} ({{size}}) instead.",
       "retired": {
-        "notice": "These models used an older engine that SpeakoFlow no longer includes.",
+        "notice": "These models used an older engine that Alpha no longer includes.",
         "newVersion": "New version: {{model}} · {{size}}",
         "getNewVersion": "Get new version",
         "useNewVersion": "Use new version",
@@ -802,7 +802,7 @@
         "rescanning": "Rescanning…",
         "rescanDone_one": "{{count}} local model found.",
         "rescanDone_other": "{{count}} local models found.",
-        "footnote": "Linked folders are rescanned when SpeakoFlow starts, so models you add to them later show up on their own. Unlinking a folder or removing a model only removes it from this list — your files stay where they are.",
+        "footnote": "Linked folders are rescanned when Alpha starts, so models you add to them later show up on their own. Unlinking a folder or removing a model only removes it from this list — your files stay where they are.",
         "removeTitle": "Remove from list?",
         "removeConfirm": "Remove \"{{modelName}}\" from your model list?\n\nThe file itself stays where it is:\n{{path}}",
         "missingBadge": "File missing",
@@ -892,7 +892,7 @@
         "label": "Mouse buttons as shortcuts",
         "description": "Use your mouse's middle, Back or Forward button as a shortcut: click a shortcut's keys, then press the button. While it is a shortcut, the button does nothing else.",
         "linux": "On Linux only the middle button works.",
-        "needsEngine": "Needs the SpeakoFlow Keys keyboard implementation."
+        "needsEngine": "Needs the Alpha Keys keyboard implementation."
       },
       "longFormChunking": {
         "title": "Split long recordings",
@@ -910,11 +910,11 @@
       },
       "autostart": {
         "label": "Launch on startup",
-        "description": "Open SpeakoFlow automatically when you sign in."
+        "description": "Open Alpha automatically when you sign in."
       },
       "showTrayIcon": {
         "label": "Show tray icon",
-        "description": "Keep SpeakoFlow in your system tray."
+        "description": "Keep Alpha in your system tray."
       },
       "trayIconColor": {
         "label": "Color tray icon",
@@ -922,7 +922,7 @@
       },
       "closeBehavior": {
         "label": "Quit when I close the window",
-        "description": "When off, closing the window keeps SpeakoFlow running in the tray so your hotkeys still work. When on, closing the window quits the app completely."
+        "description": "When off, closing the window keeps Alpha running in the tray so your hotkeys still work. When on, closing the window quits the app completely."
       },
       "overlayStyle": {
         "title": "Overlay",
@@ -1016,8 +1016,8 @@
       },
       "customWords": {
         "title": "Custom words",
-        "description": "Names, products, and phrases SpeakoFlow should spell your way.",
-        "info": "Example: add “Kokoro” if SpeakoFlow writes “Coco row.”",
+        "description": "Names, products, and phrases Alpha should spell your way.",
+        "info": "Example: add “Kokoro” if Alpha writes “Coco row.”",
         "placeholder": "Add a name, term, or short phrase",
         "add": "Add",
         "empty": "No custom words yet.",
@@ -1026,7 +1026,7 @@
       },
       "autoLearn": {
         "label": "Learn words I correct",
-        "description": "Remembers your spelling when you fix a word SpeakoFlow got wrong.",
+        "description": "Remembers your spelling when you fix a word Alpha got wrong.",
         "info": "It reads only the field it just typed into, for about a minute. Nothing is uploaded, and every word it learns is listed here.",
         "unsupported": "Learning from corrections is only available on Windows so far. You can still add words by hand above.",
         "learnedTitle": "Learned from your corrections",
@@ -1040,7 +1040,7 @@
         "title": "Text replacements",
         "description": "Replace a phrase in your transcript with text you use often. Example: “my email” becomes “alex@example.com”.",
         "rulesTitle": "Replacement rules",
-        "rulesHint": "Choose what SpeakoFlow hears and what it should insert.",
+        "rulesHint": "Choose what Alpha hears and what it should insert.",
         "empty": "Create a rule for a phrase you say often.",
         "addFirst": "Create first rule",
         "addRule": "Add replacement",
@@ -1418,7 +1418,7 @@
       },
       "updateChecks": {
         "label": "Check for updates automatically",
-        "description": "Looks for a new version when SpeakoFlow starts and every 12 hours. You can always check by hand."
+        "description": "Looks for a new version when Alpha starts and every 12 hours. You can always check by hand."
       },
       "soundTheme": {
         "label": "Sound theme",
@@ -1476,7 +1476,7 @@
       "smartSpacing": {
         "label": "Smart spacing",
         "description": "Fit each dictation to the text already in the field, so you can stop and continue without words running together.",
-        "info": "Before pasting, SpeakoFlow looks at the few characters around the cursor and adds a space only where one is needed. Where an app hides its text, it uses its own last dictation instead. Nothing is stored or sent anywhere. On macOS this uses the Accessibility permission SpeakoFlow already has. On Linux, Chrome, Electron and Qt apps share their text only when the desktop accessibility setting is on."
+        "info": "Before pasting, Alpha looks at the few characters around the cursor and adds a space only where one is needed. Where an app hides its text, it uses its own last dictation instead. Nothing is stored or sent anywhere. On macOS this uses the Accessibility permission Alpha already has. On Linux, Chrome, Electron and Qt apps share their text only when the desktop accessibility setting is on."
       },
       "smartSpacingFixCase": {
         "label": "Fix capital letters",
@@ -1484,7 +1484,7 @@
       },
       "smartSpacingJoin": {
         "label": "Join sentences you paused in",
-        "description": "Remove the period SpeakoFlow added when you stopped mid-sentence, as in \"I went to the.\""
+        "description": "Remove the period Alpha added when you stopped mid-sentence, as in \"I went to the.\""
       },
       "keyboardImplementation": {
         "title": "Keyboard implementation",
@@ -1521,7 +1521,7 @@
       },
       "appDataDirectory": {
         "title": "App data folder",
-        "description": "Where SpeakoFlow keeps your models, history, and settings."
+        "description": "Where Alpha keeps your models, history, and settings."
       },
       "sourceCode": {
         "title": "Source code",
@@ -1530,12 +1530,12 @@
       },
       "license": {
         "title": "License",
-        "description": "SpeakoFlow is open source under the MIT License, building on Handy (also MIT) by CJ Pais.",
+        "description": "Alpha is open source under the MIT License. It is built on SpeakoFlow by Abhishek Barali, which builds on Handy by CJ Pais (both also MIT).",
         "button": "View license"
       },
       "supportDevelopment": {
         "title": "Support development",
-        "description": "Help us keep building SpeakoFlow",
+        "description": "Help us keep building Alpha",
         "button": "Donate"
       }
     },
@@ -1543,7 +1543,7 @@
       "enable": {
         "title": "Assistant",
         "label": "Enable the assistant",
-        "description": "Turn this off to make SpeakoFlow dictation-only. The floating panel is closed and never loaded, its hotkeys are freed, and the memory it uses is returned. Generate with Flow and AI cleanup keep working."
+        "description": "Turn this off to make Alpha dictation-only. The floating panel is closed and never loaded, its hotkeys are freed, and the memory it uses is returned. Generate with Flow and AI cleanup keep working."
       },
       "shortcuts": {
         "title": "Shortcuts"
@@ -1582,7 +1582,7 @@
         "deleteModelFailed": "Could not delete the model.",
         "finderSectionTitle": "More on-device models",
         "finderTitle": "Browse Hugging Face",
-        "finderDescription": "Search thousands of GGUF models and download one directly to SpeakoFlow.",
+        "finderDescription": "Search thousands of GGUF models and download one directly to Alpha.",
         "finderAction": "Find a model",
         "huggingFaceTitle": "Your models",
         "catalogEmpty": "No recommended local models are available right now."
@@ -1705,7 +1705,7 @@
           "label": "Capture timing"
         },
         "screenRecording": {
-          "description": "Screen vision needs macOS Screen Recording permission. Grant it in System Settings, then restart SpeakoFlow for it to take effect.",
+          "description": "Screen vision needs macOS Screen Recording permission. Grant it in System Settings, then restart Alpha for it to take effect.",
           "grant": "Open System Settings"
         }
       },
@@ -1882,7 +1882,7 @@
         "testGpuMoved": "Your graphics card garbled the sample, so it was muted. Kokoro now uses the processor, so test again to hear it.",
         "testGpuForced": "Your graphics card garbled the sample, so it was muted. Set Runs on to Automatic or Processor.",
         "testGpuSuspect": "The sample came out garbled, so it was muted. Test again to check your graphics card.",
-        "testPhrase": "Hi! This is a test of SpeakoFlow's voice output.",
+        "testPhrase": "Halo! Ini tes suara Alpha.",
         "downloadStart": "Downloading Kokoro voice…",
         "downloadProgress": "Downloading Kokoro voice… {{progress}}%",
         "downloadReady": "Kokoro voice ready ✓",
@@ -2079,7 +2079,7 @@
     "list": {
       "title": "Recorded meetings",
       "emptyTitle": "No meetings yet",
-      "emptyHint": "Start recording before a call and SpeakoFlow keeps the transcript, split by who was speaking.",
+      "emptyHint": "Start recording before a call and Alpha keeps the transcript, split by who was speaking.",
       "loadMore": "Load more",
       "speakers_one": "{{count}} speaker",
       "speakers_other": "{{count}} speakers",
@@ -2243,7 +2243,7 @@
   },
   "accessibility": {
     "permissionsRequired": "Accessibility permissions required",
-    "permissionsDescription": "SpeakoFlow needs accessibility permissions to type transcribed text.",
+    "permissionsDescription": "Alpha needs accessibility permissions to type transcribed text.",
     "openSettings": "Open System Settings",
     "dismiss": "Dismiss"
   },
@@ -2272,7 +2272,7 @@
   },
   "appLanguage": {
     "title": "App language",
-    "description": "Change the language of the SpeakoFlow interface"
+    "description": "Change the language of the Alpha interface"
   },
   "overlay": {
     "preparing": "Getting mic ready…",
@@ -2633,11 +2633,14 @@
       "performance": "Performance"
     },
     "about": {
-      "appName": "SpeakoFlow",
+      "appName": "Alpha",
       "version": "Version {{version}}",
       "project": "Project",
       "docs": "Documentation",
-      "openDocs": "Open docs"
+      "openDocs": "Open docs",
+      "origin": "Built on SpeakoFlow",
+      "originDescription": "The open-source app by Abhishek Barali that Alpha started from.",
+      "originButton": "See the original"
     }
   },
   "home": {
@@ -2651,7 +2654,7 @@
     "subtitleTap": "Tap your shortcut in any app, talk, and tap it again. Your words appear where your cursor is.",
     "needsModel": {
       "title": "Pick a speech model to start dictating.",
-      "description": "SpeakoFlow needs a speech-to-text model before it can type what you say.",
+      "description": "Alpha needs a speech-to-text model before it can type what you say.",
       "action": "Choose a model"
     },
     "stats": {
@@ -2727,8 +2730,8 @@
         "open": "Keyboard settings"
       },
       "linux": {
-        "wayland": "On Wayland, your desktop only passes these keys to SpeakoFlow while one of its windows is in front. To use them in any app, add them as shortcuts in your system settings.",
-        "noAccess": "SpeakoFlow Keys can't read the keyboard on this computer, so these shortcuts do nothing yet.",
+        "wayland": "On Wayland, your desktop only passes these keys to Alpha while one of its windows is in front. To use them in any app, add them as shortcuts in your system settings.",
+        "noAccess": "Alpha Keys can't read the keyboard on this computer, so these shortcuts do nothing yet.",
         "setUp": "Set up",
         "where": {
           "gnome": "Open Settings → Keyboard → View and Customize Shortcuts → Custom Shortcuts, add one for each command below, and press the keys you want.",
@@ -2736,7 +2739,7 @@
           "other": "Add a custom shortcut in your desktop's keyboard settings, or a bind line in your compositor's config, for each command below."
         },
         "tapOnly": "A shortcut added this way works like Tap to toggle: press once to start and again to stop.",
-        "access": "Or let SpeakoFlow Keys read the keyboard. Run this in a terminal, then log out and back in:",
+        "access": "Or let Alpha Keys read the keyboard. Run this in a terminal, then log out and back in:",
         "copy": "Copy",
         "copied": "Copied"
       }
@@ -2763,10 +2766,25 @@
       "words_one": "{{formatted}} word",
       "words_other": "{{formatted}} words",
       "today": "Today"
+    },
+    "hero": {
+      "greeting": {
+        "morning": "Good morning.",
+        "midday": "Good afternoon.",
+        "afternoon": "Good afternoon.",
+        "evening": "Good evening."
+      },
+      "ready": "Alpha is ready.",
+      "line": "Call it, talk normally, and hear the answer.",
+      "start": "Start talking",
+      "you": "You talk",
+      "thinks": "Alpha thinks",
+      "answer": "The answer goes in",
+      "board": "Tactics board: you talk, Alpha thinks, the answer goes in the goal"
     }
   },
   "speechUpdate": {
-    "title": "{{model}} used an older engine that SpeakoFlow no longer includes.",
+    "title": "{{model}} used an older engine that Alpha no longer includes.",
     "newVersion": "Its new version is {{model}}.",
     "ready": "{{model}} is downloaded and ready.",
     "noVersion": "Choose another model to keep dictating.",
@@ -2775,12 +2793,12 @@
     "retry": "Try again",
     "chooseAnother": "Choose another model",
     "progressLabel": "Downloading the new version",
-    "dialogTitle": "SpeakoFlow has a new speech engine",
+    "dialogTitle": "Alpha has a new speech engine",
     "dialogBody": "It's faster and more stable, so you'll run into fewer problems. {{model}} ran on the old engine and needs its new version to keep working.",
     "later": "Later"
   },
   "modelsHub": {
-    "description": "Each job in SpeakoFlow is done by a model you choose. Run it on this computer for privacy, or in the cloud for speed.",
+    "description": "Each job in Alpha is done by a model you choose. Run it on this computer for privacy, or in the cloud for speed.",
     "addLocal": "Add a model file",
     "privacyNote": "Models on this computer never send your voice or text anywhere. Cloud models send it to the provider you picked, using your API key.",
     "inUse": "In use",
@@ -2940,12 +2958,12 @@
     "shortcutRow": "Shortcut"
   },
   "dictionary": {
-    "description": "Teach SpeakoFlow the names and terms you use, and set shortcuts that expand into longer text.",
+    "description": "Teach Alpha the names and terms you use, and set shortcuts that expand into longer text.",
     "words": {
       "title": "Your words",
-      "description": "Names, jargon, and spellings SpeakoFlow should always get right.",
+      "description": "Names, jargon, and spellings Alpha should always get right.",
       "placeholder": "Add a name, a term, or a spelling…",
-      "empty": "Nothing here yet. Add the words SpeakoFlow keeps getting wrong."
+      "empty": "Nothing here yet. Add the words Alpha keeps getting wrong."
     },
     "replacements": {
       "title": "Replacements",
@@ -3331,7 +3349,7 @@
     "or": "or",
     "changeOther": "Change the other keys for the {{name}} shortcut",
     "pressKeysOrButton": "Press keys or a mouse button…",
-    "mouseNeedsKeysEngine": "Mouse buttons need the SpeakoFlow Keys keyboard implementation (Settings → Advanced → Experimental).",
+    "mouseNeedsKeysEngine": "Mouse buttons need the Alpha Keys keyboard implementation (Settings → Advanced → Experimental).",
     "mouse": {
       "middle": "Mouse Middle",
       "back": "Mouse Back",
@@ -3410,7 +3428,7 @@
     }
   },
   "insights": {
-    "about": "How you use SpeakoFlow, counted on this computer.",
+    "about": "How you use Alpha, counted on this computer.",
     "nothingYet": "Your insights appear once you dictate, ask the assistant or record a meeting.",
     "goHome": "See your shortcuts",
     "figures": {
@@ -3470,7 +3488,7 @@
     },
     "share": {
       "button": "Share",
-      "nothingYet": "There's something to share once you've used SpeakoFlow.",
+      "nothingYet": "There's something to share once you've used Alpha.",
       "title": "Share your insights",
       "private": "Made on this computer. Nothing is uploaded.",
       "size": "Size",
@@ -3501,13 +3519,13 @@
       "openSite": "Open {{site}}",
       "openFailed": "Couldn't open {{site}}",
       "more": "More apps",
-      "sheetTitle": "My SpeakoFlow insights",
+      "sheetTitle": "My Alpha insights",
       "shareFailed": "Couldn't open Share",
       "drawFailed": "The cards couldn't be drawn. Close this and try again.",
       "tagline": "Free · Open source · Works offline",
       "cards": {
         "highlights": {
-          "title": "My SpeakoFlow highlights",
+          "title": "My Alpha highlights",
           "words_one": "word spoken",
           "words_other": "words spoken",
           "streak_one": "day streak",
@@ -3570,12 +3588,12 @@
         }
       },
       "post": {
-        "dictation_one": "I've spoken {{formatted}} word to my computer instead of typing it, with SpeakoFlow.",
-        "dictation_other": "I've spoken {{formatted}} words to my computer instead of typing them, with SpeakoFlow.",
-        "asks_one": "I've asked SpeakoFlow's assistant {{formatted}} question without switching tabs.",
-        "asks_other": "I've asked SpeakoFlow's assistant {{formatted}} questions without switching tabs.",
-        "meetings_one": "SpeakoFlow has recorded {{formatted}} meeting and written the notes for me.",
-        "meetings_other": "SpeakoFlow has recorded {{formatted}} meetings and written the notes for me."
+        "dictation_one": "I've spoken {{formatted}} word to my computer instead of typing it, with Alpha.",
+        "dictation_other": "I've spoken {{formatted}} words to my computer instead of typing them, with Alpha.",
+        "asks_one": "I've asked Alpha's assistant {{formatted}} question without switching tabs.",
+        "asks_other": "I've asked Alpha's assistant {{formatted}} questions without switching tabs.",
+        "meetings_one": "Alpha has recorded {{formatted}} meeting and written the notes for me.",
+        "meetings_other": "Alpha has recorded {{formatted}} meetings and written the notes for me."
       }
     }
   },
@@ -3583,11 +3601,11 @@
     "restored": "Your settings were damaged and have been restored from a backup.",
     "restoredDescription": "Recent changes may be missing.",
     "unrecoverableTitle": "Your settings couldn't be recovered",
-    "unrecoverableDescription": "SpeakoFlow started with its default settings. The damaged file was kept as {{file}}.",
+    "unrecoverableDescription": "Alpha started with its default settings. The damaged file was kept as {{file}}.",
     "notSavingTitle": "Settings changes won't be saved",
-    "notSavingDescription": "The settings file couldn't be read, so it was left alone. Restart SpeakoFlow to try again.",
+    "notSavingDescription": "The settings file couldn't be read, so it was left alone. Restart Alpha to try again.",
     "saveFailingTitle": "Settings aren't being saved",
-    "saveFailingDescription": "Your recent changes haven't been saved yet. SpeakoFlow will keep trying.",
+    "saveFailingDescription": "Your recent changes haven't been saved yet. Alpha will keep trying.",
     "dismiss": "Dismiss"
   }
 }

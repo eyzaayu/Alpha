@@ -12,6 +12,10 @@ suppressBrowserContextMenu();
 // family as everywhere else: an indicator that floats over the user's work in a
 // different typeface reads as a different application.
 import "@fontsource-variable/inter";
+import "@fontsource/barlow/400.css";
+import "@fontsource/barlow/500.css";
+import "@fontsource/barlow/600.css";
+import "@fontsource/barlow/700.css";
 
 ReactDOM.createRoot(document.getElementById("root") as HTMLElement).render(
   <React.StrictMode>

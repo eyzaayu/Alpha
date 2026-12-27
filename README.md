@@ -1,3 +1,15 @@
+# Alpha
+
+Asisten suara pribadi buat Windows: kamu ngomong, Alpha mengetik. Kamu tanya, Alpha menjawab dengan suara. Otak, pendengaran, dan suaranya jalan di komputer sendiri.
+
+Alpha dibuat dari [SpeakoFlow](https://github.com/AbhishekBarali/SpeakoFlow) karya Abhishek Barali, yang dibuat dari [Handy](https://github.com/cjpais/Handy) karya CJ Pais. Keduanya berlisensi MIT, dan [lisensinya](LICENSE) tetap disertakan. Yang diubah: nama, logo, tampilan sepak bola, menu bahasa Indonesia, dan suara berbahasa Indonesia.
+
+Rakitan Windows ada di tab **Actions**, alur kerja **Rakit Alpha (Windows)**.
+
+---
+
+Penjelasan asli dari SpeakoFlow:
+
 <div align="center">
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md)

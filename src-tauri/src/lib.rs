@@ -1082,6 +1082,7 @@ pub fn run(cli_args: CliArgs) {
             commands::recover_dictation,
             commands::commit_recording,
             commands::toggle_dictation,
+            commands::toggle_assistant_call,
             commands::is_portable,
             commands::get_app_dir_path,
             commands::get_app_settings,
@@ -1504,7 +1505,7 @@ pub fn run(cli_args: CliArgs) {
                     // next to the sidebar instead of feeling cramped. Min stays
                     // smaller so users on small laptops can shrink it to fit
                     // (paired with the "Small" UI text size for extra room).
-                    .inner_size(900.0, 680.0)
+                    .inner_size(1120.0, 740.0)
                     .min_inner_size(600.0, 500.0)
                     .resizable(true)
                     .maximizable(true)

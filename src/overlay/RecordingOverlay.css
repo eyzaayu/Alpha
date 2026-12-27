@@ -29,7 +29,7 @@
 }
 
 .overlay-root {
-  --ov-surface: rgba(28, 28, 30, 0.97);
+  --ov-surface: rgba(13, 19, 48, 0.97);
   --ov-edge: rgba(255, 255, 255, 0.08);
   --ov-ring: rgba(255, 255, 255, 0.34);
   --ov-text: #d4d4d8;

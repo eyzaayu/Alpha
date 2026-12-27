@@ -16,6 +16,12 @@ suppressBrowserContextMenu();
 // Fonts — Inter (variable) carries every heading, label, control, and sentence;
 // Instrument Serif is only the feature banners' headline (ui/Hero.tsx).
 import "@fontsource-variable/inter";
+import "@fontsource/barlow/400.css";
+import "@fontsource/barlow/500.css";
+import "@fontsource/barlow/600.css";
+import "@fontsource/barlow/700.css";
+import "@fontsource/big-shoulders-display/700.css";
+import "@fontsource/big-shoulders-display/800.css";
 import "@fontsource/instrument-serif/400.css";
 import "@fontsource/instrument-serif/400-italic.css";
 

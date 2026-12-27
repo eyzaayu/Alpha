@@ -4,7 +4,7 @@ import { platform } from "@tauri-apps/plugin-os";
 import { getCurrentWindow } from "@tauri-apps/api/window";
 import { Copy, Minus, Square, X } from "lucide-react";
 import { useSafeWindowDrag } from "@/lib/useSafeWindowDrag";
-import Wordmark from "./Wordmark";
+import { Logo } from "./Logo";
 
 /**
  * Custom window title bar.
@@ -87,9 +87,11 @@ export const TitleBar: React.FC = () => {
         isMac ? "pl-[78px] pr-3" : "ps-3.5 pe-2"
       }`}
     >
-      {/* Brand wordmark. pointer-events-none keeps the strip draggable. */}
-      <div className="flex items-center pointer-events-none select-none">
-        <Wordmark className="text-base" />
+      {/* Brand mark. pointer-events-none keeps the strip draggable. */}
+      <div className="pointer-events-none flex items-center gap-2.5 text-[0.8125rem] text-muted select-none">
+        <Logo className="h-[1.15rem] w-[1.15rem] text-accent" />
+        {/* eslint-disable-next-line i18next/no-literal-string -- brand name */}
+        <span>Alpha</span>
       </div>
 
       {/* Windows/Linux use these controls; macOS keeps native traffic lights. */}

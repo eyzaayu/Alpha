@@ -7,11 +7,8 @@ import React, {
 } from "react";
 import { Trans, useTranslation } from "react-i18next";
 import { Lightbulb } from "lucide-react";
-import { useResolvedTheme } from "@/hooks/useResolvedTheme";
 import assistantArt from "@/assets/hero/assistant.webp";
-import assistantArtLight from "@/assets/hero/assistant-light.webp";
 import meetingsArt from "@/assets/hero/meetings.webp";
-import meetingsArtLight from "@/assets/hero/meetings-light.webp";
 
 /**
  * The banner at the top of a feature page: a stage with flat artwork on its
@@ -24,11 +21,8 @@ import meetingsArtLight from "@/assets/hero/meetings-light.webp";
  * and Dictionary had one each and lost it, because there the banner was
  * decoration above controls that a plain row holds just as well.
  *
- * The stage follows the theme. It used to be near-black in both, on the idea
- * that the light theme's one dark object reads as a banner; in practice it
- * was the highest-contrast thing on the page and pulled the eye off the
- * content under it. On the light theme it is now a pale tinted surface with
- * ink-on-paper art (the `-light` renders); the dark theme is unchanged.
+ * The stage is the same floodlit pitch in both themes; the art is blended into
+ * it (see `.hero-art` in App.css).
  *
  * Instructions are tips, not furniture: anything wrapped in `HeroTip` (the
  * subtitle, a usage hint under a shortcut) starts folded away, and the
@@ -37,15 +31,14 @@ import meetingsArtLight from "@/assets/hero/meetings-light.webp";
  */
 
 const ART = {
-  assistant: { dark: assistantArt, light: assistantArtLight },
-  meetings: { dark: meetingsArt, light: meetingsArtLight },
+  assistant: assistantArt,
+  meetings: meetingsArt,
 } as const;
 
 export type HeroArtwork = keyof typeof ART;
 
-/** A banner's artwork for the theme on screen. */
-export const useHeroArt = (art: HeroArtwork): string =>
-  ART[art][useResolvedTheme()];
+/** A banner's artwork. The stage is the same blue in both themes. */
+export const useHeroArt = (art: HeroArtwork): string => ART[art];
 
 /**
  * Banners whose art has already made its entrance this session. The entrance

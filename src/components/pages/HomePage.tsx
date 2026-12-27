@@ -1,7 +1,7 @@
 import React from "react";
 import { useTranslation } from "react-i18next";
 import { ArrowRight } from "lucide-react";
-import { Page, PageHeader } from "@/components/ui/Page";
+import { Page } from "@/components/ui/Page";
 import { Button } from "@/components/ui/Button";
 import { useNavigation } from "@/components/shell/navigation";
 import { useModelSlots } from "@/components/shell/useModelSlots";
@@ -9,7 +9,7 @@ import { RetiredSelectionPrompt } from "@/components/settings/models/RetiredSele
 import { ShortcutsCard } from "./home/ShortcutsCard";
 import { ModelsCard } from "./home/ModelsCard";
 import { RecentCard } from "./home/RecentCard";
-import { partOfDay } from "./home/usageMath";
+import { PitchHero } from "./home/PitchHero";
 
 /** Shown above everything else when dictation cannot run yet. */
 const NeedsSpeechModel: React.FC = () => {
@@ -30,24 +30,15 @@ const NeedsSpeechModel: React.FC = () => {
 };
 
 /**
- * Home: the shortcuts, the models doing each job, and the last few things you
- * said. Usage numbers live on Insights.
- *
- * There is no banner. Home used to open on a dark stage with a waveform and
- * the dictation keys drawn large, and it was the most-visited decoration in
- * the app: the art said nothing the keys did not, and on the light theme it
- * was the darkest, highest-contrast thing on screen, so it pulled the eye off
- * the content under it. Dictate is now the first row of the shortcuts list,
- * beside the other three.
+ * Home: the greeting and the button that starts a conversation, then the
+ * shortcuts, the models doing each job, and the last few things you said.
  */
 export const HomePage: React.FC = () => {
-  const { t } = useTranslation();
   const slots = useModelSlots();
-  const greeting = t(`home.greeting.${partOfDay(new Date().getHours())}`);
 
   return (
     <Page>
-      <PageHeader title={greeting} />
+      <PitchHero />
 
       {slots.stt.issue === "needs_update" ? (
         <RetiredSelectionPrompt placement="home" className="mb-6" />

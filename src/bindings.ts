@@ -1043,6 +1043,19 @@ async commitRecording() : Promise<void> {
     await TAURI_INVOKE("commit_recording");
 },
 /**
+ * Start a conversation with Alpha, or end the one going on: the button on Home,
+ * doing exactly what the shortcut does. Async because the panel's window may be
+ * created here, which on Windows must not happen inside a synchronous command.
+ */
+async toggleAssistantCall() : Promise<Result<null, string>> {
+    try {
+    return { status: "ok", data: await TAURI_INVOKE("toggle_assistant_call") };
+} catch (e) {
+    if(e instanceof Error) throw e;
+    else return { status: "error", error: e  as any };
+}
+},
+/**
  * Start/stop a plain dictation recording programmatically, for in-app
  * "dictate into this field" mic buttons (e.g. the Create-with-AI persona
  * description box). Hands-free toggle like the assistant pill mic: the first

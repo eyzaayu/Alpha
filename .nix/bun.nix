@@ -313,6 +313,14 @@
     url = "https://registry.npmjs.org/@fontsource-variable/plus-jakarta-sans/-/plus-jakarta-sans-5.3.0.tgz";
     hash = "sha512-/l/4r0yyWK9JzAlmA0LiYgGgmJe/Gswt4jTJEzr5QhJfwMbvJZDmYWyW0M4X7yCK69BajMVlV/Lx8g7WDc1+sw==";
   };
+  "@fontsource/barlow@6.0.1" = fetchurl {
+    url = "https://registry.npmjs.org/@fontsource/barlow/-/barlow-6.0.1.tgz";
+    hash = "sha512-R2Ny0DEvXBv+xsdVCIC9AtH9ywYKYxKXc1pVtFNfv/3WfkMsWTIfS7sb1+qGaJYBxSDDvFv9dbnGw9361CJxXg==";
+  };
+  "@fontsource/big-shoulders-display@6.0.1" = fetchurl {
+    url = "https://registry.npmjs.org/@fontsource/big-shoulders-display/-/big-shoulders-display-6.0.1.tgz";
+    hash = "sha512-sOfDjyGzTFQNw+x8kno8a7taaMaAHOKpsToHu5kW9q1IIJIi5+u83uj2R9JsBWJseqNTxQJR4I4nHqefNhJHlw==";
+  };
   "@fontsource/instrument-serif@5.3.0" = fetchurl {
     url = "https://registry.npmjs.org/@fontsource/instrument-serif/-/instrument-serif-5.3.0.tgz";
     hash = "sha512-mDiaIg0u67sYV59fie92Wz4sM8UiVlbL7fLxnFPCKkX15DMASEnQTREbaP5S5/3DCcsoAOcQ0sV9E4AeY4QqYQ==";

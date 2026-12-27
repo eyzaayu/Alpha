@@ -5,16 +5,12 @@ interface WordmarkProps {
   className?: string;
 }
 
-/**
- * SpeakoFlow brand wordmark, in the brand sans (`.font-brand`) — the display
- * serif is for page titles, never for the name. "Flow" takes the accent so the
- * name and the brand color read as one mark.
- */
+/** The name, in the brand face (`.font-brand`). */
 export const Wordmark: React.FC<WordmarkProps> = ({ className = "" }) => (
   <span
-    className={`font-brand font-semibold tracking-tight text-ink leading-none select-none inline-block ${className}`}
+    className={`font-brand inline-block leading-none text-ink select-none ${className}`}
   >
-    Speako<span className="text-accent">Flow</span>
+    Alpha
   </span>
 );
 

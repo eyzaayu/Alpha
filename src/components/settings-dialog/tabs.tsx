@@ -8,7 +8,6 @@ import {
   ExternalLink,
   FolderOpen,
   Github,
-  MessageSquareText,
   Mic,
   Scale,
   SunMoon,
@@ -29,13 +28,6 @@ import { StartHidden } from "@/components/settings/StartHidden";
 import { ShowTrayIcon } from "@/components/settings/ShowTrayIcon";
 import { TrayIconColor } from "@/components/settings/TrayIconColor";
 import { QuitOnClose } from "@/components/settings/QuitOnClose";
-import { UpdateChecksToggle } from "@/components/settings/UpdateChecksToggle";
-import {
-  UpdateDetails,
-  UpdateHeaderAction,
-  UpdateStatusLine,
-} from "@/components/update-checker/UpdatePanel";
-import { useFeedbackDialog } from "@/components/feedback/feedbackStore";
 import { PushToTalk } from "@/components/settings/PushToTalk";
 import { RowAction, ShortcutRow } from "@/components/settings/ShortcutRow";
 import { shortcutInfo } from "@/components/settings/shortcutInfo";
@@ -369,11 +361,12 @@ export const AdvancedTab: React.FC = () => {
   );
 };
 
-const REPO_URL = "https://github.com/AbhishekBarali/SpeakoFlow";
+const REPO_URL = "https://github.com/eyzaayu/Alpha";
+/** What Alpha is built on. Its MIT notice travels with every copy. */
+const ORIGIN_URL = "https://github.com/AbhishekBarali/SpeakoFlow";
 
 export const AboutTab: React.FC = () => {
   const { t } = useTranslation();
-  const openFeedback = useFeedbackDialog((s) => s.show);
   const [version, setVersion] = useState("");
 
   useEffect(() => {
@@ -400,29 +393,10 @@ export const AboutTab: React.FC = () => {
               ? t("settingsDialog.about.version", { version })
               : t("common.loading")}
           </p>
-          <UpdateStatusLine />
         </div>
-        <UpdateHeaderAction />
       </div>
 
-      <UpdateDetails />
-
-      <SettingsGroup title={t("settings.general.groups.updates")}>
-        <UpdateChecksToggle descriptionMode="tooltip" grouped={true} />
-      </SettingsGroup>
-
       <SettingsGroup title={t("settingsDialog.about.project")}>
-        <SettingContainer
-          title={t("feedback.aboutRow.title")}
-          description={t("feedback.aboutRow.description")}
-          descriptionMode="inline"
-          grouped={true}
-        >
-          <Button variant="secondary" size="sm" onClick={() => openFeedback()}>
-            <MessageSquareText className="h-3.5 w-3.5" aria-hidden="true" />
-            {t("feedback.aboutRow.button")}
-          </Button>
-        </SettingContainer>
         <SettingContainer
           title={t("settings.about.sourceCode.title")}
           description={t("settings.about.sourceCode.description")}
@@ -453,13 +427,18 @@ export const AboutTab: React.FC = () => {
             {t("settings.about.license.button")}
           </Button>
         </SettingContainer>
-        <SettingContainer title={t("settingsDialog.about.docs")} grouped={true}>
+        <SettingContainer
+          title={t("settingsDialog.about.origin")}
+          description={t("settingsDialog.about.originDescription")}
+          descriptionMode="inline"
+          grouped={true}
+        >
           <Button
             variant="ghost"
             size="sm"
-            onClick={() => void openUrl("https://www.speakoflow.com/docs")}
+            onClick={() => void openUrl(ORIGIN_URL)}
           >
-            {t("settingsDialog.about.openDocs")}
+            {t("settingsDialog.about.originButton")}
             <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
           </Button>
         </SettingContainer>

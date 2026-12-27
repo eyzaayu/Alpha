@@ -12,6 +12,10 @@ suppressBrowserContextMenu();
 // the main app entry point. Inter (variable) carries it: body at 400,
 // title/labels at 500, table headers at 600, markdown bold at 700.
 import "@fontsource-variable/inter";
+import "@fontsource/barlow/400.css";
+import "@fontsource/barlow/500.css";
+import "@fontsource/barlow/600.css";
+import "@fontsource/barlow/700.css";
 
 // The assistant window is dark-only (like the STT overlay) — no theme
 // resolution needed before mount.
