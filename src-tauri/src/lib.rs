@@ -11,6 +11,7 @@ mod catalog;
 pub mod cli;
 mod clipboard;
 mod commands;
+mod desktop_control;
 mod dictation_recovery;
 pub mod engine_supervisor;
 mod feedback;

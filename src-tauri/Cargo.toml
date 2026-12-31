@@ -274,6 +274,9 @@ windows = { version = "0.61.3", features = [
   # handle. tao already enables all three on this same `windows` version, so
   # nothing extra is compiled.
   "Win32_Graphics_Gdi",
+  # Skips hidden Store windows when Alpha picks the window to click in (see
+  # desktop_control.rs).
+  "Win32_Graphics_Dwm",
   "Win32_System_Memory",
   # The module handle above, and `GetProcAddress` for `IsWow64Process2`,
   # resolved at run time so the x64 build can tell it is emulated on a Windows
